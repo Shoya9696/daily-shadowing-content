@@ -1,0 +1,434 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2026-11-29T15:01:10Z",
+  "lessonDate": "2026-11-30",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Splitting the Dinner Bill",
+      "cefrLevel": "A2",
+      "summaryJa": "友人との食事で会計を公平に分けるための基本的なフレーズを学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/splitting-a-bill"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Dining out with friends is a very fun way to spend time.",
+          "translationJa": "友人との外食は、楽しい時間を過ごすための素晴らしい方法です。",
+          "id": "beginner-2026-11-30-s01",
+          "startMs": 0,
+          "endMs": 3003,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "However, we often need to pay for our meal at the end.",
+          "translationJa": "しかし、私たちは最後に食事代を支払う必要があります。",
+          "id": "beginner-2026-11-30-s02",
+          "startMs": 3403,
+          "endMs": 6372,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "It is common to split the total bill among all the people.",
+          "translationJa": "全員で合計金額を割り勘にするのが一般的です。",
+          "id": "beginner-2026-11-30-s03",
+          "startMs": 6772,
+          "endMs": 9602,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "First, you should ask the server for separate checks if possible.",
+          "translationJa": "まずは、可能であれば店員に別々の会計をお願いしましょう。",
+          "id": "beginner-2026-11-30-s04",
+          "startMs": 10002,
+          "endMs": 13533,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "If not, you can use a simple app to calculate the amount.",
+          "translationJa": "もしそれが無理なら、簡単なアプリを使って金額を計算できます。",
+          "id": "beginner-2026-11-30-s05",
+          "startMs": 13933,
+          "endMs": 17332,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Just divide the total price by the number of your friends there.",
+          "translationJa": "合計金額をその場にいる友人の数で割るだけです。",
+          "id": "beginner-2026-11-30-s06",
+          "startMs": 17732,
+          "endMs": 20849,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Make sure to add a little extra for the tax and tip.",
+          "translationJa": "税金やチップのために少し多めに含めることを忘れないでください。",
+          "id": "beginner-2026-11-30-s07",
+          "startMs": 21249,
+          "endMs": 23993,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Paying your share clearly helps everyone feel happy and very relaxed.",
+          "translationJa": "自分の分を明確に支払うことは、皆が幸せでリラックスする助けになります。",
+          "id": "beginner-2026-11-30-s08",
+          "startMs": 24393,
+          "endMs": 28210,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Good communication makes every group dinner easy and very stress free.",
+          "translationJa": "良いコミュニケーションは、グループでの食事を簡単でストレスフリーにします。",
+          "id": "beginner-2026-11-30-s09",
+          "startMs": 28610,
+          "endMs": 32213,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s09.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "split",
+          "meaningJa": "分ける",
+          "exampleEn": "Let's split the bill.",
+          "exampleJa": "割り勘にしましょう。"
+        },
+        {
+          "word": "calculate",
+          "meaningJa": "計算する",
+          "exampleEn": "I will calculate the total.",
+          "exampleJa": "合計を計算します。"
+        },
+        {
+          "word": "divide",
+          "meaningJa": "割る",
+          "exampleEn": "Divide ten by two.",
+          "exampleJa": "10を2で割ってください。"
+        },
+        {
+          "word": "share",
+          "meaningJa": "分け前",
+          "exampleEn": "Here is my share.",
+          "exampleJa": "これが私の分です。"
+        },
+        {
+          "word": "stress-free",
+          "meaningJa": "ストレスのない",
+          "exampleEn": "It was a stress-free trip.",
+          "exampleJa": "ストレスのない旅行でした。"
+        }
+      ],
+      "id": "beginner-2026-11-30",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner.m4a",
+      "durationSeconds": 31
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "Managing Group Expenses",
+      "cefrLevel": "B1",
+      "summaryJa": "グループでの支払いや経費精算をスムーズに行うための実用的な表現を学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/splitting-a-bill"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Managing money within a group of friends requires clear and honest communication from everyone.",
+          "translationJa": "友人グループ内でのお金の管理には、全員からの明確で誠実なコミュニケーションが必要です。",
+          "id": "intermediate-2026-11-30-s01",
+          "startMs": 0,
+          "endMs": 4962,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "When you go out for dinner, decide how to pay before the check arrives.",
+          "translationJa": "夕食に出かけるときは、会計が来る前に支払方法を決めておきましょう。",
+          "id": "intermediate-2026-11-30-s02",
+          "startMs": 5362,
+          "endMs": 9276,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Many people prefer to split the total bill equally to keep things very simple.",
+          "translationJa": "多くの人は、物事を非常にシンプルに保つために、合計金額を均等に割ることを好みます。",
+          "id": "intermediate-2026-11-30-s03",
+          "startMs": 9676,
+          "endMs": 13906,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "If someone ordered a much more expensive meal, they might offer to pay more.",
+          "translationJa": "もし誰かがはるかに高価な食事を注文した場合は、その人が多めに払うと提案するかもしれません。",
+          "id": "intermediate-2026-11-30-s04",
+          "startMs": 14306,
+          "endMs": 18297,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Digital payment apps have made this process much faster and easier than using cash.",
+          "translationJa": "デジタル決済アプリのおかげで、このプロセスは現金を使うよりもはるかに速く簡単になりました。",
+          "id": "intermediate-2026-11-30-s05",
+          "startMs": 18697,
+          "endMs": 23266,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "You can send your share instantly to the person who paid the entire bill.",
+          "translationJa": "全額を支払った人に、あなたの分を即座に送金することができます。",
+          "id": "intermediate-2026-11-30-s06",
+          "startMs": 23666,
+          "endMs": 27292,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Always double check the total amount to avoid any misunderstandings among your close friends.",
+          "translationJa": "親しい友人同士の誤解を避けるため、常に合計金額を二重確認してください。",
+          "id": "intermediate-2026-11-30-s07",
+          "startMs": 27692,
+          "endMs": 32559,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "If you are unsure about the cost, do not hesitate to ask for clarification politely.",
+          "translationJa": "費用について確信が持てない場合は、遠慮せずに丁寧に確認を求めてください。",
+          "id": "intermediate-2026-11-30-s08",
+          "startMs": 32959,
+          "endMs": 38076,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Being organized about group expenses ensures that everyone has a pleasant and enjoyable experience.",
+          "translationJa": "グループの費用について整理しておくことは、全員が快適で楽しい体験をするための保証となります。",
+          "id": "intermediate-2026-11-30-s09",
+          "startMs": 38476,
+          "endMs": 43926,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Fair payment practices help maintain healthy relationships and avoid unnecessary tension during social gatherings.",
+          "translationJa": "公平な支払い習慣は、健全な関係を維持し、集まりの際の不必要な緊張を避ける助けになります。",
+          "id": "intermediate-2026-11-30-s10",
+          "startMs": 44326,
+          "endMs": 50794,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "With these simple habits, you can focus on enjoying the conversation instead of math.",
+          "translationJa": "これらの簡単な習慣があれば、計算ではなく会話を楽しむことに集中できます。",
+          "id": "intermediate-2026-11-30-s11",
+          "startMs": 51194,
+          "endMs": 56014,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "equally",
+          "meaningJa": "均等に",
+          "exampleEn": "Divide the cake equally.",
+          "exampleJa": "ケーキを均等に分けてください。"
+        },
+        {
+          "word": "instantly",
+          "meaningJa": "即座に",
+          "exampleEn": "The message was sent instantly.",
+          "exampleJa": "メッセージは即座に送信されました。"
+        },
+        {
+          "word": "clarification",
+          "meaningJa": "明確化",
+          "exampleEn": "I need some clarification.",
+          "exampleJa": "少し説明（明確化）が必要です。"
+        },
+        {
+          "word": "tension",
+          "meaningJa": "緊張",
+          "exampleEn": "There was tension in the room.",
+          "exampleJa": "部屋には緊張感がありました。"
+        },
+        {
+          "word": "hesitate",
+          "meaningJa": "躊躇する",
+          "exampleEn": "Don't hesitate to call me.",
+          "exampleJa": "遠慮なく電話してください。"
+        }
+      ],
+      "id": "intermediate-2026-11-30",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate.m4a",
+      "durationSeconds": 54
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "The Etiquette of Shared Expenses",
+      "cefrLevel": "B2",
+      "summaryJa": "グループでの会計におけるマナーと、円滑な人間関係を維持するためのコミュニケーション術を学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/splitting-a-bill"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Navigating group finances requires a balance of practicality and social awareness among your peers.",
+          "translationJa": "グループの財政を管理するには、仲間内での実用性と社会的な配慮のバランスが必要です。",
+          "id": "advanced-2026-11-30-s01",
+          "startMs": 0,
+          "endMs": 5777,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "When dining out, the method of splitting the bill often reflects the group dynamic.",
+          "translationJa": "外食の際、会計を分担する方法はしばしばグループの力関係を反映します。",
+          "id": "advanced-2026-11-30-s02",
+          "startMs": 6177,
+          "endMs": 10475,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Splitting the bill evenly is the most common approach for casual gatherings among friends.",
+          "translationJa": "割り勘は、友人同士のカジュアルな集まりにおいて最も一般的なアプローチです。",
+          "id": "advanced-2026-11-30-s03",
+          "startMs": 10875,
+          "endMs": 15463,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "However, transparency is essential when individual orders vary significantly in their total price.",
+          "translationJa": "しかし、個々の注文の合計金額に大きな差がある場合は、透明性が不可欠です。",
+          "id": "advanced-2026-11-30-s04",
+          "startMs": 15863,
+          "endMs": 21792,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "It is polite to acknowledge if you ordered premium items that exceed the average cost.",
+          "translationJa": "平均費用を超える高級な品を注文した場合は、その旨を認めるのが礼儀です。",
+          "id": "advanced-2026-11-30-s05",
+          "startMs": 22192,
+          "endMs": 26705,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Modern mobile applications facilitate seamless transfers, eliminating the need for awkward cash collection.",
+          "translationJa": "現代のモバイルアプリはシームレスな送金を促進し、気まずい現金回収の必要性を排除します。",
+          "id": "advanced-2026-11-30-s06",
+          "startMs": 27105,
+          "endMs": 33332,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Proactive communication prevents potential misunderstandings that can arise from inconsistent financial expectations.",
+          "translationJa": "事前のコミュニケーションは、不一致な金銭的期待から生じる潜在的な誤解を防ぎます。",
+          "id": "advanced-2026-11-30-s07",
+          "startMs": 33732,
+          "endMs": 40487,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "If you are the one organizing the event, clarify the payment policy beforehand if necessary.",
+          "translationJa": "もしあなたがイベントの主催者なら、必要に応じて事前に支払い方針を明確にしてください。",
+          "id": "advanced-2026-11-30-s08",
+          "startMs": 40887,
+          "endMs": 46341,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Maintaining a relaxed atmosphere is usually more important than calculating every single cent accurately.",
+          "translationJa": "リラックスした雰囲気を維持することは、1セント単位で正確に計算することよりも通常重要です。",
+          "id": "advanced-2026-11-30-s09",
+          "startMs": 46741,
+          "endMs": 52504,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Trust and consideration are the foundations of managing shared costs without damaging close friendships.",
+          "translationJa": "信頼と配慮は、親しい友情を損なうことなく共有コストを管理するための基盤です。",
+          "id": "advanced-2026-11-30-s10",
+          "startMs": 52904,
+          "endMs": 58558,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "By handling money with maturity, you ensure that future outings remain stress-free and enjoyable.",
+          "translationJa": "お金を大人として扱うことで、将来の外出もストレスなく楽しいものに保てます。",
+          "id": "advanced-2026-11-30-s11",
+          "startMs": 58958,
+          "endMs": 64314,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Ultimately, the goal is to focus on shared experiences rather than the financial details.",
+          "translationJa": "結局のところ、目標は金銭的な詳細よりも共有された体験に集中することです。",
+          "id": "advanced-2026-11-30-s12",
+          "startMs": 64714,
+          "endMs": 69933,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s12.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "navigating",
+          "meaningJa": "うまく対処する",
+          "exampleEn": "Navigating the situation was hard.",
+          "exampleJa": "その状況に対処するのは困難でした。"
+        },
+        {
+          "word": "transparency",
+          "meaningJa": "透明性",
+          "exampleEn": "We need more transparency.",
+          "exampleJa": "もっと透明性が必要です。"
+        },
+        {
+          "word": "facilitate",
+          "meaningJa": "促進する",
+          "exampleEn": "This tool facilitates learning.",
+          "exampleJa": "このツールは学習を促進します。"
+        },
+        {
+          "word": "proactive",
+          "meaningJa": "先を見越した",
+          "exampleEn": "Take a proactive approach.",
+          "exampleJa": "先を見越したアプローチを取りましょう。"
+        },
+        {
+          "word": "maturity",
+          "meaningJa": "成熟",
+          "exampleEn": "He showed great maturity.",
+          "exampleJa": "彼は非常に成熟した態度を見せました。"
+        }
+      ],
+      "id": "advanced-2026-11-30",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced.m4a",
+      "durationSeconds": 68
+    }
+  ],
+  "topicCategory": "business_money"
+}

@@ -1,425 +1,434 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-11-28T15:02:15Z",
-  "lessonDate": "2026-11-29",
+  "generatedAtUtc": "2026-11-29T15:01:10Z",
+  "lessonDate": "2026-11-30",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Staying Hydrated at Work",
+      "title": "Splitting the Dinner Bill",
       "cefrLevel": "A2",
-      "summaryJa": "仕事中に水分補給をしっかり行うための簡単なヒント。",
+      "summaryJa": "友人との食事で会計を公平に分けるための基本的なフレーズを学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/hydration-at-work"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/splitting-a-bill"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "It is very important to drink enough water every day at work.",
-          "translationJa": "仕事中に毎日十分な水を飲むことはとても大切です。",
-          "id": "beginner-2026-11-29-s01",
+          "text": "Dining out with friends is a very fun way to spend time.",
+          "translationJa": "友人との外食は、楽しい時間を過ごすための素晴らしい方法です。",
+          "id": "beginner-2026-11-30-s01",
           "startMs": 0,
-          "endMs": 3190,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/beginner-s01.m4a"
+          "endMs": 3003,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many people forget to drink water when they are very busy.",
-          "translationJa": "多くの人はとても忙しいときに水を飲むことを忘れてしまいます。",
-          "id": "beginner-2026-11-29-s02",
-          "startMs": 3590,
-          "endMs": 6485,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/beginner-s02.m4a"
+          "text": "However, we often need to pay for our meal at the end.",
+          "translationJa": "しかし、私たちは最後に食事代を支払う必要があります。",
+          "id": "beginner-2026-11-30-s02",
+          "startMs": 3403,
+          "endMs": 6372,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "You should keep a full water bottle on your office desk.",
-          "translationJa": "オフィスのデスクに満タンのウォーターボトルを置いておきましょう。",
-          "id": "beginner-2026-11-29-s03",
-          "startMs": 6885,
-          "endMs": 9699,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/beginner-s03.m4a"
+          "text": "It is common to split the total bill among all the people.",
+          "translationJa": "全員で合計金額を割り勘にするのが一般的です。",
+          "id": "beginner-2026-11-30-s03",
+          "startMs": 6772,
+          "endMs": 9602,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "This helps you remember to take small sips during the day.",
-          "translationJa": "そうすれば日中に少しずつ飲むことを思い出しやすくなります。",
-          "id": "beginner-2026-11-29-s04",
-          "startMs": 10099,
-          "endMs": 13104,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/beginner-s04.m4a"
+          "text": "First, you should ask the server for separate checks if possible.",
+          "translationJa": "まずは、可能であれば店員に別々の会計をお願いしましょう。",
+          "id": "beginner-2026-11-30-s04",
+          "startMs": 10002,
+          "endMs": 13533,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "If you feel tired, you might need a glass of water.",
-          "translationJa": "もし疲れたと感じたら、コップ一杯の水が必要かもしれません。",
-          "id": "beginner-2026-11-29-s05",
-          "startMs": 13504,
-          "endMs": 16427,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/beginner-s05.m4a"
+          "text": "If not, you can use a simple app to calculate the amount.",
+          "translationJa": "もしそれが無理なら、簡単なアプリを使って金額を計算できます。",
+          "id": "beginner-2026-11-30-s05",
+          "startMs": 13933,
+          "endMs": 17332,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Taking a short break helps your body and your mind relax.",
-          "translationJa": "短い休憩を取ることは体と心をリラックスさせるのに役立ちます。",
-          "id": "beginner-2026-11-29-s06",
-          "startMs": 16827,
-          "endMs": 19834,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/beginner-s06.m4a"
+          "text": "Just divide the total price by the number of your friends there.",
+          "translationJa": "合計金額をその場にいる友人の数で割るだけです。",
+          "id": "beginner-2026-11-30-s06",
+          "startMs": 17732,
+          "endMs": 20849,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Try to drink water before you feel very thirsty each afternoon.",
-          "translationJa": "午後に喉が渇きすぎる前に水を飲むようにしましょう。",
-          "id": "beginner-2026-11-29-s07",
-          "startMs": 20234,
-          "endMs": 23671,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/beginner-s07.m4a"
+          "text": "Make sure to add a little extra for the tax and tip.",
+          "translationJa": "税金やチップのために少し多めに含めることを忘れないでください。",
+          "id": "beginner-2026-11-30-s07",
+          "startMs": 21249,
+          "endMs": 23993,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Good hydration can help you stay focused on your important tasks.",
-          "translationJa": "適切な水分補給は重要なタスクに集中し続ける助けになります。",
-          "id": "beginner-2026-11-29-s08",
-          "startMs": 24071,
-          "endMs": 27720,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/beginner-s08.m4a"
+          "text": "Paying your share clearly helps everyone feel happy and very relaxed.",
+          "translationJa": "自分の分を明確に支払うことは、皆が幸せでリラックスする助けになります。",
+          "id": "beginner-2026-11-30-s08",
+          "startMs": 24393,
+          "endMs": 28210,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Your health is more important than finishing every task right now.",
-          "translationJa": "今すぐすべての仕事を終えることよりも、あなたの健康が大切です。",
-          "id": "beginner-2026-11-29-s09",
-          "startMs": 28120,
-          "endMs": 31479,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/beginner-s09.m4a"
+          "text": "Good communication makes every group dinner easy and very stress free.",
+          "translationJa": "良いコミュニケーションは、グループでの食事を簡単でストレスフリーにします。",
+          "id": "beginner-2026-11-30-s09",
+          "startMs": 28610,
+          "endMs": 32213,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "Hydration",
-          "meaningJa": "水分補給",
-          "exampleEn": "Proper hydration is essential for health.",
-          "exampleJa": "適切な水分補給は健康に不可欠です。"
+          "word": "split",
+          "meaningJa": "分ける",
+          "exampleEn": "Let's split the bill.",
+          "exampleJa": "割り勘にしましょう。"
         },
         {
-          "word": "Busy",
-          "meaningJa": "忙しい",
-          "exampleEn": "I am too busy to take a break.",
-          "exampleJa": "休憩を取るには忙しすぎます。"
+          "word": "calculate",
+          "meaningJa": "計算する",
+          "exampleEn": "I will calculate the total.",
+          "exampleJa": "合計を計算します。"
         },
         {
-          "word": "Bottle",
-          "meaningJa": "ボトル",
-          "exampleEn": "Carry a water bottle with you.",
-          "exampleJa": "水筒を持ち歩いてください。"
+          "word": "divide",
+          "meaningJa": "割る",
+          "exampleEn": "Divide ten by two.",
+          "exampleJa": "10を2で割ってください。"
         },
         {
-          "word": "Sip",
-          "meaningJa": "ちびちび飲む",
-          "exampleEn": "Take a small sip of water.",
-          "exampleJa": "水を少しだけ飲んでください。"
+          "word": "share",
+          "meaningJa": "分け前",
+          "exampleEn": "Here is my share.",
+          "exampleJa": "これが私の分です。"
         },
         {
-          "word": "Focus",
-          "meaningJa": "集中する",
-          "exampleEn": "I need to focus on my work.",
-          "exampleJa": "仕事に集中する必要があります。"
+          "word": "stress-free",
+          "meaningJa": "ストレスのない",
+          "exampleEn": "It was a stress-free trip.",
+          "exampleJa": "ストレスのない旅行でした。"
         }
       ],
-      "id": "beginner-2026-11-29",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/beginner.m4a",
-      "durationSeconds": 30
+      "id": "beginner-2026-11-30",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/beginner.m4a",
+      "durationSeconds": 31
     },
     {
       "levelGroup": "intermediate",
-      "title": "Maintaining Hydration for Better Productivity",
+      "title": "Managing Group Expenses",
       "cefrLevel": "B1",
-      "summaryJa": "仕事の生産性を高めるための水分補給の習慣について。",
+      "summaryJa": "グループでの支払いや経費精算をスムーズに行うための実用的な表現を学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/hydration-at-work"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/splitting-a-bill"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Staying properly hydrated is one of the simplest ways to improve your daily work performance.",
-          "translationJa": "適切に水分補給をすることは、日々の仕事のパフォーマンスを向上させる最も簡単な方法の一つです。",
-          "id": "intermediate-2026-11-29-s01",
+          "text": "Managing money within a group of friends requires clear and honest communication from everyone.",
+          "translationJa": "友人グループ内でのお金の管理には、全員からの明確で誠実なコミュニケーションが必要です。",
+          "id": "intermediate-2026-11-30-s01",
           "startMs": 0,
-          "endMs": 4971,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/intermediate-s01.m4a"
+          "endMs": 4962,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "When you are busy with meetings, it is easy to forget about your physical needs.",
-          "translationJa": "会議で忙しいときは、自分の身体の必要性を忘れてしまいがちです。",
-          "id": "intermediate-2026-11-29-s02",
-          "startMs": 5371,
-          "endMs": 9587,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/intermediate-s02.m4a"
+          "text": "When you go out for dinner, decide how to pay before the check arrives.",
+          "translationJa": "夕食に出かけるときは、会計が来る前に支払方法を決めておきましょう。",
+          "id": "intermediate-2026-11-30-s02",
+          "startMs": 5362,
+          "endMs": 9276,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Dehydration often leads to headaches, lack of energy, and difficulty concentrating on complex tasks.",
-          "translationJa": "脱水症状はしばしば頭痛やエネルギー不足、複雑なタスクへの集中困難につながります。",
-          "id": "intermediate-2026-11-29-s03",
-          "startMs": 9987,
-          "endMs": 16436,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/intermediate-s03.m4a"
+          "text": "Many people prefer to split the total bill equally to keep things very simple.",
+          "translationJa": "多くの人は、物事を非常にシンプルに保つために、合計金額を均等に割ることを好みます。",
+          "id": "intermediate-2026-11-30-s03",
+          "startMs": 9676,
+          "endMs": 13906,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "To prevent this, try to make drinking water a regular part of your office routine.",
-          "translationJa": "これを防ぐために、水を飲むことをオフィスの日課の一部にしてみてください。",
-          "id": "intermediate-2026-11-29-s04",
-          "startMs": 16836,
-          "endMs": 21619,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/intermediate-s04.m4a"
+          "text": "If someone ordered a much more expensive meal, they might offer to pay more.",
+          "translationJa": "もし誰かがはるかに高価な食事を注文した場合は、その人が多めに払うと提案するかもしれません。",
+          "id": "intermediate-2026-11-30-s04",
+          "startMs": 14306,
+          "endMs": 18297,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Keeping a reusable water bottle within reach is an effective strategy for most professionals.",
-          "translationJa": "手の届く範囲に再利用可能なボトルを置いておくことは、多くのビジネスパーソンにとって効果的な戦略です。",
-          "id": "intermediate-2026-11-29-s05",
-          "startMs": 22019,
-          "endMs": 26951,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/intermediate-s05.m4a"
+          "text": "Digital payment apps have made this process much faster and easier than using cash.",
+          "translationJa": "デジタル決済アプリのおかげで、このプロセスは現金を使うよりもはるかに速く簡単になりました。",
+          "id": "intermediate-2026-11-30-s05",
+          "startMs": 18697,
+          "endMs": 23266,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "You can also use a mobile app to send reminders if you struggle with consistency.",
-          "translationJa": "もし継続が難しい場合は、リマインダーを送ってくれるモバイルアプリを使うこともできます。",
-          "id": "intermediate-2026-11-29-s06",
-          "startMs": 27351,
-          "endMs": 31767,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/intermediate-s06.m4a"
+          "text": "You can send your share instantly to the person who paid the entire bill.",
+          "translationJa": "全額を支払った人に、あなたの分を即座に送金することができます。",
+          "id": "intermediate-2026-11-30-s06",
+          "startMs": 23666,
+          "endMs": 27292,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Taking a short break to refill your glass is also a good moment to stretch.",
-          "translationJa": "コップに水を補充するために短い休憩を取ることは、ストレッチをする良い機会でもあります。",
-          "id": "intermediate-2026-11-29-s07",
-          "startMs": 32167,
-          "endMs": 36068,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/intermediate-s07.m4a"
+          "text": "Always double check the total amount to avoid any misunderstandings among your close friends.",
+          "translationJa": "親しい友人同士の誤解を避けるため、常に合計金額を二重確認してください。",
+          "id": "intermediate-2026-11-30-s07",
+          "startMs": 27692,
+          "endMs": 32559,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Listen to your body carefully and pay attention to early signs of mild fatigue today.",
-          "translationJa": "自分の体に注意深く耳を傾け、軽い疲労の初期サインに今日は注目してください。",
-          "id": "intermediate-2026-11-29-s08",
-          "startMs": 36468,
-          "endMs": 41128,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/intermediate-s08.m4a"
+          "text": "If you are unsure about the cost, do not hesitate to ask for clarification politely.",
+          "translationJa": "費用について確信が持てない場合は、遠慮せずに丁寧に確認を求めてください。",
+          "id": "intermediate-2026-11-30-s08",
+          "startMs": 32959,
+          "endMs": 38076,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Small habits like these can make a significant difference in how you feel by evening.",
-          "translationJa": "このような小さな習慣が、夕方までに感じる疲れ方に大きな違いを生むことがあります。",
-          "id": "intermediate-2026-11-29-s09",
-          "startMs": 41528,
-          "endMs": 45872,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/intermediate-s09.m4a"
+          "text": "Being organized about group expenses ensures that everyone has a pleasant and enjoyable experience.",
+          "translationJa": "グループの費用について整理しておくことは、全員が快適で楽しい体験をするための保証となります。",
+          "id": "intermediate-2026-11-30-s09",
+          "startMs": 38476,
+          "endMs": 43926,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Prioritizing your well-being helps you maintain a positive and productive mindset throughout the day.",
-          "translationJa": "健康を優先することは、一日を通して前向きで生産的な考え方を維持する助けになります。",
-          "id": "intermediate-2026-11-29-s10",
-          "startMs": 46272,
-          "endMs": 51367,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/intermediate-s10.m4a"
+          "text": "Fair payment practices help maintain healthy relationships and avoid unnecessary tension during social gatherings.",
+          "translationJa": "公平な支払い習慣は、健全な関係を維持し、集まりの際の不必要な緊張を避ける助けになります。",
+          "id": "intermediate-2026-11-30-s10",
+          "startMs": 44326,
+          "endMs": 50794,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Make sure that you drink enough fluids before you start feeling thirsty at your desk.",
-          "translationJa": "デスクで喉が渇き始める前に、十分な水分を摂取するようにしてください。",
-          "id": "intermediate-2026-11-29-s11",
-          "startMs": 51767,
-          "endMs": 56067,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/intermediate-s11.m4a"
+          "text": "With these simple habits, you can focus on enjoying the conversation instead of math.",
+          "translationJa": "これらの簡単な習慣があれば、計算ではなく会話を楽しむことに集中できます。",
+          "id": "intermediate-2026-11-30-s11",
+          "startMs": 51194,
+          "endMs": 56014,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "Performance",
-          "meaningJa": "パフォーマンス、実行力",
-          "exampleEn": "Good sleep improves work performance.",
-          "exampleJa": "十分な睡眠は仕事のパフォーマンスを向上させます。"
+          "word": "equally",
+          "meaningJa": "均等に",
+          "exampleEn": "Divide the cake equally.",
+          "exampleJa": "ケーキを均等に分けてください。"
         },
         {
-          "word": "Dehydration",
-          "meaningJa": "脱水症状",
-          "exampleEn": "Dehydration can cause dizziness.",
-          "exampleJa": "脱水症状はめまいを引き起こす可能性があります。"
+          "word": "instantly",
+          "meaningJa": "即座に",
+          "exampleEn": "The message was sent instantly.",
+          "exampleJa": "メッセージは即座に送信されました。"
         },
         {
-          "word": "Routine",
-          "meaningJa": "日課",
-          "exampleEn": "I have a morning exercise routine.",
-          "exampleJa": "私には朝の運動の日課があります。"
+          "word": "clarification",
+          "meaningJa": "明確化",
+          "exampleEn": "I need some clarification.",
+          "exampleJa": "少し説明（明確化）が必要です。"
         },
         {
-          "word": "Strategy",
-          "meaningJa": "戦略",
-          "exampleEn": "We need a new strategy for this project.",
-          "exampleJa": "このプロジェクトには新しい戦略が必要です。"
+          "word": "tension",
+          "meaningJa": "緊張",
+          "exampleEn": "There was tension in the room.",
+          "exampleJa": "部屋には緊張感がありました。"
         },
         {
-          "word": "Prioritize",
-          "meaningJa": "優先する",
-          "exampleEn": "You should prioritize your health.",
-          "exampleJa": "健康を優先すべきです。"
+          "word": "hesitate",
+          "meaningJa": "躊躇する",
+          "exampleEn": "Don't hesitate to call me.",
+          "exampleJa": "遠慮なく電話してください。"
         }
       ],
-      "id": "intermediate-2026-11-29",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/intermediate.m4a",
+      "id": "intermediate-2026-11-30",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/intermediate.m4a",
       "durationSeconds": 54
     },
     {
       "levelGroup": "advanced",
-      "title": "Optimizing Hydration and Energy at Work",
+      "title": "The Etiquette of Shared Expenses",
       "cefrLevel": "B2",
-      "summaryJa": "仕事中のエネルギー維持と最適な水分補給戦略について。",
+      "summaryJa": "グループでの会計におけるマナーと、円滑な人間関係を維持するためのコミュニケーション術を学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/hydration-at-work"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/splitting-a-bill"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Maintaining optimal hydration levels throughout the workday is essential for sustaining high energy and cognitive function.",
-          "translationJa": "仕事中に最適な水分レベルを維持することは、高いエネルギーと認知機能を維持するために不可欠です。",
-          "id": "advanced-2026-11-29-s01",
+          "text": "Navigating group finances requires a balance of practicality and social awareness among your peers.",
+          "translationJa": "グループの財政を管理するには、仲間内での実用性と社会的な配慮のバランスが必要です。",
+          "id": "advanced-2026-11-30-s01",
           "startMs": 0,
-          "endMs": 6146,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/advanced-s01.m4a"
+          "endMs": 5777,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many professionals mistakenly believe that caffeine can replace the need for pure water during busy hours.",
-          "translationJa": "多くのプロフェッショナルが、忙しい時間帯にはカフェインが純粋な水の代わりになると誤解しています。",
-          "id": "advanced-2026-11-29-s02",
-          "startMs": 6546,
-          "endMs": 12158,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/advanced-s02.m4a"
+          "text": "When dining out, the method of splitting the bill often reflects the group dynamic.",
+          "translationJa": "外食の際、会計を分担する方法はしばしばグループの力関係を反映します。",
+          "id": "advanced-2026-11-30-s02",
+          "startMs": 6177,
+          "endMs": 10475,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "While coffee provides a temporary boost, it does not provide the hydration your body truly requires.",
-          "translationJa": "コーヒーは一時的な活力を与えますが、体が真に必要とする水分補給は提供しません。",
-          "id": "advanced-2026-11-29-s03",
-          "startMs": 12558,
-          "endMs": 18528,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/advanced-s03.m4a"
+          "text": "Splitting the bill evenly is the most common approach for casual gatherings among friends.",
+          "translationJa": "割り勘は、友人同士のカジュアルな集まりにおいて最も一般的なアプローチです。",
+          "id": "advanced-2026-11-30-s03",
+          "startMs": 10875,
+          "endMs": 15463,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Chronic mild dehydration often manifests as afternoon brain fog or an inability to focus on tasks.",
-          "translationJa": "慢性的な軽い脱水症状は、しばしば午後の頭の霧やタスクに集中できない状態として現れます。",
-          "id": "advanced-2026-11-29-s04",
-          "startMs": 18928,
-          "endMs": 24952,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/advanced-s04.m4a"
+          "text": "However, transparency is essential when individual orders vary significantly in their total price.",
+          "translationJa": "しかし、個々の注文の合計金額に大きな差がある場合は、透明性が不可欠です。",
+          "id": "advanced-2026-11-30-s04",
+          "startMs": 15863,
+          "endMs": 21792,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Establishing a conscious habit of sipping water at regular intervals creates a more stable energy flow.",
-          "translationJa": "定期的に水を飲むという意識的な習慣を確立することで、より安定したエネルギーの流れが生まれます。",
-          "id": "advanced-2026-11-29-s05",
-          "startMs": 25352,
-          "endMs": 31003,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/advanced-s05.m4a"
+          "text": "It is polite to acknowledge if you ordered premium items that exceed the average cost.",
+          "translationJa": "平均費用を超える高級な品を注文した場合は、その旨を認めるのが礼儀です。",
+          "id": "advanced-2026-11-30-s05",
+          "startMs": 22192,
+          "endMs": 26705,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Positioning your water container in a visible spot serves as an effective visual cue for your brain.",
-          "translationJa": "水筒を目に見える場所に置くことは、脳にとって効果的な視覚的合図として機能します。",
-          "id": "advanced-2026-11-29-s06",
-          "startMs": 31403,
-          "endMs": 36465,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/advanced-s06.m4a"
+          "text": "Modern mobile applications facilitate seamless transfers, eliminating the need for awkward cash collection.",
+          "translationJa": "現代のモバイルアプリはシームレスな送金を促進し、気まずい現金回収の必要性を排除します。",
+          "id": "advanced-2026-11-30-s06",
+          "startMs": 27105,
+          "endMs": 33332,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Taking brief, intentional breaks to hydrate also allows you to mentally reset from complex project demands.",
-          "translationJa": "水分補給のために短く意図的な休憩を取ることは、複雑なプロジェクトの要求から精神的にリセットする時間にもなります。",
-          "id": "advanced-2026-11-29-s07",
-          "startMs": 36865,
-          "endMs": 43204,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/advanced-s07.m4a"
+          "text": "Proactive communication prevents potential misunderstandings that can arise from inconsistent financial expectations.",
+          "translationJa": "事前のコミュニケーションは、不一致な金銭的期待から生じる潜在的な誤解を防ぎます。",
+          "id": "advanced-2026-11-30-s07",
+          "startMs": 33732,
+          "endMs": 40487,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "If you find yourself feeling sluggish, a glass of cool water is often more effective than snacks.",
-          "translationJa": "もし体がだるいと感じるなら、冷たいコップ一杯の水は多くの場合、スナックよりも効果的です。",
-          "id": "advanced-2026-11-29-s08",
-          "startMs": 43604,
-          "endMs": 49046,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/advanced-s08.m4a"
+          "text": "If you are the one organizing the event, clarify the payment policy beforehand if necessary.",
+          "translationJa": "もしあなたがイベントの主催者なら、必要に応じて事前に支払い方針を明確にしてください。",
+          "id": "advanced-2026-11-30-s08",
+          "startMs": 40887,
+          "endMs": 46341,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Pay close attention to early indicators of fatigue rather than waiting until you feel severely thirsty.",
-          "translationJa": "激しい喉の渇きを感じるまで待つのではなく、疲労の初期兆候に細心の注意を払ってください。",
-          "id": "advanced-2026-11-29-s09",
-          "startMs": 49446,
-          "endMs": 54830,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/advanced-s09.m4a"
+          "text": "Maintaining a relaxed atmosphere is usually more important than calculating every single cent accurately.",
+          "translationJa": "リラックスした雰囲気を維持することは、1セント単位で正確に計算することよりも通常重要です。",
+          "id": "advanced-2026-11-30-s09",
+          "startMs": 46741,
+          "endMs": 52504,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Integrating these small adjustments into your daily schedule supports long-term wellness and professional success.",
-          "translationJa": "これらの小さな調整を日々のスケジュールに組み込むことは、長期的な健康と職業上の成功を支えます。",
-          "id": "advanced-2026-11-29-s10",
-          "startMs": 55230,
-          "endMs": 60997,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/advanced-s10.m4a"
+          "text": "Trust and consideration are the foundations of managing shared costs without damaging close friendships.",
+          "translationJa": "信頼と配慮は、親しい友情を損なうことなく共有コストを管理するための基盤です。",
+          "id": "advanced-2026-11-30-s10",
+          "startMs": 52904,
+          "endMs": 58558,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Ultimately, proactive self-care is the foundation for performing at your absolute best every single day.",
-          "translationJa": "結局のところ、能動的な自己管理こそが毎日最高のパフォーマンスを発揮するための基盤なのです。",
-          "id": "advanced-2026-11-29-s11",
-          "startMs": 61397,
-          "endMs": 67231,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/advanced-s11.m4a"
+          "text": "By handling money with maturity, you ensure that future outings remain stress-free and enjoyable.",
+          "translationJa": "お金を大人として扱うことで、将来の外出もストレスなく楽しいものに保てます。",
+          "id": "advanced-2026-11-30-s11",
+          "startMs": 58958,
+          "endMs": 64314,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Ultimately, the goal is to focus on shared experiences rather than the financial details.",
+          "translationJa": "結局のところ、目標は金銭的な詳細よりも共有された体験に集中することです。",
+          "id": "advanced-2026-11-30-s12",
+          "startMs": 64714,
+          "endMs": 69933,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "Cognitive",
-          "meaningJa": "認知の",
-          "exampleEn": "Exercise improves cognitive function.",
-          "exampleJa": "運動は認知機能を向上させます。"
+          "word": "navigating",
+          "meaningJa": "うまく対処する",
+          "exampleEn": "Navigating the situation was hard.",
+          "exampleJa": "その状況に対処するのは困難でした。"
         },
         {
-          "word": "Chronic",
-          "meaningJa": "慢性的な",
-          "exampleEn": "She suffers from chronic back pain.",
-          "exampleJa": "彼女は慢性的な腰痛に苦しんでいます。"
+          "word": "transparency",
+          "meaningJa": "透明性",
+          "exampleEn": "We need more transparency.",
+          "exampleJa": "もっと透明性が必要です。"
         },
         {
-          "word": "Cue",
-          "meaningJa": "合図、きっかけ",
-          "exampleEn": "The bell was a cue to start.",
-          "exampleJa": "ベルが開始の合図でした。"
+          "word": "facilitate",
+          "meaningJa": "促進する",
+          "exampleEn": "This tool facilitates learning.",
+          "exampleJa": "このツールは学習を促進します。"
         },
         {
-          "word": "Sluggish",
-          "meaningJa": "動きの鈍い、だるい",
-          "exampleEn": "I felt sluggish after lunch.",
-          "exampleJa": "昼食後に体がだるく感じました。"
+          "word": "proactive",
+          "meaningJa": "先を見越した",
+          "exampleEn": "Take a proactive approach.",
+          "exampleJa": "先を見越したアプローチを取りましょう。"
         },
         {
-          "word": "Proactive",
-          "meaningJa": "前向きな、能動的な",
-          "exampleEn": "We need a proactive approach.",
-          "exampleJa": "私たちは能動的なアプローチが必要です。"
+          "word": "maturity",
+          "meaningJa": "成熟",
+          "exampleEn": "He showed great maturity.",
+          "exampleJa": "彼は非常に成熟した態度を見せました。"
         }
       ],
-      "id": "advanced-2026-11-29",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-29/advanced.m4a",
-      "durationSeconds": 65
+      "id": "advanced-2026-11-30",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-11-30/advanced.m4a",
+      "durationSeconds": 68
     }
   ],
-  "topicCategory": "health_wellness"
+  "topicCategory": "business_money"
 }

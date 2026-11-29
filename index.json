@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-11-28T15:02:15Z",
-  "latestLessonDate": "2026-11-29",
+  "generatedAtUtc": "2026-11-29T15:01:10Z",
+  "latestLessonDate": "2026-11-30",
   "days": [
+    {
+      "lessonDate": "2026-11-30",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-30.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Splitting the Dinner Bill",
+          "durationSeconds": 31,
+          "summaryJa": "友人との食事で会計を公平に分けるための基本的なフレーズを学びます。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Managing Group Expenses",
+          "durationSeconds": 54,
+          "summaryJa": "グループでの支払いや経費精算をスムーズに行うための実用的な表現を学びます。"
+        },
+        {
+          "level": "advanced",
+          "title": "The Etiquette of Shared Expenses",
+          "durationSeconds": 68,
+          "summaryJa": "グループでの会計におけるマナーと、円滑な人間関係を維持するためのコミュニケーション術を学びます。"
+        }
+      ],
+      "topicCategory": "business_money"
+    },
     {
       "lessonDate": "2026-11-29",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-29.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -678,32 +704,6 @@
         }
       ],
       "topicCategory": "business_money"
-    },
-    {
-      "lessonDate": "2026-10-30",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-10-30.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Taking Stretch Breaks at Your Desk",
-          "durationSeconds": 32,
-          "summaryJa": "デスクワーク中の簡単なストレッチと姿勢の改善方法について学びます。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Taking Stretch Breaks at Your Desk",
-          "durationSeconds": 47,
-          "summaryJa": "デスクワークによる体の凝りを防ぐための、効果的なストレッチの習慣について学びます。"
-        },
-        {
-          "level": "advanced",
-          "title": "Taking Stretch Breaks at Your Desk",
-          "durationSeconds": 64,
-          "summaryJa": "デスクワーク中の健康管理として、効率的なストレッチと作業環境の最適化について学びます。"
-        }
-      ],
-      "topicCategory": "health_wellness"
     }
   ]
 }
