@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-11-29T15:01:10Z",
-  "latestLessonDate": "2026-11-30",
+  "generatedAtUtc": "2026-11-30T15:01:51Z",
+  "latestLessonDate": "2026-12-01",
   "days": [
+    {
+      "lessonDate": "2026-12-01",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-01.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Simple Desk Stretches for You",
+          "durationSeconds": 33,
+          "summaryJa": "デスクワーク中にできる簡単なストレッチの方法と、その重要性について学びます。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Maintaining Wellness Through Desk Stretches",
+          "durationSeconds": 53,
+          "summaryJa": "デスクワーク中の姿勢を改善し、定期的なストレッチで体の健康を維持する方法を解説します。"
+        },
+        {
+          "level": "advanced",
+          "title": "Optimizing Your Desk Ergonomics and Movement",
+          "durationSeconds": 63,
+          "summaryJa": "デスク環境の最適化と、日々のルーチンに取り入れるべき効果的なストレッチの重要性を解説します。"
+        }
+      ],
+      "topicCategory": "health_wellness"
+    },
     {
       "lessonDate": "2026-11-30",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-30.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -678,32 +704,6 @@
         }
       ],
       "topicCategory": "science_technology"
-    },
-    {
-      "lessonDate": "2026-10-31",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-10-31.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Planning a Simple Monthly Budget",
-          "durationSeconds": 35,
-          "summaryJa": "月々の予算を立てるための実践的なヒントと、支出を管理して貯金をする方法について。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Creating an Effective Monthly Budget",
-          "durationSeconds": 54,
-          "summaryJa": "効果的な月間予算の立て方と、賢い支出管理のためのステップ。"
-        },
-        {
-          "level": "advanced",
-          "title": "Mastering Personal Financial Management",
-          "durationSeconds": 64,
-          "summaryJa": "個人の財務管理をマスターし、持続可能な節約と将来の計画を立てるための戦略。"
-        }
-      ],
-      "topicCategory": "business_money"
     }
   ]
 }

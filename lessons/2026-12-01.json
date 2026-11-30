@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2026-11-30T15:01:51Z",
+  "lessonDate": "2026-12-01",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Simple Desk Stretches for You",
+      "cefrLevel": "A2",
+      "summaryJa": "デスクワーク中にできる簡単なストレッチの方法と、その重要性について学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/stretch-breaks"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Do you often feel tired when sitting at your desk all day long?",
+          "translationJa": "一日中デスクに座っていると、よく疲れを感じませんか？",
+          "id": "beginner-2026-12-01-s01",
+          "startMs": 0,
+          "endMs": 3301,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Sitting for many hours can make your back and neck feel very stiff.",
+          "translationJa": "長時間座っていると、背中や首がとても凝り固まってしまいます。",
+          "id": "beginner-2026-12-01-s02",
+          "startMs": 3701,
+          "endMs": 7106,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "It is important to take short breaks to move your body during work.",
+          "translationJa": "仕事中に体を動かすための短い休憩を取ることは重要です。",
+          "id": "beginner-2026-12-01-s03",
+          "startMs": 7506,
+          "endMs": 10928,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "You can start by stretching your arms high above your head right now.",
+          "translationJa": "今すぐ頭の上で腕を高く伸ばすストレッチから始めてみましょう。",
+          "id": "beginner-2026-12-01-s04",
+          "startMs": 11328,
+          "endMs": 14815,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Then try to turn your head slowly from the left to the right.",
+          "translationJa": "次に、頭をゆっくりと左から右へ回してみてください。",
+          "id": "beginner-2026-12-01-s05",
+          "startMs": 15215,
+          "endMs": 18046,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "These small movements will help your muscles feel much better and more relaxed.",
+          "translationJa": "こうした小さな動きが、筋肉をより良い状態にし、リラックスさせる助けになります。",
+          "id": "beginner-2026-12-01-s06",
+          "startMs": 18446,
+          "endMs": 22357,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "You should try to do these simple stretches every single hour at work.",
+          "translationJa": "仕事中、一時間ごとにこれらの簡単なストレッチを試すべきです。",
+          "id": "beginner-2026-12-01-s07",
+          "startMs": 22757,
+          "endMs": 26302,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Drinking enough water throughout the day is also a good way to stay healthy.",
+          "translationJa": "一日を通して十分な水を飲むことも、健康を維持する良い方法です。",
+          "id": "beginner-2026-12-01-s08",
+          "startMs": 26702,
+          "endMs": 30398,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Taking care of your body will make your work day much more productive.",
+          "translationJa": "体をケアすることは、あなたの仕事の日をより生産的にするでしょう。",
+          "id": "beginner-2026-12-01-s09",
+          "startMs": 30798,
+          "endMs": 34188,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/beginner-s09.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "stiff",
+          "meaningJa": "凝った、硬い",
+          "exampleEn": "My neck feels stiff.",
+          "exampleJa": "首が凝っています。"
+        },
+        {
+          "word": "productive",
+          "meaningJa": "生産的な",
+          "exampleEn": "I had a productive day.",
+          "exampleJa": "生産的な一日でした。"
+        },
+        {
+          "word": "muscle",
+          "meaningJa": "筋肉",
+          "exampleEn": "Stretch your muscles.",
+          "exampleJa": "筋肉を伸ばしてください。"
+        },
+        {
+          "word": "throughout",
+          "meaningJa": "〜の間中",
+          "exampleEn": "Stay hydrated throughout the day.",
+          "exampleJa": "一日中水分補給をしてください。"
+        },
+        {
+          "word": "relaxed",
+          "meaningJa": "リラックスした",
+          "exampleEn": "I feel relaxed now.",
+          "exampleJa": "今はリラックスしています。"
+        }
+      ],
+      "id": "beginner-2026-12-01",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/beginner.m4a",
+      "durationSeconds": 33
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "Maintaining Wellness Through Desk Stretches",
+      "cefrLevel": "B1",
+      "summaryJa": "デスクワーク中の姿勢を改善し、定期的なストレッチで体の健康を維持する方法を解説します。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/stretch-breaks"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Many people spend long hours working at a computer without taking any movement breaks.",
+          "translationJa": "多くの人が、休憩を取らずに長時間コンピューターの前で作業をしています。",
+          "id": "intermediate-2026-12-01-s01",
+          "startMs": 0,
+          "endMs": 4660,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "This sedentary lifestyle often leads to chronic neck pain and significant lower back discomfort.",
+          "translationJa": "このような座りっぱなしの生活習慣は、慢性的な首の痛みや腰の大きな不快感につながります。",
+          "id": "intermediate-2026-12-01-s02",
+          "startMs": 5060,
+          "endMs": 10422,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "However, you can easily improve your physical well-being with some simple and effective stretches.",
+          "translationJa": "しかし、いくつかの簡単で効果的なストレッチで、身体の健康状態を簡単に改善できます。",
+          "id": "intermediate-2026-12-01-s03",
+          "startMs": 10822,
+          "endMs": 15927,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Start by gently rolling your shoulders backward to release the tension built up from typing.",
+          "translationJa": "タイピングで溜まった緊張をほぐすために、肩をゆっくり後ろに回すことから始めましょう。",
+          "id": "intermediate-2026-12-01-s04",
+          "startMs": 16327,
+          "endMs": 21008,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Next, place your hands behind your head and open your chest to improve your posture.",
+          "translationJa": "次に、頭の後ろで手を組み、胸を開いて姿勢を改善してください。",
+          "id": "intermediate-2026-12-01-s05",
+          "startMs": 21408,
+          "endMs": 25827,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "These movements take less than two minutes but provide immediate relief for your tired muscles.",
+          "translationJa": "これらの動きは2分もかかりませんが、疲れた筋肉に即座の安らぎを与えてくれます。",
+          "id": "intermediate-2026-12-01-s06",
+          "startMs": 26227,
+          "endMs": 31055,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Setting a timer on your phone can remind you to stand up every hour consistently.",
+          "translationJa": "電話でタイマーをセットすれば、一時間ごとに立ち上がることを継続的に思い出せます。",
+          "id": "intermediate-2026-12-01-s07",
+          "startMs": 31455,
+          "endMs": 35719,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Even a short walk to the kitchen for water can help your blood circulation improve.",
+          "translationJa": "キッチンへ水を汲みに行くような短い散歩でさえ、血行を改善する助けになります。",
+          "id": "intermediate-2026-12-01-s08",
+          "startMs": 36119,
+          "endMs": 40307,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Consistent small habits are the best way to prevent long-term health issues at the office.",
+          "translationJa": "一貫した小さな習慣こそが、オフィスでの長期的な健康問題を予防する最良の方法です。",
+          "id": "intermediate-2026-12-01-s09",
+          "startMs": 40707,
+          "endMs": 45362,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Prioritizing your comfort will help you stay focused and energetic until the end of work.",
+          "translationJa": "快適さを優先することで、仕事の終わりまで集中力と活力を保てるようになります。",
+          "id": "intermediate-2026-12-01-s10",
+          "startMs": 45762,
+          "endMs": 50450,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Take a moment today to prioritize your health and feel the difference in your body.",
+          "translationJa": "今日、少し時間を取って自分の健康を優先し、体の変化を感じてみてください。",
+          "id": "intermediate-2026-12-01-s11",
+          "startMs": 50850,
+          "endMs": 54925,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/intermediate-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "sedentary",
+          "meaningJa": "座りがちな",
+          "exampleEn": "A sedentary job can be tiring.",
+          "exampleJa": "座りっぱなしの仕事は疲れることがあります。"
+        },
+        {
+          "word": "chronic",
+          "meaningJa": "慢性の",
+          "exampleEn": "He suffers from chronic back pain.",
+          "exampleJa": "彼は慢性の腰痛に苦しんでいます。"
+        },
+        {
+          "word": "tension",
+          "meaningJa": "緊張",
+          "exampleEn": "Massage helps release tension.",
+          "exampleJa": "マッサージは緊張をほぐすのに役立ちます。"
+        },
+        {
+          "word": "consistent",
+          "meaningJa": "一貫した、絶え間ない",
+          "exampleEn": "Be consistent with your exercise.",
+          "exampleJa": "運動を継続的に行いましょう。"
+        },
+        {
+          "word": "energetic",
+          "meaningJa": "活気に満ちた",
+          "exampleEn": "I feel very energetic today.",
+          "exampleJa": "今日はとても活気を感じます。"
+        }
+      ],
+      "id": "intermediate-2026-12-01",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/intermediate.m4a",
+      "durationSeconds": 53
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Optimizing Your Desk Ergonomics and Movement",
+      "cefrLevel": "B2",
+      "summaryJa": "デスク環境の最適化と、日々のルーチンに取り入れるべき効果的なストレッチの重要性を解説します。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/stretch-breaks"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Maintaining a healthy body while working at a desk requires proactive planning and daily awareness.",
+          "translationJa": "デスクワーク中に健康な体を維持するには、事前の計画と日々の意識が必要です。",
+          "id": "advanced-2026-12-01-s01",
+          "startMs": 0,
+          "endMs": 5136,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Prolonged sitting negatively impacts your posture and often results in significant musculoskeletal strain over time.",
+          "translationJa": "長時間座り続けることは姿勢に悪影響を及ぼし、時間の経過とともに大きな筋肉の負担となります。",
+          "id": "advanced-2026-12-01-s02",
+          "startMs": 5536,
+          "endMs": 11989,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "To mitigate these effects, integrate short movement breaks into your schedule at regular hourly intervals.",
+          "translationJa": "これらの影響を軽減するために、一時間おきの定期的なスケジュールに短い休憩を取り入れましょう。",
+          "id": "advanced-2026-12-01-s03",
+          "startMs": 12389,
+          "endMs": 18124,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Focus on movements that target the neck, shoulders, and lower back to alleviate daily stiffness.",
+          "translationJa": "日々の凝りを緩和するために、首、肩、腰をターゲットにした動きに集中してください。",
+          "id": "advanced-2026-12-01-s04",
+          "startMs": 18524,
+          "endMs": 24110,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Simple stretches, such as gentle neck tilts or spinal twists, can effectively restore your natural range.",
+          "translationJa": "首を優しく傾けたり背骨をひねったりする簡単なストレッチは、自然な可動域を効果的に回復させます。",
+          "id": "advanced-2026-12-01-s05",
+          "startMs": 24510,
+          "endMs": 30933,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Additionally, ensuring your monitor is at eye level prevents you from hunching over your keyboard.",
+          "translationJa": "さらに、モニターを目の高さに保つことで、キーボードの上で猫背になることを防げます。",
+          "id": "advanced-2026-12-01-s06",
+          "startMs": 31333,
+          "endMs": 36252,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "These ergonomic adjustments combined with active stretching create a much healthier and sustainable workspace environment.",
+          "translationJa": "これらの人間工学に基づいた調整とアクティブなストレッチを組み合わせることで、より健康的で持続可能なワークスペースが生まれます。",
+          "id": "advanced-2026-12-01-s07",
+          "startMs": 36652,
+          "endMs": 43036,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "You will likely notice an increase in your mental clarity and overall productivity throughout the day.",
+          "translationJa": "一日を通して、精神的な明晰さと全体的な生産性の向上に気づくはずです。",
+          "id": "advanced-2026-12-01-s08",
+          "startMs": 43436,
+          "endMs": 48479,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Consistency is the most vital component when trying to build these long-term healthy office habits.",
+          "translationJa": "こうした長期的な健康習慣を構築する上で、一貫性が最も重要な要素となります。",
+          "id": "advanced-2026-12-01-s09",
+          "startMs": 48879,
+          "endMs": 54184,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Do not wait until you feel discomfort to start taking care of your physical well-being today.",
+          "translationJa": "不快感を感じるまで待たずに、今日から身体の健康を大切にすることに取り組みましょう。",
+          "id": "advanced-2026-12-01-s10",
+          "startMs": 54584,
+          "endMs": 59464,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Taking small, intentional steps will yield positive results for your body and your professional life.",
+          "translationJa": "小さく意識的な一歩を踏み出すことが、あなたの体と職業生活に良い結果をもたらします。",
+          "id": "advanced-2026-12-01-s11",
+          "startMs": 59864,
+          "endMs": 65344,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/advanced-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "proactive",
+          "meaningJa": "前向きな、先を見越した",
+          "exampleEn": "Be proactive about your health.",
+          "exampleJa": "健康に対して前向きに取り組みましょう。"
+        },
+        {
+          "word": "mitigate",
+          "meaningJa": "軽減する",
+          "exampleEn": "We must mitigate the risks.",
+          "exampleJa": "リスクを軽減しなければなりません。"
+        },
+        {
+          "index": 2,
+          "word": "alleviate",
+          "meaningJa": "緩和する",
+          "exampleEn": "Stretching helps alleviate pain.",
+          "exampleJa": "ストレッチは痛みを和らげる助けになります。"
+        },
+        {
+          "word": "ergonomic",
+          "meaningJa": "人間工学に基づいた",
+          "exampleEn": "Use an ergonomic chair.",
+          "exampleJa": "人間工学に基づいた椅子を使ってください。"
+        },
+        {
+          "word": "hunch",
+          "meaningJa": "背中を丸める",
+          "exampleEn": "Don't hunch over your desk.",
+          "exampleJa": "机の上で背中を丸めないでください。"
+        }
+      ],
+      "id": "advanced-2026-12-01",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-01/advanced.m4a",
+      "durationSeconds": 63
+    }
+  ],
+  "topicCategory": "health_wellness"
+}
