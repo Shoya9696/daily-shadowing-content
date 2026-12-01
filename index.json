@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-11-30T15:01:51Z",
-  "latestLessonDate": "2026-12-01",
+  "generatedAtUtc": "2026-12-01T15:01:57Z",
+  "latestLessonDate": "2026-12-02",
   "days": [
+    {
+      "lessonDate": "2026-12-02",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-02.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Creating Your First Monthly Budget",
+          "durationSeconds": 29,
+          "summaryJa": "毎月の予算を立てるためのシンプルで実践的なアドバイス。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Practical Tips for Better Budgeting",
+          "durationSeconds": 44,
+          "summaryJa": "支出を把握し、無理なく貯蓄を増やすための実践的なステップ。"
+        },
+        {
+          "level": "advanced",
+          "title": "Mastering Your Monthly Personal Budget",
+          "durationSeconds": 62,
+          "summaryJa": "月々の予算管理を効率的に行い、貯蓄を増やすための実践的なアドバイス。"
+        }
+      ],
+      "topicCategory": "business_money"
+    },
     {
       "lessonDate": "2026-12-01",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-01.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -678,32 +704,6 @@
         }
       ],
       "topicCategory": "health_wellness"
-    },
-    {
-      "lessonDate": "2026-11-01",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-01.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Organizing Your Digital Study Space",
-          "durationSeconds": 32,
-          "summaryJa": "デジタル学習ツールを整理して、効率的に勉強する方法について学びます。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Mastering Your Digital Study Workflow",
-          "durationSeconds": 54,
-          "summaryJa": "デジタル学習環境を整え、学習効率を最大化するためのステップを紹介します。"
-        },
-        {
-          "level": "advanced",
-          "title": "Mastering Digital Study Tools",
-          "durationSeconds": 65,
-          "summaryJa": "デジタル学習ツールを活用して、効率的に学習を管理し、記憶を定着させるための実践的なアドバイス。"
-        }
-      ],
-      "topicCategory": "science_technology"
     }
   ]
 }
