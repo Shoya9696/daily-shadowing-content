@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-04T00:14:36Z",
-  "latestLessonDate": "2026-12-03",
+  "generatedAtUtc": "2026-12-04T00:16:18Z",
+  "latestLessonDate": "2026-12-04",
   "days": [
+    {
+      "lessonDate": "2026-12-04",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-04.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Saying No With Kindness",
+          "durationSeconds": 32,
+          "summaryJa": "断ることは難しいですが、丁寧な表現を使えば相手との関係を良好に保てます。"
+        },
+        {
+          "level": "intermediate",
+          "title": "The Art of Refusing Requests",
+          "durationSeconds": 55,
+          "summaryJa": "相手に不快感を与えずに、自分の意思を伝えるための丁寧な断り方の技術を紹介します。"
+        },
+        {
+          "level": "advanced",
+          "title": "The Art of Saying No",
+          "durationSeconds": 70,
+          "summaryJa": "断ることは人間関係を維持する上で重要なスキルです。相手を尊重しつつ、明確に自分の意思を伝えるための洗練された表現を学びます。"
+        }
+      ],
+      "topicCategory": "communication_relationships"
+    },
     {
       "lessonDate": "2026-12-03",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-03.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",

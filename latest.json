@@ -1,434 +1,434 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-04T00:14:36Z",
-  "lessonDate": "2026-12-03",
+  "generatedAtUtc": "2026-12-04T00:16:18Z",
+  "lessonDate": "2026-12-04",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Sorting Your Daily Trash",
+      "title": "Saying No With Kindness",
       "cefrLevel": "A2",
-      "summaryJa": "ゴミの分別方法と、環境に優しい生活を送るためのヒントについて学びます。",
+      "summaryJa": "断ることは難しいですが、丁寧な表現を使えば相手との関係を良好に保てます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/recycling-basics"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/saying-no-politely"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Living in a new city often means learning new recycling rules.",
-          "translationJa": "新しい街に住むということは、新しいゴミの分別ルールを学ぶことを意味します。",
-          "id": "beginner-2026-12-03-s01",
+          "text": "Sometimes it is difficult to say no to other people.",
+          "translationJa": "時々、他の人にノーと言うのは難しいことです。",
+          "id": "beginner-2026-12-04-s01",
           "startMs": 0,
-          "endMs": 3232,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/beginner-s01.m4a"
+          "endMs": 2859,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Sorting your household waste helps protect our beautiful local environment today.",
-          "translationJa": "家庭ゴミを分別することは、今日の美しい地域の環境を守る助けになります。",
-          "id": "beginner-2026-12-03-s02",
-          "startMs": 3632,
-          "endMs": 8081,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/beginner-s02.m4a"
+          "text": "You might feel worried about hurting someone else's feelings today.",
+          "translationJa": "今日、誰かの感情を傷つけることを心配するかもしれません。",
+          "id": "beginner-2026-12-04-s02",
+          "startMs": 3259,
+          "endMs": 6711,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "You should check the labels on every plastic bottle very carefully.",
-          "translationJa": "すべてのペットボトルのラベルを非常によく確認する必要があります。",
-          "id": "beginner-2026-12-03-s03",
-          "startMs": 8481,
-          "endMs": 11933,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/beginner-s03.m4a"
+          "text": "However, you can learn to decline requests in a kind way.",
+          "translationJa": "しかし、親切な方法で依頼を断ることを学べます。",
+          "id": "beginner-2026-12-04-s03",
+          "startMs": 7111,
+          "endMs": 10510,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Most cities ask people to wash containers before putting them away.",
-          "translationJa": "ほとんどの都市では、容器を捨てる前に洗うよう人々に求めています。",
-          "id": "beginner-2026-12-03-s04",
-          "startMs": 12333,
-          "endMs": 16041,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/beginner-s04.m4a"
+          "text": "First, you should start by saying thank you to the person.",
+          "translationJa": "まず、その人に感謝を伝えることから始めるべきです。",
+          "id": "beginner-2026-12-04-s04",
+          "startMs": 10910,
+          "endMs": 14093,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Paper and glass usually go into different bins near your home.",
-          "translationJa": "紙やガラスは通常、家の近くの別のゴミ箱に入れられます。",
-          "id": "beginner-2026-12-03-s05",
-          "startMs": 16441,
-          "endMs": 19608,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/beginner-s05.m4a"
+          "text": "This shows that you appreciate them asking for your own help.",
+          "translationJa": "これはあなたが助けを求められたことに感謝していることを示します。",
+          "id": "beginner-2026-12-04-s05",
+          "startMs": 14493,
+          "endMs": 17568,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "It is important to follow these simple rules every single day.",
-          "translationJa": "これらの簡単なルールを毎日守ることが大切です。",
-          "id": "beginner-2026-12-03-s06",
-          "startMs": 20008,
-          "endMs": 23221,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/beginner-s06.m4a"
+          "text": "Then, explain clearly that you are not available right now today.",
+          "translationJa": "それから、今は都合がつかないことをはっきりと説明してください。",
+          "id": "beginner-2026-12-04-s06",
+          "startMs": 17968,
+          "endMs": 21763,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Reducing the amount of trash makes a big difference for everyone.",
-          "translationJa": "ゴミの量を減らすことは、みんなにとって大きな違いを生みます。",
-          "id": "beginner-2026-12-03-s07",
-          "startMs": 23621,
-          "endMs": 26937,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/beginner-s07.m4a"
+          "text": "You do not need to give a very long or complicated excuse.",
+          "translationJa": "とても長く複雑な言い訳をする必要はありません。",
+          "id": "beginner-2026-12-04-s07",
+          "startMs": 22163,
+          "endMs": 25476,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Reusable bags are a great way to avoid using plastic bags.",
-          "translationJa": "再利用可能なバッグは、ビニール袋の使用を避けるための素晴らしい方法です。",
-          "id": "beginner-2026-12-03-s08",
-          "startMs": 27337,
-          "endMs": 30792,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/beginner-s08.m4a"
+          "text": "A simple honest answer is often the best choice for everyone.",
+          "translationJa": "シンプルで正直な答えが、多くの場合誰にとっても最良の選択です。",
+          "id": "beginner-2026-12-04-s08",
+          "startMs": 25876,
+          "endMs": 29123,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Small habits can lead to a much cleaner world for us.",
-          "translationJa": "小さな習慣が、私たちにとってよりきれいな世界につながるのです。",
-          "id": "beginner-2026-12-03-s09",
-          "startMs": 31192,
-          "endMs": 34166,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/beginner-s09.m4a"
+          "text": "Good communication helps you keep strong relationships with your good friends.",
+          "translationJa": "良いコミュニケーションは、親しい友人との強い関係を保つのに役立ちます。",
+          "id": "beginner-2026-12-04-s09",
+          "startMs": 29523,
+          "endMs": 33451,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "recycle",
-          "meaningJa": "リサイクルする",
-          "exampleEn": "We should recycle our paper.",
-          "exampleJa": "紙をリサイクルすべきです。"
+          "word": "decline",
+          "meaningJa": "断る",
+          "exampleEn": "I must decline your invitation.",
+          "exampleJa": "招待をお断りしなければなりません。"
         },
         {
-          "word": "sort",
-          "meaningJa": "分別する",
-          "exampleEn": "Please sort the waste properly.",
-          "exampleJa": "ゴミを適切に分別してください。"
+          "word": "appreciate",
+          "meaningJa": "感謝する",
+          "exampleEn": "I appreciate your hard work.",
+          "exampleJa": "あなたの頑張りに感謝します。"
         },
         {
-          "word": "container",
-          "meaningJa": "容器",
-          "exampleEn": "Wash the food container first.",
-          "exampleJa": "先に食品容器を洗ってください。"
+          "word": "available",
+          "meaningJa": "都合がつく",
+          "exampleEn": "Are you available tomorrow?",
+          "exampleJa": "明日は都合がつきますか？"
         },
         {
-          "word": "reusable",
-          "meaningJa": "再利用可能な",
-          "exampleEn": "I use a reusable water bottle.",
-          "exampleJa": "私は再利用可能な水筒を使っています。"
+          "word": "complicated",
+          "meaningJa": "複雑な",
+          "exampleEn": "The plan is not complicated.",
+          "exampleJa": "その計画は複雑ではありません。"
         },
         {
-          "word": "habit",
-          "meaningJa": "習慣",
-          "exampleEn": "Good habits are very healthy.",
-          "exampleJa": "良い習慣はとても健康的です。"
+          "word": "relationship",
+          "meaningJa": "関係",
+          "exampleEn": "They have a great relationship.",
+          "exampleJa": "彼らは素晴らしい関係を築いています。"
         }
       ],
-      "id": "beginner-2026-12-03",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/beginner.m4a",
-      "durationSeconds": 33
+      "id": "beginner-2026-12-04",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner.m4a",
+      "durationSeconds": 32
     },
     {
       "levelGroup": "intermediate",
-      "title": "Developing Sustainable Habits at Home",
+      "title": "The Art of Refusing Requests",
       "cefrLevel": "B1",
-      "summaryJa": "ゴミを減らし、持続可能な生活を送るための家庭での実践的な習慣について解説します。",
+      "summaryJa": "相手に不快感を与えずに、自分の意思を伝えるための丁寧な断り方の技術を紹介します。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/recycling-basics"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/saying-no-politely"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Managing household waste is a vital step toward living a more sustainable life.",
-          "translationJa": "家庭ゴミを管理することは、より持続可能な生活を送るための重要な一歩です。",
-          "id": "intermediate-2026-12-03-s01",
+          "text": "Many people find it very challenging to decline requests from friends or colleagues.",
+          "translationJa": "多くの人は友人や同僚からの頼みを断るのが非常に難しいと感じています。",
+          "id": "intermediate-2026-12-04-s01",
           "startMs": 0,
-          "endMs": 4300,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/intermediate-s01.m4a"
+          "endMs": 4544,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many people find it confusing to sort trash when they move to new areas.",
-          "translationJa": "多くの人は、新しい地域に引っ越したときにゴミを分別することに戸惑いを感じます。",
-          "id": "intermediate-2026-12-03-s02",
-          "startMs": 4700,
-          "endMs": 8570,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/intermediate-s02.m4a"
+          "text": "The fear of appearing rude often leads us to say yes too frequently.",
+          "translationJa": "失礼だと思われることへの恐怖から、私たちは頻繁にイエスと言ってしまいがちです。",
+          "id": "intermediate-2026-12-04-s02",
+          "startMs": 4944,
+          "endMs": 8393,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "However, understanding the local guidelines makes the process much easier to follow consistently.",
-          "translationJa": "しかし、地域のガイドラインを理解することで、その過程を一貫して守ることがずっと簡単になります。",
-          "id": "intermediate-2026-12-03-s03",
-          "startMs": 8970,
-          "endMs": 14632,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/intermediate-s03.m4a"
+          "text": "However, being honest about your limits is actually essential for healthy long-term relationships.",
+          "translationJa": "しかし、自分の限界について正直であることは、長期的な健全な関係には不可欠です。",
+          "id": "intermediate-2026-12-04-s03",
+          "startMs": 8793,
+          "endMs": 14270,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Before you throw away any plastic bottles, please remove the caps and labels.",
-          "translationJa": "ペットボトルを捨てる前に、キャップとラベルを取り外してください。",
-          "id": "intermediate-2026-12-03-s04",
-          "startMs": 15032,
-          "endMs": 19355,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/intermediate-s04.m4a"
+          "text": "The most effective method is to offer a soft refusal followed by an explanation.",
+          "translationJa": "最も効果的な方法は、柔らかい拒絶の後に理由を付け加えることです。",
+          "id": "intermediate-2026-12-04-s04",
+          "startMs": 14670,
+          "endMs": 19175,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "You should also rinse the bottles to keep the recycling bins clean and hygienic.",
-          "translationJa": "また、リサイクル箱を清潔で衛生的に保つために、ボトルをすすぐべきです。",
-          "id": "intermediate-2026-12-03-s05",
-          "startMs": 19755,
-          "endMs": 23939,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/intermediate-s05.m4a"
+          "text": "Start by expressing gratitude for the invitation or the opportunity to help them out.",
+          "translationJa": "まず、招待や手伝う機会を与えてくれたことへの感謝を伝えることから始めましょう。",
+          "id": "intermediate-2026-12-04-s05",
+          "startMs": 19575,
+          "endMs": 24279,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Reducing waste starts with thinking about what we buy at the local supermarket.",
-          "translationJa": "ゴミを減らすことは、地元のスーパーで何を買うかを考えることから始まります。",
-          "id": "intermediate-2026-12-03-s06",
-          "startMs": 24339,
-          "endMs": 28433,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/intermediate-s06.m4a"
+          "text": "Next, state your inability to commit clearly without sounding overly apologetic or defensive today.",
+          "translationJa": "次に、過度に謝ったり弁解したりすることなく、引き受けられない旨を明確に伝えます。",
+          "id": "intermediate-2026-12-04-s06",
+          "startMs": 24679,
+          "endMs": 30677,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Buying items with less packaging can significantly lower your daily contribution to trash.",
-          "translationJa": "包装が少ない商品を買うことで、日々のゴミの排出量を大幅に減らすことができます。",
-          "id": "intermediate-2026-12-03-s07",
-          "startMs": 28833,
-          "endMs": 33795,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/intermediate-s07.m4a"
+          "text": "If you genuinely want to help, suggest an alternative time or a different solution.",
+          "translationJa": "もし心から手伝いたいのであれば、別の時間や異なる解決策を提案してください。",
+          "id": "intermediate-2026-12-04-s07",
+          "startMs": 31077,
+          "endMs": 35776,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Many communities offer helpful workshops to teach residents about proper waste disposal techniques.",
-          "translationJa": "多くのコミュニティでは、適切なゴミ処理技術を住民に教えるための役立つワークショップを提供しています。",
-          "id": "intermediate-2026-12-03-s08",
-          "startMs": 34195,
-          "endMs": 39830,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/intermediate-s08.m4a"
+          "text": "This approach demonstrates that you still value the person despite your current busy schedule.",
+          "translationJa": "このアプローチは、現在の忙しいスケジュールにもかかわらず相手を大切にしていることを示します。",
+          "id": "intermediate-2026-12-04-s08",
+          "startMs": 36176,
+          "endMs": 40900,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Participating in these events can help you feel more connected to your local community.",
-          "translationJa": "これらのイベントに参加することは、地域社会とのつながりを感じる助けになります。",
-          "id": "intermediate-2026-12-03-s09",
-          "startMs": 40230,
-          "endMs": 44723,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/intermediate-s09.m4a"
+          "text": "Remember that setting boundaries is a sign of self-respect that others will eventually understand.",
+          "translationJa": "境界線を引くことは、他人が最終的に理解してくれる自尊心の表れであることを覚えておいてください。",
+          "id": "intermediate-2026-12-04-s09",
+          "startMs": 41300,
+          "endMs": 46300,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Small changes in our daily routines will protect the environment for future generations.",
-          "translationJa": "私たちの日常生活における小さな変化が、将来の世代のために環境を守ることになります。",
-          "id": "intermediate-2026-12-03-s10",
-          "startMs": 45123,
-          "endMs": 50071,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/intermediate-s10.m4a"
+          "text": "By communicating your needs calmly, you can maintain trust while protecting your own time.",
+          "translationJa": "自分のニーズを冷静に伝えることで、自分の時間を守りながら信頼を維持できます。",
+          "id": "intermediate-2026-12-04-s10",
+          "startMs": 46700,
+          "endMs": 51697,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Consistency is truly the key to making a positive impact on the planet.",
-          "translationJa": "継続こそが、地球に良い影響を与えるための鍵となります。",
-          "id": "intermediate-2026-12-03-s11",
-          "startMs": 50471,
-          "endMs": 54407,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/intermediate-s11.m4a"
+          "text": "Practice makes this process much easier and more natural in your everyday social interactions.",
+          "translationJa": "練習することで、このプロセスは日常の社交的なやり取りにおいてずっと簡単で自然になります。",
+          "id": "intermediate-2026-12-04-s11",
+          "startMs": 52097,
+          "endMs": 57215,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "sustainable",
-          "meaningJa": "持続可能な",
-          "exampleEn": "We need sustainable energy sources.",
-          "exampleJa": "持続可能なエネルギー源が必要です。"
+          "word": "challenging",
+          "meaningJa": "難しい、やりがいのある",
+          "exampleEn": "Learning a new language is challenging.",
+          "exampleJa": "新しい言語を学ぶことは難しいです。"
         },
         {
-          "word": "guideline",
-          "meaningJa": "指針、ガイドライン",
-          "exampleEn": "Follow the safety guidelines.",
-          "exampleJa": "安全ガイドラインに従ってください。"
+          "word": "frequently",
+          "meaningJa": "頻繁に",
+          "exampleEn": "I visit that cafe frequently.",
+          "exampleJa": "私はそのカフェに頻繁に行きます。"
         },
         {
-          "word": "rinse",
-          "meaningJa": "すすぐ",
-          "exampleEn": "Rinse the cup after use.",
-          "exampleJa": "使用後にコップをすすいでください。"
+          "word": "essential",
+          "meaningJa": "不可欠な",
+          "exampleEn": "Trust is essential for a team.",
+          "exampleJa": "チームには信頼が不可欠です。"
         },
         {
-          "word": "packaging",
-          "meaningJa": "包装",
-          "exampleEn": "This product has too much packaging.",
-          "exampleJa": "この製品は包装が多すぎます。"
+          "word": "alternative",
+          "meaningJa": "代わりの",
+          "exampleEn": "Do you have an alternative plan?",
+          "exampleJa": "代わりの計画はありますか？"
         },
         {
-          "word": "disposal",
-          "meaningJa": "処分",
-          "exampleEn": "Proper waste disposal is essential.",
-          "exampleJa": "適切なゴミの処分は不可欠です。"
+          "word": "boundaries",
+          "meaningJa": "境界線",
+          "exampleEn": "It is important to set boundaries.",
+          "exampleJa": "境界線を引くことは重要です。"
         }
       ],
-      "id": "intermediate-2026-12-03",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/intermediate.m4a",
-      "durationSeconds": 52
+      "id": "intermediate-2026-12-04",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate.m4a",
+      "durationSeconds": 55
     },
     {
       "levelGroup": "advanced",
-      "title": "Refining Your Approach to Waste Management",
+      "title": "The Art of Saying No",
       "cefrLevel": "B2",
-      "summaryJa": "現代社会における効率的なゴミ管理と、環境負荷を最小限に抑える意識的な消費行動について考えます。",
+      "summaryJa": "断ることは人間関係を維持する上で重要なスキルです。相手を尊重しつつ、明確に自分の意思を伝えるための洗練された表現を学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/recycling-basics"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/saying-no-politely"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Effective waste management requires more than just following basic recycling instructions at home.",
-          "translationJa": "効果的なゴミ管理には、家庭で基本的なリサイクルの指示に従うこと以上のことが求められます。",
-          "id": "advanced-2026-12-03-s01",
+          "text": "Learning to decline requests gracefully is an essential skill for maintaining healthy professional relationships.",
+          "translationJa": "依頼を丁寧に断ることを学ぶのは、健全な職場関係を維持するために不可欠なスキルです。",
+          "id": "advanced-2026-12-04-s01",
           "startMs": 0,
-          "endMs": 5465,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/advanced-s01.m4a"
+          "endMs": 5937,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "It involves a conscious shift in how we approach our daily consumption and disposal habits.",
-          "translationJa": "それには、私たちの日常の消費や処分の習慣に対する意識的な転換が必要です。",
-          "id": "advanced-2026-12-03-s02",
-          "startMs": 5865,
-          "endMs": 10599,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/advanced-s02.m4a"
+          "text": "Many people feel anxious about saying no because they fear appearing unhelpful or unfriendly.",
+          "translationJa": "多くの人は、役に立たない、あるいは不親切だと思われることを恐れて、断ることに不安を感じます。",
+          "id": "advanced-2026-12-04-s02",
+          "startMs": 6337,
+          "endMs": 11345,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Most modern municipalities have implemented strict regulations to ensure that materials are recovered properly.",
-          "translationJa": "ほとんどの現代の自治体は、資源が適切に回収されることを保証するために厳しい規制を導入しています。",
-          "id": "advanced-2026-12-03-s03",
-          "startMs": 10999,
-          "endMs": 17180,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/advanced-s03.m4a"
+          "text": "However, setting clear boundaries actually fosters mutual respect and prevents potential future misunderstandings.",
+          "translationJa": "しかし、明確な境界線を設けることは、実際には相互の尊重を育み、将来の誤解を防ぎます。",
+          "id": "advanced-2026-12-04-s03",
+          "startMs": 11745,
+          "endMs": 18661,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Familiarizing yourself with these local policies allows you to contribute to a cleaner environment.",
-          "translationJa": "これらの地域政策をよく理解することで、よりきれいな環境に貢献することができます。",
-          "id": "advanced-2026-12-03-s04",
-          "startMs": 17580,
-          "endMs": 22818,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/advanced-s04.m4a"
+          "text": "You should always aim to provide a brief, honest explanation without offering overly elaborate excuses.",
+          "translationJa": "過度に手の込んだ言い訳をすることなく、簡潔で正直な説明を提供することを常に目指すべきです。",
+          "id": "advanced-2026-12-04-s04",
+          "startMs": 19061,
+          "endMs": 24928,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "For instance, separating recyclable plastics from general waste prevents unnecessary contamination of valuable resources.",
-          "translationJa": "例えば、リサイクル可能なプラスチックを一般ゴミから分けることで、貴重な資源の不要な汚染を防げます。",
-          "id": "advanced-2026-12-03-s05",
-          "startMs": 23218,
-          "endMs": 30708,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/advanced-s05.m4a"
+          "text": "Expressing gratitude for the invitation or opportunity helps soften the impact of your refusal.",
+          "translationJa": "誘いや機会に対して感謝の気持ちを示すことは、断りの印象を和らげるのに役立ちます。",
+          "id": "advanced-2026-12-04-s05",
+          "startMs": 25328,
+          "endMs": 30561,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Simple actions like rinsing containers or flattening cardboard boxes make collection processes much more efficient.",
-          "translationJa": "容器をすすいだり、段ボール箱を平らにしたりする単純な行動が、回収プロセスを非常に効率的にします。",
-          "id": "advanced-2026-12-03-s06",
-          "startMs": 31108,
-          "endMs": 37403,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/advanced-s06.m4a"
+          "text": "If you genuinely wish to help, suggest an alternative solution that aligns with your current capacity.",
+          "translationJa": "もし心から手助けしたいと思うなら、現在の自分の能力に合った代替案を提案しましょう。",
+          "id": "advanced-2026-12-04-s06",
+          "startMs": 30961,
+          "endMs": 36589,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Beyond sorting, we should actively prioritize buying goods with minimal or eco-friendly packaging options.",
-          "translationJa": "分別を超えて、最小限の、あるいは環境に優しい包装の製品を優先的に購入すべきです。",
-          "id": "advanced-2026-12-03-s07",
-          "startMs": 37803,
-          "endMs": 43833,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/advanced-s07.m4a"
+          "text": "Maintaining a calm and firm tone ensures that your message is received with professional clarity.",
+          "translationJa": "穏やかで毅然とした口調を保つことで、メッセージが専門的な明瞭さを持って伝わります。",
+          "id": "advanced-2026-12-04-s07",
+          "startMs": 36989,
+          "endMs": 41951,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "By reducing the total volume of waste generated, we lower the burden on local facilities.",
-          "translationJa": "発生するゴミの総量を減らすことで、地域の施設にかかる負担を軽減できます。",
-          "id": "advanced-2026-12-03-s08",
-          "startMs": 44233,
-          "endMs": 49276,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/advanced-s08.m4a"
+          "text": "Avoid apologizing excessively, as this can undermine your authority and make you seem less confident.",
+          "translationJa": "過度に謝罪することは避けましょう。それはあなたの権威を損ない、自信がないように見せてしまいます。",
+          "id": "advanced-2026-12-04-s08",
+          "startMs": 42351,
+          "endMs": 48002,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Education plays a significant role in fostering a collective sense of responsibility among residents.",
-          "translationJa": "教育は、住民の間で集団的な責任感を育む上で重要な役割を果たします。",
-          "id": "advanced-2026-12-03-s09",
-          "startMs": 49676,
-          "endMs": 55280,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/advanced-s09.m4a"
+          "text": "Instead, focus on being direct yet empathetic to ensure the relationship remains positive and constructive.",
+          "translationJa": "その代わりに、関係が前向きで建設的なままであるよう、直接的かつ共感的に振る舞うことに集中しましょう。",
+          "id": "advanced-2026-12-04-s09",
+          "startMs": 48402,
+          "endMs": 54552,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Sharing knowledge with neighbors can help create a more informed and capable local community.",
-          "translationJa": "近所の人たちと知識を共有することは、より知識が豊富で有能な地域社会を作る助けになります。",
-          "id": "advanced-2026-12-03-s10",
-          "startMs": 55680,
-          "endMs": 60427,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/advanced-s10.m4a"
+          "text": "Practice these techniques in low-stakes situations to build your confidence for more challenging social interactions.",
+          "translationJa": "より困難な対人関係に備えて自信をつけるため、まずはリスクの低い状況でこれらのテクニックを練習してください。",
+          "id": "advanced-2026-12-04-s10",
+          "startMs": 54952,
+          "endMs": 61173,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Ultimately, personal commitment to these practices fosters a healthier and more sustainable living environment.",
-          "translationJa": "最終的に、これらの習慣に対する個人の献身が、より健康的で持続可能な生活環境を促進します。",
-          "id": "advanced-2026-12-03-s11",
-          "startMs": 60827,
-          "endMs": 66940,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/advanced-s11.m4a"
+          "text": "Mastering this delicate balance will ultimately lead to more authentic and sustainable connections with others.",
+          "translationJa": "この繊細なバランスを習得することは、最終的には他者とのより本質的で持続可能な関係につながります。",
+          "id": "advanced-2026-12-04-s11",
+          "startMs": 61573,
+          "endMs": 67150,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s11.m4a"
         },
         {
           "index": 11,
-          "text": "Your daily efforts truly contribute to the long-term well-being of our shared global society.",
-          "translationJa": "あなたの毎日の努力は、私たちの共有する地球社会の長期的な幸福に確実に貢献しています。",
-          "id": "advanced-2026-12-03-s12",
-          "startMs": 67340,
-          "endMs": 72104,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/advanced-s12.m4a"
+          "text": "Remember that your time is valuable and saying no is simply a part of effective communication.",
+          "translationJa": "あなたの時間は貴重であり、断ることは効果的なコミュニケーションの一部に過ぎないことを忘れないでください。",
+          "id": "advanced-2026-12-04-s12",
+          "startMs": 67550,
+          "endMs": 72468,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "consumption",
-          "meaningJa": "消費",
-          "exampleEn": "We must reduce our energy consumption.",
-          "exampleJa": "エネルギー消費を減らさなければなりません。"
+          "word": "gracefully",
+          "meaningJa": "上品に、丁寧に",
+          "exampleEn": "She handled the criticism gracefully.",
+          "exampleJa": "彼女は批判を上品に受け流した。"
         },
         {
-          "word": "municipality",
-          "meaningJa": "自治体",
-          "exampleEn": "The municipality manages local waste.",
-          "exampleJa": "自治体が地元のゴミを管理しています。"
+          "word": "boundaries",
+          "meaningJa": "境界線、限界",
+          "exampleEn": "It is important to set healthy boundaries at work.",
+          "exampleJa": "職場で健全な境界線を設定することは重要です。"
         },
         {
-          "word": "contamination",
-          "meaningJa": "汚染",
-          "exampleEn": "Avoid contamination of the materials.",
-          "exampleJa": "素材の汚染を避けてください。"
+          "word": "undermine",
+          "meaningJa": "～を損なう、弱める",
+          "exampleEn": "Don't let fear undermine your efforts.",
+          "exampleJa": "恐怖心に努力を損なわせてはいけない。"
         },
         {
-          "word": "volume",
-          "meaningJa": "量、容積",
-          "exampleEn": "The total volume of waste is high.",
-          "exampleJa": "ゴミの総量が多いです。"
+          "word": "empathetic",
+          "meaningJa": "共感的な",
+          "exampleEn": "He is an empathetic listener.",
+          "exampleJa": "彼は共感的な聞き手です。"
         },
         {
-          "word": "foster",
-          "meaningJa": "促進する、育む",
-          "exampleEn": "We want to foster a green culture.",
-          "exampleJa": "私たちは緑の文化を育みたいです。"
+          "word": "constructive",
+          "meaningJa": "建設的な",
+          "exampleEn": "She gave me some constructive feedback.",
+          "exampleJa": "彼女は私に建設的なフィードバックをくれた。"
         }
       ],
-      "id": "advanced-2026-12-03",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-03/advanced.m4a",
+      "id": "advanced-2026-12-04",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced.m4a",
       "durationSeconds": 70
     }
   ],
-  "topicCategory": "environment_society"
+  "topicCategory": "communication_relationships"
 }
