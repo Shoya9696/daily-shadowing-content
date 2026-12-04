@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-01T15:01:57Z",
-  "latestLessonDate": "2026-12-02",
+  "generatedAtUtc": "2026-12-04T00:14:36Z",
+  "latestLessonDate": "2026-12-03",
   "days": [
+    {
+      "lessonDate": "2026-12-03",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-03.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Sorting Your Daily Trash",
+          "durationSeconds": 33,
+          "summaryJa": "ゴミの分別方法と、環境に優しい生活を送るためのヒントについて学びます。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Developing Sustainable Habits at Home",
+          "durationSeconds": 52,
+          "summaryJa": "ゴミを減らし、持続可能な生活を送るための家庭での実践的な習慣について解説します。"
+        },
+        {
+          "level": "advanced",
+          "title": "Refining Your Approach to Waste Management",
+          "durationSeconds": 70,
+          "summaryJa": "現代社会における効率的なゴミ管理と、環境負荷を最小限に抑える意識的な消費行動について考えます。"
+        }
+      ],
+      "topicCategory": "environment_society"
+    },
     {
       "lessonDate": "2026-12-02",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-02.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -678,32 +704,6 @@
         }
       ],
       "topicCategory": "news"
-    },
-    {
-      "lessonDate": "2026-11-02",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-02.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Establishing a Healthy Sleep Routine",
-          "durationSeconds": 31,
-          "summaryJa": "質の高い睡眠のために、毎日の就寝時間を一定に保つことの重要性を学びます。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Building Better Sleep Habits",
-          "durationSeconds": 51,
-          "summaryJa": "睡眠の質を向上させるための、スクリーン制限やリラックスした夜の過ごし方について説明します。"
-        },
-        {
-          "level": "advanced",
-          "title": "Optimizing Your Circadian Rhythm",
-          "durationSeconds": 60,
-          "summaryJa": "体内時計を整え、睡眠の質を高めるための戦略的アプローチを解説します。"
-        }
-      ],
-      "topicCategory": "health_wellness"
     }
   ]
 }
