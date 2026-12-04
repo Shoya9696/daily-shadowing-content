@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2026-12-04T15:06:49Z",
+  "lessonDate": "2026-12-05",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Smart Food Choices After Drinking",
+      "cefrLevel": "A2",
+      "summaryJa": "二日酔いの朝に何を食べれば良いか、専門家のアドバイスに基づいたヒントを紹介します。",
+      "sourceUrls": [
+        "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Do you often feel very tired after drinking alcohol at night?",
+          "translationJa": "夜にお酒を飲んだ後、よくとても疲れた気分になりますか？",
+          "id": "beginner-2026-12-05-s01",
+          "startMs": 0,
+          "endMs": 3533,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Many people eat the wrong food when they have a hangover.",
+          "translationJa": "多くの人は二日酔いの時に間違った食べ物を食べてしまいます。",
+          "id": "beginner-2026-12-05-s02",
+          "startMs": 3933,
+          "endMs": 6654,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Experts say that your breakfast choice is actually very important today.",
+          "translationJa": "専門家は、今日の朝食の選択が実はとても重要だと言っています。",
+          "id": "beginner-2026-12-05-s03",
+          "startMs": 7054,
+          "endMs": 11044,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "You should try to avoid eating food with too much fat.",
+          "translationJa": "脂っこすぎる食べ物を食べるのは避けるべきです。",
+          "id": "beginner-2026-12-05-s04",
+          "startMs": 11444,
+          "endMs": 14258,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Instead, you should eat healthy meals that give you good energy.",
+          "translationJa": "その代わりに、体に良いエネルギーをくれる健康的な食事をしましょう。",
+          "id": "beginner-2026-12-05-s05",
+          "startMs": 14658,
+          "endMs": 17894,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Eggs are a great choice because they help your body recover fast.",
+          "translationJa": "卵は体が早く回復するのを助けるので、素晴らしい選択肢です。",
+          "id": "beginner-2026-12-05-s06",
+          "startMs": 18294,
+          "endMs": 21646,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Drinking plenty of water is also necessary for your tired body now.",
+          "translationJa": "疲れた体には、水をたくさん飲むことも今必要です。",
+          "id": "beginner-2026-12-05-s07",
+          "startMs": 22046,
+          "endMs": 25905,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Simple changes to your morning meal will make you feel much better.",
+          "translationJa": "朝食を少し変えるだけで、ずっと気分が良くなるでしょう。",
+          "id": "beginner-2026-12-05-s08",
+          "startMs": 26305,
+          "endMs": 29582,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Try these small tips next time you feel sick in the morning.",
+          "translationJa": "次に朝の体調が悪い時は、これらの小さなヒントを試してください。",
+          "id": "beginner-2026-12-05-s09",
+          "startMs": 29982,
+          "endMs": 33082,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s09.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "Hangover",
+          "meaningJa": "二日酔い",
+          "exampleEn": "I have a terrible hangover today.",
+          "exampleJa": "今日はひどい二日酔いです。"
+        },
+        {
+          "word": "Alcohol",
+          "meaningJa": "アルコール",
+          "exampleEn": "He does not drink any alcohol.",
+          "exampleJa": "彼はアルコールを全く飲みません。"
+        },
+        {
+          "word": "Recover",
+          "meaningJa": "回復する",
+          "exampleEn": "Rest helps you recover quickly.",
+          "exampleJa": "休息は素早く回復するのを助けます。"
+        },
+        {
+          "word": "Choice",
+          "meaningJa": "選択",
+          "exampleEn": "That was a good choice.",
+          "exampleJa": "それは良い選択でした。"
+        },
+        {
+          "word": "Energy",
+          "meaningJa": "エネルギー",
+          "exampleEn": "I need more energy today.",
+          "exampleJa": "今日はもっとエネルギーが必要です。"
+        }
+      ],
+      "id": "beginner-2026-12-05",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner.m4a",
+      "durationSeconds": 31
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "Nutrition Tips for Morning Recovery",
+      "cefrLevel": "B1",
+      "summaryJa": "二日酔いの症状を和らげるための、科学に基づいた食事の改善方法について解説します。",
+      "sourceUrls": [
+        "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Waking up with a headache after a night out is a common experience for many.",
+          "translationJa": "夜遊びの後に頭痛で目覚めることは、多くの人にとってよくある経験です。",
+          "id": "intermediate-2026-12-05-s01",
+          "startMs": 0,
+          "endMs": 4031,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "However, the food you choose to eat the next morning can significantly affect your recovery.",
+          "translationJa": "しかし、翌朝に選ぶ食べ物は、回復に大きな影響を与える可能性があります。",
+          "id": "intermediate-2026-12-05-s02",
+          "startMs": 4431,
+          "endMs": 9362,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Experts from the Alcohol Hangover Research Group suggest that certain meals can worsen your symptoms.",
+          "translationJa": "アルコール二日酔い研究グループの専門家は、特定の食事が症状を悪化させると指摘しています。",
+          "id": "intermediate-2026-12-05-s03",
+          "startMs": 9762,
+          "endMs": 15169,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Many people reach for greasy fried foods, but this is often a major mistake.",
+          "translationJa": "多くの人が脂っこい揚げ物に手を伸ばしますが、これはしばしば大きな間違いです。",
+          "id": "intermediate-2026-12-05-s04",
+          "startMs": 15569,
+          "endMs": 20031,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Instead, you should focus on foods that provide essential nutrients to your tired internal organs.",
+          "translationJa": "その代わりに、疲れた内臓に必要な栄養素を供給する食べ物に注目すべきです。",
+          "id": "intermediate-2026-12-05-s05",
+          "startMs": 20431,
+          "endMs": 25931,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Eggs are highly recommended because they contain amino acids that help break down toxins effectively.",
+          "translationJa": "卵は毒素を効果的に分解するのを助けるアミノ酸を含んでいるため、強く推奨されます。",
+          "id": "intermediate-2026-12-05-s06",
+          "startMs": 26331,
+          "endMs": 31680,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Eating complex carbohydrates like whole grain toast can also help maintain your blood sugar levels.",
+          "translationJa": "全粒粉トーストのような複合炭水化物を食べることも、血糖値を維持するのに役立ちます。",
+          "id": "intermediate-2026-12-05-s07",
+          "startMs": 32080,
+          "endMs": 37591,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Hydration remains the most critical factor during this process of feeling much better again.",
+          "translationJa": "再び気分が良くなるまでの過程において、水分補給が最も重要な要素であり続けます。",
+          "id": "intermediate-2026-12-05-s08",
+          "startMs": 37991,
+          "endMs": 42898,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Avoid sugary drinks that might cause a sudden drop in your energy levels later.",
+          "translationJa": "後でエネルギーレベルが急激に低下する可能性のある、甘い飲み物は避けてください。",
+          "id": "intermediate-2026-12-05-s09",
+          "startMs": 43298,
+          "endMs": 47347,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "By planning your morning meal, you can manage your symptoms with much greater ease.",
+          "translationJa": "朝食を計画することで、症状をより簡単に管理できるようになるでしょう。",
+          "id": "intermediate-2026-12-05-s10",
+          "startMs": 47747,
+          "endMs": 51977,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Small dietary adjustments are truly the best way to support your body after drinking.",
+          "translationJa": "食生活の小さな調整こそが、飲酒後の体をサポートする最良の方法です。",
+          "id": "intermediate-2026-12-05-s11",
+          "startMs": 52377,
+          "endMs": 57174,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "Significantly",
+          "meaningJa": "著しく、かなり",
+          "exampleEn": "The change significantly improved my health.",
+          "exampleJa": "その変化は私の健康を著しく改善しました。"
+        },
+        {
+          "word": "Symptoms",
+          "meaningJa": "症状",
+          "exampleEn": "What are your main symptoms?",
+          "exampleJa": "主な症状は何ですか？"
+        },
+        {
+          "word": "Nutrients",
+          "meaningJa": "栄養素",
+          "exampleEn": "Vegetables are full of healthy nutrients.",
+          "exampleJa": "野菜は健康的な栄養素でいっぱいです。"
+        },
+        {
+          "word": "Hydration",
+          "meaningJa": "水分補給",
+          "exampleEn": "Proper hydration is vital for athletes.",
+          "exampleJa": "適切な水分補給はアスリートにとって不可欠です。"
+        },
+        {
+          "word": "Adjustments",
+          "meaningJa": "調整",
+          "exampleEn": "I made some adjustments to the plan.",
+          "exampleJa": "計画にいくつか調整を加えました。"
+        }
+      ],
+      "id": "intermediate-2026-12-05",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate.m4a",
+      "durationSeconds": 55
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Optimizing Your Diet for Post-Alcohol Recovery",
+      "cefrLevel": "B2",
+      "summaryJa": "アルコール摂取後の身体の回復を早めるための、科学的根拠に基づいた食事戦略について説明します。",
+      "sourceUrls": [
+        "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Alcohol consumption often leads to unpleasant physiological states known as hangovers the next morning.",
+          "translationJa": "アルコールの摂取は、翌朝に二日酔いとして知られる不快な生理的状態をしばしば引き起こします。",
+          "id": "advanced-2026-12-05-s01",
+          "startMs": 0,
+          "endMs": 5674,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "While there is no magic cure, nutritional choices play a vital role in recovery speed.",
+          "translationJa": "魔法のような治療法はありませんが、栄養の選択は回復速度において重要な役割を果たします。",
+          "id": "advanced-2026-12-05-s02",
+          "startMs": 6074,
+          "endMs": 10999,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Experts suggest that prioritizing specific food groups can help mitigate common symptoms like fatigue.",
+          "translationJa": "専門家は、特定の食品群を優先することが疲労などの一般的な症状を軽減すると示唆しています。",
+          "id": "advanced-2026-12-05-s03",
+          "startMs": 11399,
+          "endMs": 17410,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Many individuals mistakenly crave greasy or fried items when they are feeling quite unwell.",
+          "translationJa": "多くの人は、体調が非常に悪い時に誤って脂っこい揚げ物を欲してしまいます。",
+          "id": "advanced-2026-12-05-s04",
+          "startMs": 17810,
+          "endMs": 22725,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "However, these heavy foods often put unnecessary strain on your already burdened digestive system.",
+          "translationJa": "しかし、これらの重い食事は、すでに負担のかかっている消化器系に不必要な負荷をかけます。",
+          "id": "advanced-2026-12-05-s05",
+          "startMs": 23125,
+          "endMs": 28695,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Instead, opt for high-quality proteins such as eggs to support metabolic detoxification processes effectively.",
+          "translationJa": "代わりに、代謝の解毒プロセスを効果的にサポートするために、卵などの良質なタンパク質を選びましょう。",
+          "id": "advanced-2026-12-05-s06",
+          "startMs": 29095,
+          "endMs": 35721,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Complex carbohydrates are also beneficial for stabilizing blood sugar levels throughout the busy day.",
+          "translationJa": "複合炭水化物も、忙しい一日を通して血糖値を安定させるために有益です。",
+          "id": "advanced-2026-12-05-s07",
+          "startMs": 36121,
+          "endMs": 41775,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Consistent hydration remains the most effective strategy to combat dehydration caused by alcohol consumption.",
+          "translationJa": "一貫した水分補給は、アルコール摂取によって引き起こされる脱水症状と戦うための最も効果的な戦略です。",
+          "id": "advanced-2026-12-05-s08",
+          "startMs": 42175,
+          "endMs": 48479,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Avoiding excessive caffeine is also recommended, as it can further dehydrate your fragile body.",
+          "translationJa": "過剰なカフェインを避けることも推奨されます。それは壊れやすい体をさらに脱水させる可能性があるからです。",
+          "id": "advanced-2026-12-05-s09",
+          "startMs": 48879,
+          "endMs": 54344,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Focusing on nutrient-dense meals allows your body to recover its balance much more quickly.",
+          "translationJa": "栄養密度の高い食事に集中することで、体はより早くバランスを取り戻すことができます。",
+          "id": "advanced-2026-12-05-s10",
+          "startMs": 54744,
+          "endMs": 59749,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Ultimately, mindful eating habits are essential for maintaining your wellness after social drinking events.",
+          "translationJa": "最終的に、意識的な食習慣は社交的な飲酒イベント後の健康を維持するために不可欠です。",
+          "id": "advanced-2026-12-05-s11",
+          "startMs": 60149,
+          "endMs": 66053,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "Physiological",
+          "meaningJa": "生理学的な",
+          "exampleEn": "It is a normal physiological response.",
+          "exampleJa": "それは正常な生理学的反応です。"
+        },
+        {
+          "word": "Mitigate",
+          "meaningJa": "軽減する",
+          "exampleEn": "We need to mitigate the risks.",
+          "exampleJa": "私たちはリスクを軽減する必要があります。"
+        },
+        {
+          "word": "Strain",
+          "meaningJa": "負担",
+          "exampleEn": "This puts a strain on my eyes.",
+          "exampleJa": "これは目に負担をかけます。"
+        },
+        {
+          "word": "Metabolic",
+          "meaningJa": "代謝の",
+          "exampleEn": "Exercise boosts your metabolic rate.",
+          "exampleJa": "運動は代謝率を高めます。"
+        },
+        {
+          "word": "Dehydration",
+          "meaningJa": "脱水症状",
+          "exampleEn": "Drink water to avoid dehydration.",
+          "exampleJa": "脱水症状を避けるために水を飲みなさい。"
+        }
+      ],
+      "id": "advanced-2026-12-05",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced.m4a",
+      "durationSeconds": 64
+    }
+  ],
+  "topicCategory": "news"
+}

@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-04T00:16:18Z",
-  "latestLessonDate": "2026-12-04",
+  "generatedAtUtc": "2026-12-04T15:06:49Z",
+  "latestLessonDate": "2026-12-05",
   "days": [
+    {
+      "lessonDate": "2026-12-05",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-05.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Smart Food Choices After Drinking",
+          "durationSeconds": 31,
+          "summaryJa": "二日酔いの朝に何を食べれば良いか、専門家のアドバイスに基づいたヒントを紹介します。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Nutrition Tips for Morning Recovery",
+          "durationSeconds": 55,
+          "summaryJa": "二日酔いの症状を和らげるための、科学に基づいた食事の改善方法について解説します。"
+        },
+        {
+          "level": "advanced",
+          "title": "Optimizing Your Diet for Post-Alcohol Recovery",
+          "durationSeconds": 64,
+          "summaryJa": "アルコール摂取後の身体の回復を早めるための、科学的根拠に基づいた食事戦略について説明します。"
+        }
+      ],
+      "topicCategory": "news"
+    },
     {
       "lessonDate": "2026-12-04",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-04.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",

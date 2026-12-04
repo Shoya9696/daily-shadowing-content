@@ -1,434 +1,425 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-04T00:16:18Z",
-  "lessonDate": "2026-12-04",
+  "generatedAtUtc": "2026-12-04T15:06:49Z",
+  "lessonDate": "2026-12-05",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Saying No With Kindness",
+      "title": "Smart Food Choices After Drinking",
       "cefrLevel": "A2",
-      "summaryJa": "断ることは難しいですが、丁寧な表現を使えば相手との関係を良好に保てます。",
+      "summaryJa": "二日酔いの朝に何を食べれば良いか、専門家のアドバイスに基づいたヒントを紹介します。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/saying-no-politely"
+        "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Sometimes it is difficult to say no to other people.",
-          "translationJa": "時々、他の人にノーと言うのは難しいことです。",
-          "id": "beginner-2026-12-04-s01",
+          "text": "Do you often feel very tired after drinking alcohol at night?",
+          "translationJa": "夜にお酒を飲んだ後、よくとても疲れた気分になりますか？",
+          "id": "beginner-2026-12-05-s01",
           "startMs": 0,
-          "endMs": 2859,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s01.m4a"
+          "endMs": 3533,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "You might feel worried about hurting someone else's feelings today.",
-          "translationJa": "今日、誰かの感情を傷つけることを心配するかもしれません。",
-          "id": "beginner-2026-12-04-s02",
-          "startMs": 3259,
-          "endMs": 6711,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s02.m4a"
+          "text": "Many people eat the wrong food when they have a hangover.",
+          "translationJa": "多くの人は二日酔いの時に間違った食べ物を食べてしまいます。",
+          "id": "beginner-2026-12-05-s02",
+          "startMs": 3933,
+          "endMs": 6654,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "However, you can learn to decline requests in a kind way.",
-          "translationJa": "しかし、親切な方法で依頼を断ることを学べます。",
-          "id": "beginner-2026-12-04-s03",
-          "startMs": 7111,
-          "endMs": 10510,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s03.m4a"
+          "text": "Experts say that your breakfast choice is actually very important today.",
+          "translationJa": "専門家は、今日の朝食の選択が実はとても重要だと言っています。",
+          "id": "beginner-2026-12-05-s03",
+          "startMs": 7054,
+          "endMs": 11044,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "First, you should start by saying thank you to the person.",
-          "translationJa": "まず、その人に感謝を伝えることから始めるべきです。",
-          "id": "beginner-2026-12-04-s04",
-          "startMs": 10910,
-          "endMs": 14093,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s04.m4a"
+          "text": "You should try to avoid eating food with too much fat.",
+          "translationJa": "脂っこすぎる食べ物を食べるのは避けるべきです。",
+          "id": "beginner-2026-12-05-s04",
+          "startMs": 11444,
+          "endMs": 14258,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "This shows that you appreciate them asking for your own help.",
-          "translationJa": "これはあなたが助けを求められたことに感謝していることを示します。",
-          "id": "beginner-2026-12-04-s05",
-          "startMs": 14493,
-          "endMs": 17568,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s05.m4a"
+          "text": "Instead, you should eat healthy meals that give you good energy.",
+          "translationJa": "その代わりに、体に良いエネルギーをくれる健康的な食事をしましょう。",
+          "id": "beginner-2026-12-05-s05",
+          "startMs": 14658,
+          "endMs": 17894,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Then, explain clearly that you are not available right now today.",
-          "translationJa": "それから、今は都合がつかないことをはっきりと説明してください。",
-          "id": "beginner-2026-12-04-s06",
-          "startMs": 17968,
-          "endMs": 21763,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s06.m4a"
+          "text": "Eggs are a great choice because they help your body recover fast.",
+          "translationJa": "卵は体が早く回復するのを助けるので、素晴らしい選択肢です。",
+          "id": "beginner-2026-12-05-s06",
+          "startMs": 18294,
+          "endMs": 21646,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "You do not need to give a very long or complicated excuse.",
-          "translationJa": "とても長く複雑な言い訳をする必要はありません。",
-          "id": "beginner-2026-12-04-s07",
-          "startMs": 22163,
-          "endMs": 25476,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s07.m4a"
+          "text": "Drinking plenty of water is also necessary for your tired body now.",
+          "translationJa": "疲れた体には、水をたくさん飲むことも今必要です。",
+          "id": "beginner-2026-12-05-s07",
+          "startMs": 22046,
+          "endMs": 25905,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "A simple honest answer is often the best choice for everyone.",
-          "translationJa": "シンプルで正直な答えが、多くの場合誰にとっても最良の選択です。",
-          "id": "beginner-2026-12-04-s08",
-          "startMs": 25876,
-          "endMs": 29123,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s08.m4a"
+          "text": "Simple changes to your morning meal will make you feel much better.",
+          "translationJa": "朝食を少し変えるだけで、ずっと気分が良くなるでしょう。",
+          "id": "beginner-2026-12-05-s08",
+          "startMs": 26305,
+          "endMs": 29582,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Good communication helps you keep strong relationships with your good friends.",
-          "translationJa": "良いコミュニケーションは、親しい友人との強い関係を保つのに役立ちます。",
-          "id": "beginner-2026-12-04-s09",
-          "startMs": 29523,
-          "endMs": 33451,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner-s09.m4a"
+          "text": "Try these small tips next time you feel sick in the morning.",
+          "translationJa": "次に朝の体調が悪い時は、これらの小さなヒントを試してください。",
+          "id": "beginner-2026-12-05-s09",
+          "startMs": 29982,
+          "endMs": 33082,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "decline",
-          "meaningJa": "断る",
-          "exampleEn": "I must decline your invitation.",
-          "exampleJa": "招待をお断りしなければなりません。"
+          "word": "Hangover",
+          "meaningJa": "二日酔い",
+          "exampleEn": "I have a terrible hangover today.",
+          "exampleJa": "今日はひどい二日酔いです。"
         },
         {
-          "word": "appreciate",
-          "meaningJa": "感謝する",
-          "exampleEn": "I appreciate your hard work.",
-          "exampleJa": "あなたの頑張りに感謝します。"
+          "word": "Alcohol",
+          "meaningJa": "アルコール",
+          "exampleEn": "He does not drink any alcohol.",
+          "exampleJa": "彼はアルコールを全く飲みません。"
         },
         {
-          "word": "available",
-          "meaningJa": "都合がつく",
-          "exampleEn": "Are you available tomorrow?",
-          "exampleJa": "明日は都合がつきますか？"
+          "word": "Recover",
+          "meaningJa": "回復する",
+          "exampleEn": "Rest helps you recover quickly.",
+          "exampleJa": "休息は素早く回復するのを助けます。"
         },
         {
-          "word": "complicated",
-          "meaningJa": "複雑な",
-          "exampleEn": "The plan is not complicated.",
-          "exampleJa": "その計画は複雑ではありません。"
+          "word": "Choice",
+          "meaningJa": "選択",
+          "exampleEn": "That was a good choice.",
+          "exampleJa": "それは良い選択でした。"
         },
         {
-          "word": "relationship",
-          "meaningJa": "関係",
-          "exampleEn": "They have a great relationship.",
-          "exampleJa": "彼らは素晴らしい関係を築いています。"
+          "word": "Energy",
+          "meaningJa": "エネルギー",
+          "exampleEn": "I need more energy today.",
+          "exampleJa": "今日はもっとエネルギーが必要です。"
         }
       ],
-      "id": "beginner-2026-12-04",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/beginner.m4a",
-      "durationSeconds": 32
+      "id": "beginner-2026-12-05",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/beginner.m4a",
+      "durationSeconds": 31
     },
     {
       "levelGroup": "intermediate",
-      "title": "The Art of Refusing Requests",
+      "title": "Nutrition Tips for Morning Recovery",
       "cefrLevel": "B1",
-      "summaryJa": "相手に不快感を与えずに、自分の意思を伝えるための丁寧な断り方の技術を紹介します。",
+      "summaryJa": "二日酔いの症状を和らげるための、科学に基づいた食事の改善方法について解説します。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/saying-no-politely"
+        "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Many people find it very challenging to decline requests from friends or colleagues.",
-          "translationJa": "多くの人は友人や同僚からの頼みを断るのが非常に難しいと感じています。",
-          "id": "intermediate-2026-12-04-s01",
+          "text": "Waking up with a headache after a night out is a common experience for many.",
+          "translationJa": "夜遊びの後に頭痛で目覚めることは、多くの人にとってよくある経験です。",
+          "id": "intermediate-2026-12-05-s01",
           "startMs": 0,
-          "endMs": 4544,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s01.m4a"
+          "endMs": 4031,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "The fear of appearing rude often leads us to say yes too frequently.",
-          "translationJa": "失礼だと思われることへの恐怖から、私たちは頻繁にイエスと言ってしまいがちです。",
-          "id": "intermediate-2026-12-04-s02",
-          "startMs": 4944,
-          "endMs": 8393,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s02.m4a"
+          "text": "However, the food you choose to eat the next morning can significantly affect your recovery.",
+          "translationJa": "しかし、翌朝に選ぶ食べ物は、回復に大きな影響を与える可能性があります。",
+          "id": "intermediate-2026-12-05-s02",
+          "startMs": 4431,
+          "endMs": 9362,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "However, being honest about your limits is actually essential for healthy long-term relationships.",
-          "translationJa": "しかし、自分の限界について正直であることは、長期的な健全な関係には不可欠です。",
-          "id": "intermediate-2026-12-04-s03",
-          "startMs": 8793,
-          "endMs": 14270,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s03.m4a"
+          "text": "Experts from the Alcohol Hangover Research Group suggest that certain meals can worsen your symptoms.",
+          "translationJa": "アルコール二日酔い研究グループの専門家は、特定の食事が症状を悪化させると指摘しています。",
+          "id": "intermediate-2026-12-05-s03",
+          "startMs": 9762,
+          "endMs": 15169,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "The most effective method is to offer a soft refusal followed by an explanation.",
-          "translationJa": "最も効果的な方法は、柔らかい拒絶の後に理由を付け加えることです。",
-          "id": "intermediate-2026-12-04-s04",
-          "startMs": 14670,
-          "endMs": 19175,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s04.m4a"
+          "text": "Many people reach for greasy fried foods, but this is often a major mistake.",
+          "translationJa": "多くの人が脂っこい揚げ物に手を伸ばしますが、これはしばしば大きな間違いです。",
+          "id": "intermediate-2026-12-05-s04",
+          "startMs": 15569,
+          "endMs": 20031,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Start by expressing gratitude for the invitation or the opportunity to help them out.",
-          "translationJa": "まず、招待や手伝う機会を与えてくれたことへの感謝を伝えることから始めましょう。",
-          "id": "intermediate-2026-12-04-s05",
-          "startMs": 19575,
-          "endMs": 24279,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s05.m4a"
+          "text": "Instead, you should focus on foods that provide essential nutrients to your tired internal organs.",
+          "translationJa": "その代わりに、疲れた内臓に必要な栄養素を供給する食べ物に注目すべきです。",
+          "id": "intermediate-2026-12-05-s05",
+          "startMs": 20431,
+          "endMs": 25931,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Next, state your inability to commit clearly without sounding overly apologetic or defensive today.",
-          "translationJa": "次に、過度に謝ったり弁解したりすることなく、引き受けられない旨を明確に伝えます。",
-          "id": "intermediate-2026-12-04-s06",
-          "startMs": 24679,
-          "endMs": 30677,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s06.m4a"
+          "text": "Eggs are highly recommended because they contain amino acids that help break down toxins effectively.",
+          "translationJa": "卵は毒素を効果的に分解するのを助けるアミノ酸を含んでいるため、強く推奨されます。",
+          "id": "intermediate-2026-12-05-s06",
+          "startMs": 26331,
+          "endMs": 31680,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "If you genuinely want to help, suggest an alternative time or a different solution.",
-          "translationJa": "もし心から手伝いたいのであれば、別の時間や異なる解決策を提案してください。",
-          "id": "intermediate-2026-12-04-s07",
-          "startMs": 31077,
-          "endMs": 35776,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s07.m4a"
+          "text": "Eating complex carbohydrates like whole grain toast can also help maintain your blood sugar levels.",
+          "translationJa": "全粒粉トーストのような複合炭水化物を食べることも、血糖値を維持するのに役立ちます。",
+          "id": "intermediate-2026-12-05-s07",
+          "startMs": 32080,
+          "endMs": 37591,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "This approach demonstrates that you still value the person despite your current busy schedule.",
-          "translationJa": "このアプローチは、現在の忙しいスケジュールにもかかわらず相手を大切にしていることを示します。",
-          "id": "intermediate-2026-12-04-s08",
-          "startMs": 36176,
-          "endMs": 40900,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s08.m4a"
+          "text": "Hydration remains the most critical factor during this process of feeling much better again.",
+          "translationJa": "再び気分が良くなるまでの過程において、水分補給が最も重要な要素であり続けます。",
+          "id": "intermediate-2026-12-05-s08",
+          "startMs": 37991,
+          "endMs": 42898,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Remember that setting boundaries is a sign of self-respect that others will eventually understand.",
-          "translationJa": "境界線を引くことは、他人が最終的に理解してくれる自尊心の表れであることを覚えておいてください。",
-          "id": "intermediate-2026-12-04-s09",
-          "startMs": 41300,
-          "endMs": 46300,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s09.m4a"
+          "text": "Avoid sugary drinks that might cause a sudden drop in your energy levels later.",
+          "translationJa": "後でエネルギーレベルが急激に低下する可能性のある、甘い飲み物は避けてください。",
+          "id": "intermediate-2026-12-05-s09",
+          "startMs": 43298,
+          "endMs": 47347,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "By communicating your needs calmly, you can maintain trust while protecting your own time.",
-          "translationJa": "自分のニーズを冷静に伝えることで、自分の時間を守りながら信頼を維持できます。",
-          "id": "intermediate-2026-12-04-s10",
-          "startMs": 46700,
-          "endMs": 51697,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s10.m4a"
+          "text": "By planning your morning meal, you can manage your symptoms with much greater ease.",
+          "translationJa": "朝食を計画することで、症状をより簡単に管理できるようになるでしょう。",
+          "id": "intermediate-2026-12-05-s10",
+          "startMs": 47747,
+          "endMs": 51977,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Practice makes this process much easier and more natural in your everyday social interactions.",
-          "translationJa": "練習することで、このプロセスは日常の社交的なやり取りにおいてずっと簡単で自然になります。",
-          "id": "intermediate-2026-12-04-s11",
-          "startMs": 52097,
-          "endMs": 57215,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate-s11.m4a"
+          "text": "Small dietary adjustments are truly the best way to support your body after drinking.",
+          "translationJa": "食生活の小さな調整こそが、飲酒後の体をサポートする最良の方法です。",
+          "id": "intermediate-2026-12-05-s11",
+          "startMs": 52377,
+          "endMs": 57174,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "challenging",
-          "meaningJa": "難しい、やりがいのある",
-          "exampleEn": "Learning a new language is challenging.",
-          "exampleJa": "新しい言語を学ぶことは難しいです。"
+          "word": "Significantly",
+          "meaningJa": "著しく、かなり",
+          "exampleEn": "The change significantly improved my health.",
+          "exampleJa": "その変化は私の健康を著しく改善しました。"
         },
         {
-          "word": "frequently",
-          "meaningJa": "頻繁に",
-          "exampleEn": "I visit that cafe frequently.",
-          "exampleJa": "私はそのカフェに頻繁に行きます。"
+          "word": "Symptoms",
+          "meaningJa": "症状",
+          "exampleEn": "What are your main symptoms?",
+          "exampleJa": "主な症状は何ですか？"
         },
         {
-          "word": "essential",
-          "meaningJa": "不可欠な",
-          "exampleEn": "Trust is essential for a team.",
-          "exampleJa": "チームには信頼が不可欠です。"
+          "word": "Nutrients",
+          "meaningJa": "栄養素",
+          "exampleEn": "Vegetables are full of healthy nutrients.",
+          "exampleJa": "野菜は健康的な栄養素でいっぱいです。"
         },
         {
-          "word": "alternative",
-          "meaningJa": "代わりの",
-          "exampleEn": "Do you have an alternative plan?",
-          "exampleJa": "代わりの計画はありますか？"
+          "word": "Hydration",
+          "meaningJa": "水分補給",
+          "exampleEn": "Proper hydration is vital for athletes.",
+          "exampleJa": "適切な水分補給はアスリートにとって不可欠です。"
         },
         {
-          "word": "boundaries",
-          "meaningJa": "境界線",
-          "exampleEn": "It is important to set boundaries.",
-          "exampleJa": "境界線を引くことは重要です。"
+          "word": "Adjustments",
+          "meaningJa": "調整",
+          "exampleEn": "I made some adjustments to the plan.",
+          "exampleJa": "計画にいくつか調整を加えました。"
         }
       ],
-      "id": "intermediate-2026-12-04",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/intermediate.m4a",
+      "id": "intermediate-2026-12-05",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/intermediate.m4a",
       "durationSeconds": 55
     },
     {
       "levelGroup": "advanced",
-      "title": "The Art of Saying No",
+      "title": "Optimizing Your Diet for Post-Alcohol Recovery",
       "cefrLevel": "B2",
-      "summaryJa": "断ることは人間関係を維持する上で重要なスキルです。相手を尊重しつつ、明確に自分の意思を伝えるための洗練された表現を学びます。",
+      "summaryJa": "アルコール摂取後の身体の回復を早めるための、科学的根拠に基づいた食事戦略について説明します。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/saying-no-politely"
+        "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Learning to decline requests gracefully is an essential skill for maintaining healthy professional relationships.",
-          "translationJa": "依頼を丁寧に断ることを学ぶのは、健全な職場関係を維持するために不可欠なスキルです。",
-          "id": "advanced-2026-12-04-s01",
+          "text": "Alcohol consumption often leads to unpleasant physiological states known as hangovers the next morning.",
+          "translationJa": "アルコールの摂取は、翌朝に二日酔いとして知られる不快な生理的状態をしばしば引き起こします。",
+          "id": "advanced-2026-12-05-s01",
           "startMs": 0,
-          "endMs": 5937,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s01.m4a"
+          "endMs": 5674,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many people feel anxious about saying no because they fear appearing unhelpful or unfriendly.",
-          "translationJa": "多くの人は、役に立たない、あるいは不親切だと思われることを恐れて、断ることに不安を感じます。",
-          "id": "advanced-2026-12-04-s02",
-          "startMs": 6337,
-          "endMs": 11345,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s02.m4a"
+          "text": "While there is no magic cure, nutritional choices play a vital role in recovery speed.",
+          "translationJa": "魔法のような治療法はありませんが、栄養の選択は回復速度において重要な役割を果たします。",
+          "id": "advanced-2026-12-05-s02",
+          "startMs": 6074,
+          "endMs": 10999,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "However, setting clear boundaries actually fosters mutual respect and prevents potential future misunderstandings.",
-          "translationJa": "しかし、明確な境界線を設けることは、実際には相互の尊重を育み、将来の誤解を防ぎます。",
-          "id": "advanced-2026-12-04-s03",
-          "startMs": 11745,
-          "endMs": 18661,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s03.m4a"
+          "text": "Experts suggest that prioritizing specific food groups can help mitigate common symptoms like fatigue.",
+          "translationJa": "専門家は、特定の食品群を優先することが疲労などの一般的な症状を軽減すると示唆しています。",
+          "id": "advanced-2026-12-05-s03",
+          "startMs": 11399,
+          "endMs": 17410,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "You should always aim to provide a brief, honest explanation without offering overly elaborate excuses.",
-          "translationJa": "過度に手の込んだ言い訳をすることなく、簡潔で正直な説明を提供することを常に目指すべきです。",
-          "id": "advanced-2026-12-04-s04",
-          "startMs": 19061,
-          "endMs": 24928,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s04.m4a"
+          "text": "Many individuals mistakenly crave greasy or fried items when they are feeling quite unwell.",
+          "translationJa": "多くの人は、体調が非常に悪い時に誤って脂っこい揚げ物を欲してしまいます。",
+          "id": "advanced-2026-12-05-s04",
+          "startMs": 17810,
+          "endMs": 22725,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Expressing gratitude for the invitation or opportunity helps soften the impact of your refusal.",
-          "translationJa": "誘いや機会に対して感謝の気持ちを示すことは、断りの印象を和らげるのに役立ちます。",
-          "id": "advanced-2026-12-04-s05",
-          "startMs": 25328,
-          "endMs": 30561,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s05.m4a"
+          "text": "However, these heavy foods often put unnecessary strain on your already burdened digestive system.",
+          "translationJa": "しかし、これらの重い食事は、すでに負担のかかっている消化器系に不必要な負荷をかけます。",
+          "id": "advanced-2026-12-05-s05",
+          "startMs": 23125,
+          "endMs": 28695,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "If you genuinely wish to help, suggest an alternative solution that aligns with your current capacity.",
-          "translationJa": "もし心から手助けしたいと思うなら、現在の自分の能力に合った代替案を提案しましょう。",
-          "id": "advanced-2026-12-04-s06",
-          "startMs": 30961,
-          "endMs": 36589,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s06.m4a"
+          "text": "Instead, opt for high-quality proteins such as eggs to support metabolic detoxification processes effectively.",
+          "translationJa": "代わりに、代謝の解毒プロセスを効果的にサポートするために、卵などの良質なタンパク質を選びましょう。",
+          "id": "advanced-2026-12-05-s06",
+          "startMs": 29095,
+          "endMs": 35721,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Maintaining a calm and firm tone ensures that your message is received with professional clarity.",
-          "translationJa": "穏やかで毅然とした口調を保つことで、メッセージが専門的な明瞭さを持って伝わります。",
-          "id": "advanced-2026-12-04-s07",
-          "startMs": 36989,
-          "endMs": 41951,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s07.m4a"
+          "text": "Complex carbohydrates are also beneficial for stabilizing blood sugar levels throughout the busy day.",
+          "translationJa": "複合炭水化物も、忙しい一日を通して血糖値を安定させるために有益です。",
+          "id": "advanced-2026-12-05-s07",
+          "startMs": 36121,
+          "endMs": 41775,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Avoid apologizing excessively, as this can undermine your authority and make you seem less confident.",
-          "translationJa": "過度に謝罪することは避けましょう。それはあなたの権威を損ない、自信がないように見せてしまいます。",
-          "id": "advanced-2026-12-04-s08",
-          "startMs": 42351,
-          "endMs": 48002,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s08.m4a"
+          "text": "Consistent hydration remains the most effective strategy to combat dehydration caused by alcohol consumption.",
+          "translationJa": "一貫した水分補給は、アルコール摂取によって引き起こされる脱水症状と戦うための最も効果的な戦略です。",
+          "id": "advanced-2026-12-05-s08",
+          "startMs": 42175,
+          "endMs": 48479,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Instead, focus on being direct yet empathetic to ensure the relationship remains positive and constructive.",
-          "translationJa": "その代わりに、関係が前向きで建設的なままであるよう、直接的かつ共感的に振る舞うことに集中しましょう。",
-          "id": "advanced-2026-12-04-s09",
-          "startMs": 48402,
-          "endMs": 54552,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s09.m4a"
+          "text": "Avoiding excessive caffeine is also recommended, as it can further dehydrate your fragile body.",
+          "translationJa": "過剰なカフェインを避けることも推奨されます。それは壊れやすい体をさらに脱水させる可能性があるからです。",
+          "id": "advanced-2026-12-05-s09",
+          "startMs": 48879,
+          "endMs": 54344,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Practice these techniques in low-stakes situations to build your confidence for more challenging social interactions.",
-          "translationJa": "より困難な対人関係に備えて自信をつけるため、まずはリスクの低い状況でこれらのテクニックを練習してください。",
-          "id": "advanced-2026-12-04-s10",
-          "startMs": 54952,
-          "endMs": 61173,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s10.m4a"
+          "text": "Focusing on nutrient-dense meals allows your body to recover its balance much more quickly.",
+          "translationJa": "栄養密度の高い食事に集中することで、体はより早くバランスを取り戻すことができます。",
+          "id": "advanced-2026-12-05-s10",
+          "startMs": 54744,
+          "endMs": 59749,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Mastering this delicate balance will ultimately lead to more authentic and sustainable connections with others.",
-          "translationJa": "この繊細なバランスを習得することは、最終的には他者とのより本質的で持続可能な関係につながります。",
-          "id": "advanced-2026-12-04-s11",
-          "startMs": 61573,
-          "endMs": 67150,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s11.m4a"
-        },
-        {
-          "index": 11,
-          "text": "Remember that your time is valuable and saying no is simply a part of effective communication.",
-          "translationJa": "あなたの時間は貴重であり、断ることは効果的なコミュニケーションの一部に過ぎないことを忘れないでください。",
-          "id": "advanced-2026-12-04-s12",
-          "startMs": 67550,
-          "endMs": 72468,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced-s12.m4a"
+          "text": "Ultimately, mindful eating habits are essential for maintaining your wellness after social drinking events.",
+          "translationJa": "最終的に、意識的な食習慣は社交的な飲酒イベント後の健康を維持するために不可欠です。",
+          "id": "advanced-2026-12-05-s11",
+          "startMs": 60149,
+          "endMs": 66053,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "gracefully",
-          "meaningJa": "上品に、丁寧に",
-          "exampleEn": "She handled the criticism gracefully.",
-          "exampleJa": "彼女は批判を上品に受け流した。"
+          "word": "Physiological",
+          "meaningJa": "生理学的な",
+          "exampleEn": "It is a normal physiological response.",
+          "exampleJa": "それは正常な生理学的反応です。"
         },
         {
-          "word": "boundaries",
-          "meaningJa": "境界線、限界",
-          "exampleEn": "It is important to set healthy boundaries at work.",
-          "exampleJa": "職場で健全な境界線を設定することは重要です。"
+          "word": "Mitigate",
+          "meaningJa": "軽減する",
+          "exampleEn": "We need to mitigate the risks.",
+          "exampleJa": "私たちはリスクを軽減する必要があります。"
         },
         {
-          "word": "undermine",
-          "meaningJa": "～を損なう、弱める",
-          "exampleEn": "Don't let fear undermine your efforts.",
-          "exampleJa": "恐怖心に努力を損なわせてはいけない。"
+          "word": "Strain",
+          "meaningJa": "負担",
+          "exampleEn": "This puts a strain on my eyes.",
+          "exampleJa": "これは目に負担をかけます。"
         },
         {
-          "word": "empathetic",
-          "meaningJa": "共感的な",
-          "exampleEn": "He is an empathetic listener.",
-          "exampleJa": "彼は共感的な聞き手です。"
+          "word": "Metabolic",
+          "meaningJa": "代謝の",
+          "exampleEn": "Exercise boosts your metabolic rate.",
+          "exampleJa": "運動は代謝率を高めます。"
         },
         {
-          "word": "constructive",
-          "meaningJa": "建設的な",
-          "exampleEn": "She gave me some constructive feedback.",
-          "exampleJa": "彼女は私に建設的なフィードバックをくれた。"
+          "word": "Dehydration",
+          "meaningJa": "脱水症状",
+          "exampleEn": "Drink water to avoid dehydration.",
+          "exampleJa": "脱水症状を避けるために水を飲みなさい。"
         }
       ],
-      "id": "advanced-2026-12-04",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-04/advanced.m4a",
-      "durationSeconds": 70
+      "id": "advanced-2026-12-05",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-05/advanced.m4a",
+      "durationSeconds": 64
     }
   ],
-  "topicCategory": "communication_relationships"
+  "topicCategory": "news"
 }
