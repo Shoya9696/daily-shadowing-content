@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-04T15:06:49Z",
-  "latestLessonDate": "2026-12-05",
+  "generatedAtUtc": "2026-12-05T15:01:22Z",
+  "latestLessonDate": "2026-12-06",
   "days": [
+    {
+      "lessonDate": "2026-12-06",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-06.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Starting Your Morning Right",
+          "durationSeconds": 35,
+          "summaryJa": "朝のルーティンを整えて、穏やかに一日をスタートさせるためのヒント。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Creating a Calm Morning Routine",
+          "durationSeconds": 55,
+          "summaryJa": "穏やかな朝を過ごし、一日の生産性を高めるための実用的な習慣について。"
+        },
+        {
+          "level": "advanced",
+          "title": "Mastering Your Morning Routine",
+          "durationSeconds": 66,
+          "summaryJa": "朝のルーティンを整え、穏やかに一日をスタートさせるための習慣について学びます。"
+        }
+      ],
+      "topicCategory": "everyday_life"
+    },
     {
       "lessonDate": "2026-12-05",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-05.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
