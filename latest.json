@@ -1,443 +1,443 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-05T15:01:22Z",
-  "lessonDate": "2026-12-06",
+  "generatedAtUtc": "2026-12-06T15:01:22Z",
+  "lessonDate": "2026-12-07",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Starting Your Morning Right",
+      "title": "Quick Notes After Calls",
       "cefrLevel": "A2",
-      "summaryJa": "朝のルーティンを整えて、穏やかに一日をスタートさせるためのヒント。",
+      "summaryJa": "通話直後に決定事項や次のステップをメモする習慣についてのレッスンです。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/everyday_life/morning-routine"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/short-notes-after-calls"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Do you often feel tired when you wake up in the morning?",
-          "translationJa": "朝起きた時に、よく疲れを感じますか？",
-          "id": "beginner-2026-12-06-s01",
+          "text": "Do you often forget details after finishing a long phone call?",
+          "translationJa": "長い電話が終わった後に詳細を忘れてしまうことはよくありますか？",
+          "id": "beginner-2026-12-07-s01",
           "startMs": 0,
-          "endMs": 2836,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/beginner-s01.m4a"
+          "endMs": 3498,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "A good morning routine can help you start your day with energy.",
-          "translationJa": "良い朝の習慣は、あなたが元気よく一日を始める助けになります。",
-          "id": "beginner-2026-12-06-s02",
-          "startMs": 3236,
-          "endMs": 6367,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/beginner-s02.m4a"
+          "text": "It is very helpful to write short notes immediately after calls.",
+          "translationJa": "通話の直後に短いメモを取ることは非常に役に立ちます。",
+          "id": "beginner-2026-12-07-s02",
+          "startMs": 3898,
+          "endMs": 7471,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "First, try to avoid checking your phone as soon as you wake.",
-          "translationJa": "まず、起きてすぐにスマートフォンをチェックするのは避けましょう。",
-          "id": "beginner-2026-12-06-s03",
-          "startMs": 6767,
-          "endMs": 10217,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/beginner-s03.m4a"
+          "text": "You should write down the main decisions made during your conversation.",
+          "translationJa": "会話中に決まった主な決定事項を書き留めるべきです。",
+          "id": "beginner-2026-12-07-s03",
+          "startMs": 7871,
+          "endMs": 11381,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Instead, drink a glass of fresh water to wake up your body.",
-          "translationJa": "その代わりに、体を起こすために新鮮な水を一杯飲みましょう。",
-          "id": "beginner-2026-12-06-s04",
-          "startMs": 10617,
-          "endMs": 13969,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/beginner-s04.m4a"
+          "text": "Also make sure to list the next steps for your team.",
+          "translationJa": "また、チームのための次のステップをリストアップすることも忘れないでください。",
+          "id": "beginner-2026-12-07-s04",
+          "startMs": 11781,
+          "endMs": 14663,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "You should also open your curtains to let in some natural light.",
-          "translationJa": "自然光を取り入れるために、カーテンを開けるのも良いでしょう。",
-          "id": "beginner-2026-12-06-s05",
-          "startMs": 14369,
-          "endMs": 17624,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/beginner-s05.m4a"
+          "text": "Check if there are any important deadlines you must remember today.",
+          "translationJa": "今日覚えておくべき重要な締め切りがないか確認してください。",
+          "id": "beginner-2026-12-07-s05",
+          "startMs": 15063,
+          "endMs": 18405,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Stretching for five minutes will help you feel much more awake now.",
-          "translationJa": "5分間のストレッチは、今よりもずっと目が覚めたと感じる助けになります。",
-          "id": "beginner-2026-12-06-s06",
-          "startMs": 18024,
-          "endMs": 21463,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/beginner-s06.m4a"
+          "text": "Keep your notes simple so you can read them very quickly.",
+          "translationJa": "すぐに読めるようにメモはシンプルに保ちましょう。",
+          "id": "beginner-2026-12-07-s06",
+          "startMs": 18805,
+          "endMs": 21647,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Eat a healthy breakfast to give your brain the power it needs.",
-          "translationJa": "脳に必要なエネルギーを与えるために、健康的な朝食を食べましょう。",
-          "id": "beginner-2026-12-06-s07",
-          "startMs": 21863,
-          "endMs": 24901,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/beginner-s07.m4a"
+          "text": "You can use a digital tool or a simple paper notebook.",
+          "translationJa": "デジタルツールやシンプルな紙のノートを使うことができます。",
+          "id": "beginner-2026-12-07-s07",
+          "startMs": 22047,
+          "endMs": 25000,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Planning your main tasks early makes the whole day feel very calm.",
-          "translationJa": "早い時間に主なタスクを計画すると、一日全体がとても穏やかに感じます。",
-          "id": "beginner-2026-12-06-s08",
-          "startMs": 25301,
-          "endMs": 28805,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/beginner-s08.m4a"
+          "text": "Taking these notes will save you a lot of time later.",
+          "translationJa": "これらのメモを取ることで、後で多くの時間を節約できます。",
+          "id": "beginner-2026-12-07-s08",
+          "startMs": 25400,
+          "endMs": 28035,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Small changes to your routine will make you feel much happier today.",
-          "translationJa": "習慣を少し変えるだけで、今日はもっと幸せに感じられるはずです。",
-          "id": "beginner-2026-12-06-s09",
-          "startMs": 29205,
-          "endMs": 33027,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/beginner-s09.m4a"
+          "text": "Start this good habit today to improve your daily work productivity.",
+          "translationJa": "毎日の仕事の生産性を高めるために、今日からこの良い習慣を始めましょう。",
+          "id": "beginner-2026-12-07-s09",
+          "startMs": 28435,
+          "endMs": 32001,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Take it slow and find what works best for your own life.",
-          "translationJa": "ゆっくり進めて、自分の生活に何が一番合うかを見つけてください。",
-          "id": "beginner-2026-12-06-s10",
-          "startMs": 33427,
-          "endMs": 36376,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/beginner-s10.m4a"
+          "text": "You will feel much more organized and prepared for future tasks.",
+          "translationJa": "将来のタスクに対して、より整理され準備ができていると感じるでしょう。",
+          "id": "beginner-2026-12-07-s10",
+          "startMs": 32401,
+          "endMs": 36039,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s10.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "Routine",
-          "meaningJa": "習慣、日課",
-          "exampleEn": "I have a morning routine.",
-          "exampleJa": "私には朝のルーティンがあります。"
+          "word": "immediately",
+          "meaningJa": "直ちに、すぐに",
+          "exampleEn": "Please send the report immediately.",
+          "exampleJa": "すぐにレポートを送ってください。"
         },
         {
-          "word": "Energy",
-          "meaningJa": "エネルギー、活力",
-          "exampleEn": "I feel full of energy.",
-          "exampleJa": "活力に満ちていると感じます。"
+          "word": "decision",
+          "meaningJa": "決定、決断",
+          "exampleEn": "We made a good decision today.",
+          "exampleJa": "私たちは今日、良い決断をしました。"
         },
         {
-          "word": "Natural light",
-          "meaningJa": "自然光",
-          "exampleEn": "The room has lots of natural light.",
-          "exampleJa": "その部屋にはたくさんの自然光が入ります。"
+          "word": "deadline",
+          "meaningJa": "締め切り",
+          "exampleEn": "The deadline is next Monday.",
+          "exampleJa": "締め切りは来週の月曜日です。"
         },
         {
-          "word": "Stretching",
-          "meaningJa": "ストレッチ",
-          "exampleEn": "Stretching is good for your back.",
-          "exampleJa": "ストレッチは背中に良いです。"
+          "word": "productivity",
+          "meaningJa": "生産性",
+          "exampleEn": "This tool improves my productivity.",
+          "exampleJa": "このツールは私の生産性を高めます。"
         },
         {
-          "word": "Task",
-          "meaningJa": "タスク、仕事",
-          "exampleEn": "I have many tasks today.",
-          "exampleJa": "今日はたくさんのタスクがあります。"
+          "word": "organized",
+          "meaningJa": "整理された、整頓された",
+          "exampleEn": "Keep your desk organized.",
+          "exampleJa": "机を整理しておいてください。"
         }
       ],
-      "id": "beginner-2026-12-06",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/beginner.m4a",
-      "durationSeconds": 35
+      "id": "beginner-2026-12-07",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner.m4a",
+      "durationSeconds": 34
     },
     {
       "levelGroup": "intermediate",
-      "title": "Creating a Calm Morning Routine",
+      "title": "Effective Note-Taking for Productivity",
       "cefrLevel": "B1",
-      "summaryJa": "穏やかな朝を過ごし、一日の生産性を高めるための実用的な習慣について。",
+      "summaryJa": "通話後のメモ取りが仕事の効率をどのように向上させるかについてのレッスンです。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/everyday_life/morning-routine"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/short-notes-after-calls"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Many people struggle to feel productive during the first few hours of their day.",
-          "translationJa": "多くの人は、一日の最初の数時間に生産性を感じるのに苦労しています。",
-          "id": "intermediate-2026-12-06-s01",
+          "text": "Many professionals struggle to recall specific details after completing a busy phone conversation.",
+          "translationJa": "多くのプロフェッショナルは、忙しい電話での会話を終えた後に特定の詳細を思い出すのに苦労します。",
+          "id": "intermediate-2026-12-07-s01",
           "startMs": 0,
-          "endMs": 4033,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/intermediate-s01.m4a"
+          "endMs": 5728,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Building a consistent morning routine can significantly improve your mental focus and overall happiness.",
-          "translationJa": "一貫した朝のルーティンを築くことは、精神的な集中力と全体的な幸福感を大きく向上させます。",
-          "id": "intermediate-2026-12-06-s02",
-          "startMs": 4433,
-          "endMs": 10056,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/intermediate-s02.m4a"
+          "text": "The most effective way to solve this is by taking notes immediately afterwards.",
+          "translationJa": "これを解決する最も効果的な方法は、直後にメモを取ることです。",
+          "id": "intermediate-2026-12-07-s02",
+          "startMs": 6128,
+          "endMs": 10354,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "The secret is to keep your early activities simple and avoid unnecessary stress or rush.",
-          "translationJa": "秘訣は、早い時間の活動をシンプルに保ち、不必要なストレスや急ぐことを避けることです。",
-          "id": "intermediate-2026-12-06-s03",
-          "startMs": 10456,
-          "endMs": 15182,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/intermediate-s03.m4a"
+          "text": "You should capture the key decisions and action items discussed during the call.",
+          "translationJa": "電話中に話し合われた主要な決定事項やアクションアイテムを書き留めるべきです。",
+          "id": "intermediate-2026-12-07-s03",
+          "startMs": 10754,
+          "endMs": 14764,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Start by preparing your clothes or bag the night before to save valuable time later.",
-          "translationJa": "後で貴重な時間を節約するために、前日の夜に服やバッグを準備することから始めましょう。",
-          "id": "intermediate-2026-12-06-s04",
-          "startMs": 15582,
-          "endMs": 20066,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/intermediate-s04.m4a"
+          "text": "Writing these points down ensures that nothing important is forgotten by your team members.",
+          "translationJa": "これらのポイントを書き出すことで、重要なことがチームメンバーによって忘れられることはありません。",
+          "id": "intermediate-2026-12-07-s04",
+          "startMs": 15164,
+          "endMs": 19734,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "When you wake up, avoid reaching for your smartphone to check emails or social media.",
-          "translationJa": "起きた時は、メールやSNSをチェックするためにスマートフォンに手を伸ばすのはやめましょう。",
-          "id": "intermediate-2026-12-06-s05",
-          "startMs": 20466,
-          "endMs": 25193,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/intermediate-s05.m4a"
+          "text": "Always clarify any deadlines mentioned during the meeting to avoid future confusion or mistakes.",
+          "translationJa": "将来の混乱やミスを避けるため、会議中に言及された締め切りは常に明確にしてください。",
+          "id": "intermediate-2026-12-07-s05",
+          "startMs": 20134,
+          "endMs": 25477,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Instead, focus on gentle movements like stretching or simply enjoying a quiet cup of coffee.",
-          "translationJa": "その代わりに、ストレッチのような穏やかな動きや、静かにコーヒーを楽しむことに集中しましょう。",
-          "id": "intermediate-2026-12-06-s06",
-          "startMs": 25593,
-          "endMs": 31070,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/intermediate-s06.m4a"
+          "text": "You do not need to transcribe every single word of the entire conversation today.",
+          "translationJa": "今日の会話のすべての言葉を一言一句書き起こす必要はありません。",
+          "id": "intermediate-2026-12-07-s06",
+          "startMs": 25877,
+          "endMs": 30397,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Eating a balanced breakfast is another essential step to fuel your body for the day.",
-          "translationJa": "バランスの取れた朝食をとることは、一日に向けて体にエネルギーを補給するもう一つの不可欠なステップです。",
-          "id": "intermediate-2026-12-06-s07",
-          "startMs": 31470,
-          "endMs": 35727,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/intermediate-s07.m4a"
+          "text": "Instead, focus on creating a concise summary that highlights the most critical information provided.",
+          "translationJa": "その代わりに、提供された最も重要な情報を強調した簡潔な要約を作ることに集中してください。",
+          "id": "intermediate-2026-12-07-s07",
+          "startMs": 30797,
+          "endMs": 36529,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Taking a moment to write down your top three goals can provide great mental clarity.",
-          "translationJa": "目標を上位3つ書き出す時間を持つことは、素晴らしい精神的明晰さを提供してくれます。",
-          "id": "intermediate-2026-12-06-s08",
-          "startMs": 36127,
-          "endMs": 40527,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/intermediate-s08.m4a"
+          "text": "Keep your notes in one central location so you can access them very easily.",
+          "translationJa": "メモを1か所にまとめておけば、いつでも簡単にアクセスできます。",
+          "id": "intermediate-2026-12-07-s08",
+          "startMs": 36929,
+          "endMs": 41165,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "By managing your morning well, you set a positive tone for all your afternoon activities.",
-          "translationJa": "朝をうまく管理することで、午後のあらゆる活動に対してポジティブな雰囲気を作れます。",
-          "id": "intermediate-2026-12-06-s09",
-          "startMs": 40927,
-          "endMs": 45842,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/intermediate-s09.m4a"
+          "text": "This simple practice significantly reduces the time spent searching for information later on.",
+          "translationJa": "この単純な習慣は、後で情報を探す時間を大幅に短縮します。",
+          "id": "intermediate-2026-12-07-s09",
+          "startMs": 41565,
+          "endMs": 46649,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Remember that consistency is more important than trying to do too many things at once.",
-          "translationJa": "一度にたくさんのことをしようとするよりも、一貫性の方が重要であることを忘れないでください。",
-          "id": "intermediate-2026-12-06-s10",
-          "startMs": 46242,
-          "endMs": 50905,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/intermediate-s10.m4a"
+          "text": "By staying organized, you can focus your mental energy on more creative work tasks.",
+          "translationJa": "整理整頓を心がけることで、より創造的な仕事に精神的なエネルギーを集中できます。",
+          "id": "intermediate-2026-12-07-s10",
+          "startMs": 47049,
+          "endMs": 52011,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Small, repeatable habits eventually lead to significant changes in how you experience your daily life.",
-          "translationJa": "小さく繰り返せる習慣は、最終的にあなたの日常生活の体験の仕方に大きな変化をもたらします。",
-          "id": "intermediate-2026-12-06-s11",
-          "startMs": 51305,
-          "endMs": 57147,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/intermediate-s11.m4a"
+          "text": "Your colleagues will also appreciate the clear communication and the reliable follow-up provided.",
+          "translationJa": "同僚も、明確なコミュニケーションと確実なフォローアップを高く評価するはずです。",
+          "id": "intermediate-2026-12-07-s11",
+          "startMs": 52411,
+          "endMs": 57454,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "Consistent",
-          "meaningJa": "一貫した",
-          "exampleEn": "She is consistent with her exercise.",
-          "exampleJa": "彼女は運動を一貫して続けている。"
+          "word": "professional",
+          "meaningJa": "プロフェッショナル、専門家",
+          "exampleEn": "She is a true professional.",
+          "exampleJa": "彼女は真のプロフェッショナルです。"
         },
         {
-          "word": "Productive",
-          "meaningJa": "生産的な",
-          "exampleEn": "I had a very productive day.",
-          "exampleJa": "とても生産的な一日でした。"
+          "word": "action item",
+          "meaningJa": "取り組むべき事項",
+          "exampleEn": "Let's review our action items.",
+          "exampleJa": "タスクを確認しましょう。"
         },
         {
-          "word": "Essential",
-          "meaningJa": "不可欠な",
-          "exampleEn": "Water is essential for life.",
-          "exampleJa": "水は生命に不可欠です。"
+          "word": "transcribe",
+          "meaningJa": "書き起こす",
+          "exampleEn": "I need to transcribe the audio file.",
+          "exampleJa": "音声ファイルを書き起こす必要があります。"
         },
         {
-          "word": "Clarity",
-          "meaningJa": "明晰さ",
-          "exampleEn": "He spoke with great clarity.",
-          "exampleJa": "彼は非常に明晰に話した。"
+          "word": "concise",
+          "meaningJa": "簡潔な",
+          "exampleEn": "Please give a concise explanation.",
+          "exampleJa": "簡潔に説明してください。"
         },
         {
-          "word": "Repeatable",
-          "meaningJa": "繰り返せる",
-          "exampleEn": "These are repeatable steps.",
-          "exampleJa": "これらは繰り返せる手順です。"
+          "word": "reliable",
+          "meaningJa": "信頼できる",
+          "exampleEn": "He is a reliable partner.",
+          "exampleJa": "彼は信頼できるパートナーです。"
         }
       ],
-      "id": "intermediate-2026-12-06",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/intermediate.m4a",
+      "id": "intermediate-2026-12-07",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate.m4a",
       "durationSeconds": 55
     },
     {
       "levelGroup": "advanced",
-      "title": "Mastering Your Morning Routine",
+      "title": "Mastering Post-Call Documentation",
       "cefrLevel": "B2",
-      "summaryJa": "朝のルーティンを整え、穏やかに一日をスタートさせるための習慣について学びます。",
+      "summaryJa": "会議や通話の直後に決定事項や次のステップを記録する習慣について学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/everyday_life/morning-routine"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/short-notes-after-calls"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Establishing a consistent morning routine is essential for maintaining focus throughout your busy day.",
-          "translationJa": "一貫した朝のルーティンを確立することは、忙しい一日を通して集中力を維持するために不可欠です。",
-          "id": "advanced-2026-12-06-s01",
+          "text": "Taking brief notes immediately after a professional call is a highly effective productivity strategy.",
+          "translationJa": "プロフェッショナルな電話の直後に短いメモを取ることは、非常に効果的な生産性向上戦略です。",
+          "id": "advanced-2026-12-07-s01",
           "startMs": 0,
-          "endMs": 5314,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/advanced-s01.m4a"
+          "endMs": 5654,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many people struggle to wake up feeling refreshed because they immediately check their digital devices.",
-          "translationJa": "多くの人は、起きてすぐにデジタル機器を確認してしまうため、すっきりと目覚めることに苦労しています。",
-          "id": "advanced-2026-12-06-s02",
-          "startMs": 5714,
-          "endMs": 11082,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/advanced-s02.m4a"
+          "text": "Many people mistakenly believe they can remember every detail without writing anything down later.",
+          "translationJa": "多くの人は、後で書き留めなくてもすべての詳細を記憶できると誤解しています。",
+          "id": "advanced-2026-12-07-s02",
+          "startMs": 6054,
+          "endMs": 11248,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Instead of rushing, try dedicating the first twenty minutes to quiet reflection or light stretching.",
-          "translationJa": "慌てる代わりに、最初の20分間を静かな内省や軽いストレッチに充ててみてください。",
-          "id": "advanced-2026-12-06-s03",
-          "startMs": 11482,
-          "endMs": 16912,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/advanced-s03.m4a"
+          "text": "However, human memory is surprisingly unreliable when you are juggling multiple complex daily tasks.",
+          "translationJa": "しかし、複数の複雑な日常業務を抱えているとき、人間の記憶は驚くほど信頼できません。",
+          "id": "advanced-2026-12-07-s03",
+          "startMs": 11648,
+          "endMs": 17821,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Preparing your clothes and breakfast the night before can significantly reduce your early morning stress.",
-          "translationJa": "前夜のうちに服や朝食を準備しておくと、早朝のストレスを大幅に軽減できます。",
-          "id": "advanced-2026-12-06-s04",
-          "startMs": 17312,
-          "endMs": 22604,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/advanced-s04.m4a"
+          "text": "By documenting the key decisions right away, you effectively prevent important information from slipping through.",
+          "translationJa": "決定事項をすぐに文書化することで、重要な情報が漏れることを効果的に防ぐことができます。",
+          "id": "advanced-2026-12-07-s04",
+          "startMs": 18221,
+          "endMs": 24518,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Hydrating your body immediately after waking up helps jumpstart your metabolism and improves mental clarity.",
-          "translationJa": "起床後すぐに水分を補給することは、代謝を活性化させ、頭の回転を良くするのに役立ちます。",
-          "id": "advanced-2026-12-06-s05",
-          "startMs": 23004,
-          "endMs": 29095,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/advanced-s05.m4a"
+          "text": "Focus your summary specifically on agreed deadlines and the next steps for each involved person.",
+          "translationJa": "まとめを作成する際は、合意した締め切りと関係者それぞれの次のステップに焦点を当ててください。",
+          "id": "advanced-2026-12-07-s05",
+          "startMs": 24918,
+          "endMs": 30074,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Avoid multitasking while you get ready, as this often leads to unnecessary fatigue by noon.",
-          "translationJa": "準備中にマルチタスクを行うのは避けましょう。正午までに不必要な疲労を感じる原因になります。",
-          "id": "advanced-2026-12-06-s06",
-          "startMs": 29495,
-          "endMs": 34844,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/advanced-s06.m4a"
+          "text": "You do not need to transcribe the entire conversation to have a useful meeting record.",
+          "translationJa": "役立つ会議記録を残すために、会話のすべてを書き起こす必要はありません。",
+          "id": "advanced-2026-12-07-s06",
+          "startMs": 30474,
+          "endMs": 35250,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "A calm start allows you to approach your professional responsibilities with a much steadier mindset.",
-          "translationJa": "穏やかな一日の始まりは、より落ち着いた心構えで仕事の責任に向き合うことを可能にします。",
-          "id": "advanced-2026-12-06-s07",
-          "startMs": 35244,
-          "endMs": 40512,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/advanced-s07.m4a"
+          "text": "Instead, aim to capture the essential outcomes that require your future attention or immediate action.",
+          "translationJa": "その代わりに、将来の注意や即時の行動を必要とする不可欠な結果を記録することを目指しましょう。",
+          "id": "advanced-2026-12-07-s07",
+          "startMs": 35650,
+          "endMs": 41336,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "You do not need an elaborate plan to see positive changes in your daily productivity levels.",
-          "translationJa": "日々の生産性を向上させるために、複雑な計画を立てる必要はありません。",
-          "id": "advanced-2026-12-06-s08",
-          "startMs": 40912,
-          "endMs": 45816,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/advanced-s08.m4a"
+          "text": "Sharing these concise notes with your colleagues creates transparency and aligns everyone on the project.",
+          "translationJa": "これらの簡潔なメモを同僚と共有することで、透明性が生まれ、全員の認識をプロジェクトで一致させます。",
+          "id": "advanced-2026-12-07-s08",
+          "startMs": 41736,
+          "endMs": 47284,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Focus on small, achievable habits that you can realistically maintain over a long period of time.",
-          "translationJa": "長期間にわたって現実的に継続できる、小さく達成可能な習慣に焦点を当ててください。",
-          "id": "advanced-2026-12-06-s09",
-          "startMs": 46216,
-          "endMs": 51953,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/advanced-s09.m4a"
+          "text": "This simple habit saves significant time because you avoid repetitive follow-up questions during the week.",
+          "translationJa": "この単純な習慣は、週の途中で繰り返しフォローアップの質問をする必要がなくなるため、大幅な時間短縮になります。",
+          "id": "advanced-2026-12-07-s09",
+          "startMs": 47684,
+          "endMs": 53244,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Consistency is far more valuable than intensity when you are building these new morning rituals.",
-          "translationJa": "新しい朝の習慣を築く際には、強さよりも一貫性の方がはるかに価値があります。",
-          "id": "advanced-2026-12-06-s10",
-          "startMs": 52353,
-          "endMs": 57264,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/advanced-s10.m4a"
+          "text": "Consistency is truly the secret to maintaining high performance in any fast-paced work environment today.",
+          "translationJa": "一貫性こそが、今日のどのようなペースの速い職場環境においても高いパフォーマンスを維持する秘訣です。",
+          "id": "advanced-2026-12-07-s10",
+          "startMs": 53644,
+          "endMs": 59600,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Listen to your body and adjust your schedule until you find a rhythm that works perfectly.",
-          "translationJa": "自分の体に耳を傾け、自分に完全に合うリズムが見つかるまでスケジュールを調整してください。",
-          "id": "advanced-2026-12-06-s11",
-          "startMs": 57664,
-          "endMs": 62069,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/advanced-s11.m4a"
+          "text": "Start practicing this small routine tomorrow and you will notice an immediate improvement in clarity.",
+          "translationJa": "明日からこの小さなルーチンを実践し始めれば、明確さがすぐに向上することに気づくでしょう。",
+          "id": "advanced-2026-12-07-s11",
+          "startMs": 60000,
+          "endMs": 65145,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s11.m4a"
         },
         {
           "index": 11,
-          "text": "Over time, these simple actions will transform your mornings from chaotic to calm and productive.",
-          "translationJa": "時間が経つにつれて、これらのシンプルな行動があなたの朝を混沌としたものから穏やかで生産的なものに変えてくれます。",
-          "id": "advanced-2026-12-06-s12",
-          "startMs": 62469,
-          "endMs": 67698,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/advanced-s12.m4a"
+          "text": "Your future self will certainly appreciate the effort you invest in organizing these brief notes.",
+          "translationJa": "将来のあなたは、これらの短いメモを整理するためにあなたが費やした努力をきっと感謝するはずです。",
+          "id": "advanced-2026-12-07-s12",
+          "startMs": 65545,
+          "endMs": 70692,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "consistent",
-          "meaningJa": "一貫した、絶え間ない",
-          "exampleEn": "She is consistent in her study habits.",
-          "exampleJa": "彼女の学習習慣は一貫しています。"
+          "word": "documenting",
+          "meaningJa": "記録すること",
+          "exampleEn": "Documenting your progress helps track success.",
+          "exampleJa": "進捗を記録することは成功を追跡するのに役立ちます。"
         },
         {
-          "word": "metabolism",
-          "meaningJa": "代謝",
-          "exampleEn": "Regular exercise can boost your metabolism.",
-          "exampleJa": "定期的な運動は代謝を高めることができます。"
+          "word": "unreliable",
+          "meaningJa": "信頼できない",
+          "exampleEn": "Relying on memory alone is unreliable.",
+          "exampleJa": "記憶だけに頼るのは信頼できません。"
         },
         {
-          "word": "clarity",
-          "meaningJa": "明快さ、明晰さ",
-          "exampleEn": "The book provides clarity on complex topics.",
-          "exampleJa": "その本は複雑なトピックを明快にしています。"
+          "word": "transcribe",
+          "meaningJa": "書き起こす",
+          "exampleEn": "She had to transcribe the audio file.",
+          "exampleJa": "彼女はその音声ファイルを書き起こさなければなりませんでした。"
         },
         {
-          "word": "elaborate",
-          "meaningJa": "手の込んだ、複雑な",
-          "exampleEn": "He made an elaborate plan for the trip.",
-          "exampleJa": "彼は旅行のために手の込んだ計画を立てました。"
+          "word": "transparency",
+          "meaningJa": "透明性",
+          "exampleEn": "Transparency improves team communication.",
+          "exampleJa": "透明性はチームのコミュニケーションを改善します。"
         },
         {
-          "word": "rituals",
-          "meaningJa": "習慣、儀式",
-          "exampleEn": "Morning rituals help me start the day right.",
-          "exampleJa": "朝の習慣は一日をうまく始める助けになります。"
+          "word": "consistency",
+          "meaningJa": "一貫性",
+          "exampleEn": "Consistency is key to learning a language.",
+          "exampleJa": "一貫性は言語学習の鍵です。"
         }
       ],
-      "id": "advanced-2026-12-06",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-06/advanced.m4a",
-      "durationSeconds": 66
+      "id": "advanced-2026-12-07",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced.m4a",
+      "durationSeconds": 69
     }
   ],
-  "topicCategory": "everyday_life"
+  "topicCategory": "work_productivity"
 }
