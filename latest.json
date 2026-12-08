@@ -1,434 +1,425 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-08T01:10:09Z",
-  "lessonDate": "2026-12-08",
+  "generatedAtUtc": "2026-12-08T15:13:38Z",
+  "lessonDate": "2026-12-09",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Finding Your Way in a New City",
+      "title": "Setting Up Your New Devices",
       "cefrLevel": "A2",
-      "summaryJa": "新しい街で道を聞くための、丁寧で実用的な表現を学びます。",
+      "summaryJa": "新しいデバイスをWi-Fiに接続し、アプリを更新する基本的な手順について学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/asking-for-directions"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/everyday-devices"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Excuse me, I am looking for the central train station today.",
-          "translationJa": "すみません、今日は中央駅を探しているのですが。",
-          "id": "beginner-2026-12-08-s01",
+          "text": "Today I will show you how to set up your new smart device.",
+          "translationJa": "今日は新しいスマートデバイスのセットアップ方法を紹介します。",
+          "id": "beginner-2026-12-09-s01",
           "startMs": 0,
-          "endMs": 3770,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s01.m4a"
+          "endMs": 3077,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Could you please tell me the best way to get there?",
-          "translationJa": "そこへ行く一番良い方法を教えていただけますか？",
-          "id": "beginner-2026-12-08-s02",
-          "startMs": 4170,
-          "endMs": 6513,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s02.m4a"
+          "text": "First you need to find the settings menu on your home screen.",
+          "translationJa": "まず、ホーム画面で設定メニューを見つける必要があります。",
+          "id": "beginner-2026-12-09-s02",
+          "startMs": 3477,
+          "endMs": 6602,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "I think I am a little lost in this big city.",
-          "translationJa": "この大きな街で少し迷ってしまったようです。",
-          "id": "beginner-2026-12-08-s03",
-          "startMs": 6913,
-          "endMs": 9196,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s03.m4a"
+          "text": "Select the option for wireless networks to see all available connections now.",
+          "translationJa": "利用可能な接続をすべて表示するために、ワイヤレスネットワークのオプションを選択してください。",
+          "id": "beginner-2026-12-09-s03",
+          "startMs": 7002,
+          "endMs": 11173,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "You should walk straight ahead until you see the big park.",
-          "translationJa": "大きな公園が見えるまでまっすぐ歩いてください。",
-          "id": "beginner-2026-12-08-s04",
-          "startMs": 9596,
-          "endMs": 12363,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s04.m4a"
+          "text": "Choose your home Wi-Fi name and enter your secret password very carefully.",
+          "translationJa": "自宅のWi-Fi名を選び、パスワードを慎重に入力してください。",
+          "id": "beginner-2026-12-09-s04",
+          "startMs": 11573,
+          "endMs": 15576,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Then you need to turn left at the next traffic light.",
-          "translationJa": "それから、次の信号を左に曲がる必要があります。",
-          "id": "beginner-2026-12-08-s05",
-          "startMs": 12763,
-          "endMs": 15362,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s05.m4a"
+          "text": "The device will connect to the internet after you press the button.",
+          "translationJa": "ボタンを押すと、デバイスがインターネットに接続されます。",
+          "id": "beginner-2026-12-09-s05",
+          "startMs": 15976,
+          "endMs": 19169,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "The station is right behind the tall blue office building there.",
-          "translationJa": "駅はその高い青いオフィスのビルのすぐ後ろにあります。",
-          "id": "beginner-2026-12-08-s06",
-          "startMs": 15762,
-          "endMs": 18827,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s06.m4a"
+          "text": "Next you should check the app store for any important software updates.",
+          "translationJa": "次に、アプリストアで重要なソフトウェアの更新がないか確認しましょう。",
+          "id": "beginner-2026-12-09-s06",
+          "startMs": 19569,
+          "endMs": 23314,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Thank you very much for your kind help with directions today.",
-          "translationJa": "今日は道を教えてくださって本当にありがとうございます。",
-          "id": "beginner-2026-12-08-s07",
-          "startMs": 19227,
-          "endMs": 22444,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s07.m4a"
+          "text": "Updating your apps helps your phone run much faster and stay secure.",
+          "translationJa": "アプリを更新すると、スマホの動作が速くなり、安全性が保たれます。",
+          "id": "beginner-2026-12-09-s07",
+          "startMs": 23714,
+          "endMs": 27435,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "It is very nice to meet such a helpful local person.",
-          "translationJa": "こんなに親切な地元の方にお会いできてとても嬉しいです。",
-          "id": "beginner-2026-12-08-s08",
-          "startMs": 22844,
-          "endMs": 25802,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s08.m4a"
+          "text": "If the device feels slow please restart it to fix small errors.",
+          "translationJa": "デバイスの動作が遅いと感じたら、再起動して小さなエラーを修正してください。",
+          "id": "beginner-2026-12-09-s08",
+          "startMs": 27835,
+          "endMs": 31211,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "I hope you have a wonderful day in this beautiful city.",
-          "translationJa": "この美しい街で素晴らしい一日をお過ごしください。",
-          "id": "beginner-2026-12-08-s09",
-          "startMs": 26202,
-          "endMs": 28880,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s09.m4a"
+          "text": "Now you are ready to enjoy using your new technology every day.",
+          "translationJa": "これで、毎日新しいテクノロジーを楽しむ準備ができました。",
+          "id": "beginner-2026-12-09-s09",
+          "startMs": 31611,
+          "endMs": 35135,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "lost",
-          "meaningJa": "迷子になって",
-          "exampleEn": "I am lost.",
-          "exampleJa": "迷子になりました。"
+          "word": "settings",
+          "meaningJa": "設定",
+          "exampleEn": "Check your phone settings.",
+          "exampleJa": "スマホの設定を確認して。"
         },
         {
-          "word": "straight",
-          "meaningJa": "まっすぐに",
-          "exampleEn": "Walk straight.",
-          "exampleJa": "まっすぐ歩いてください。"
+          "word": "wireless",
+          "meaningJa": "ワイヤレスの",
+          "exampleEn": "Is the wireless signal strong?",
+          "exampleJa": "ワイヤレス信号は強いですか？"
         },
         {
-          "word": "traffic light",
-          "meaningJa": "信号機",
-          "exampleEn": "Turn at the light.",
-          "exampleJa": "信号を曲がってください。"
+          "word": "password",
+          "meaningJa": "パスワード",
+          "exampleEn": "Do not share your password.",
+          "exampleJa": "パスワードを共有しないでください。"
         },
         {
-          "word": "behind",
-          "meaningJa": "～の後ろに",
-          "exampleEn": "It is behind you.",
-          "exampleJa": "それはあなたの後ろにあります。"
+          "word": "software",
+          "meaningJa": "ソフトウェア",
+          "exampleEn": "Update your software often.",
+          "exampleJa": "ソフトウェアを頻繁に更新して。"
         },
         {
-          "word": "helpful",
-          "meaningJa": "助けになる",
-          "exampleEn": "You are very helpful.",
-          "exampleJa": "とても助かります。"
+          "word": "restart",
+          "meaningJa": "再起動する",
+          "exampleEn": "You should restart the computer.",
+          "exampleJa": "コンピュータを再起動すべきです。"
         }
       ],
-      "id": "beginner-2026-12-08",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner.m4a",
-      "durationSeconds": 27
+      "id": "beginner-2026-12-09",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner.m4a",
+      "durationSeconds": 34
     },
     {
       "levelGroup": "intermediate",
-      "title": "Navigating Like a Local",
+      "title": "Optimizing Your Home Technology",
       "cefrLevel": "B1",
-      "summaryJa": "街中で目的地を探す際、ランドマークを活用した自然な道案内の聞き方。",
+      "summaryJa": "ホームデバイスの接続を安定させ、効率的に管理するためのヒントを紹介します。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/asking-for-directions"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/everyday-devices"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Pardon me, I am trying to find the historical museum on this map.",
-          "translationJa": "すみません、この地図にある歴史博物館を探しているのですが。",
-          "id": "intermediate-2026-12-08-s01",
+          "text": "Setting up modern gadgets is usually simple if you follow the basic steps correctly.",
+          "translationJa": "基本的な手順に正しく従えば、現代のガジェットの設定は通常簡単です。",
+          "id": "intermediate-2026-12-09-s01",
           "startMs": 0,
-          "endMs": 3912,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s01.m4a"
+          "endMs": 4600,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Is it possible to walk there from this current location in ten minutes?",
-          "translationJa": "ここから歩いて10分で行くことは可能でしょうか？",
-          "id": "intermediate-2026-12-08-s02",
-          "startMs": 4312,
-          "endMs": 7815,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s02.m4a"
+          "text": "Start by placing your wireless router in a central location for the best signal.",
+          "translationJa": "最高の信号を得るために、ワイヤレスルーターを中央の場所に置くことから始めましょう。",
+          "id": "intermediate-2026-12-09-s02",
+          "startMs": 5000,
+          "endMs": 9333,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Actually, it is a bit far to walk from this specific street corner.",
-          "translationJa": "実は、この角から歩くには少し遠いですよ。",
-          "id": "intermediate-2026-12-08-s03",
-          "startMs": 8215,
-          "endMs": 11904,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s03.m4a"
+          "text": "Walls and large furniture can often block the signal and create a weak connection.",
+          "translationJa": "壁や大きな家具は信号を遮り、接続を不安定にすることがよくあります。",
+          "id": "intermediate-2026-12-09-s03",
+          "startMs": 9733,
+          "endMs": 13857,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "I suggest taking the bus that stops right in front of the library.",
-          "translationJa": "図書館の目の前に停まるバスに乗ることをお勧めします。",
-          "id": "intermediate-2026-12-08-s04",
-          "startMs": 12304,
-          "endMs": 15888,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s04.m4a"
+          "text": "Once connected to Wi-Fi you should immediately check for the latest system software updates.",
+          "translationJa": "Wi-Fiに接続したら、すぐに最新のシステムソフトウェア更新を確認すべきです。",
+          "id": "intermediate-2026-12-09-s04",
+          "startMs": 14257,
+          "endMs": 19228,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "You will see a large fountain after you pass the busy shopping district.",
-          "translationJa": "賑やかな商店街を過ぎると大きな噴水が見えてきます。",
-          "id": "intermediate-2026-12-08-s05",
-          "startMs": 16288,
-          "endMs": 19961,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s05.m4a"
+          "text": "These updates often provide new features and protect your device from potential security threats.",
+          "translationJa": "これらの更新は、多くの場合、新機能を提供し、潜在的なセキュリティの脅威からデバイスを保護します。",
+          "id": "intermediate-2026-12-09-s05",
+          "startMs": 19628,
+          "endMs": 24944,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "The museum entrance is located on the opposite side of the main square.",
-          "translationJa": "博物館の入り口は広場の反対側にあります。",
-          "id": "intermediate-2026-12-08-s06",
-          "startMs": 20361,
-          "endMs": 23972,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s06.m4a"
+          "text": "If a specific app fails to open you might need to clear the cache.",
+          "translationJa": "特定のアプリが開かない場合は、キャッシュを消去する必要があるかもしれません。",
+          "id": "intermediate-2026-12-09-s06",
+          "startMs": 25344,
+          "endMs": 28882,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "That sounds much easier than trying to walk through these narrow back streets.",
-          "translationJa": "狭い路地を歩いていくより、ずっと楽そうですね。",
-          "id": "intermediate-2026-12-08-s07",
-          "startMs": 24372,
-          "endMs": 28260,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s07.m4a"
+          "text": "You can find this option inside the application manager menu on your mobile device.",
+          "translationJa": "このオプションは、モバイルデバイスのアプリケーション管理メニューの中にあります。",
+          "id": "intermediate-2026-12-09-s07",
+          "startMs": 29282,
+          "endMs": 33919,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Is there a specific ticket I need to purchase before I board the bus?",
-          "translationJa": "バスに乗る前に買っておくべき特別なチケットはありますか？",
-          "id": "intermediate-2026-12-08-s08",
-          "startMs": 28660,
-          "endMs": 32349,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s08.m4a"
+          "text": "Most common technical problems are easily solved by simply restarting the hardware and software.",
+          "translationJa": "ほとんどの一般的な技術的問題は、ハードウェアとソフトウェアを再起動するだけで簡単に解決します。",
+          "id": "intermediate-2026-12-09-s08",
+          "startMs": 34319,
+          "endMs": 39606,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "You can simply pay with coins when you get on the bus today.",
-          "translationJa": "今日はバスに乗る時に小銭で支払えば大丈夫ですよ。",
-          "id": "intermediate-2026-12-08-s09",
-          "startMs": 32749,
-          "endMs": 35841,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s09.m4a"
+          "text": "Always remember to keep your login information in a safe and private place online.",
+          "translationJa": "ログイン情報はオンラインの安全でプライベートな場所に保管することを忘れないでください。",
+          "id": "intermediate-2026-12-09-s09",
+          "startMs": 40006,
+          "endMs": 44409,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Thank you for the clear advice on how to reach my destination quickly.",
-          "translationJa": "目的地に早く着くための分かりやすいアドバイスをありがとうございます。",
-          "id": "intermediate-2026-12-08-s10",
-          "startMs": 36241,
-          "endMs": 39853,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s10.m4a"
+          "text": "Managing your devices efficiently makes your daily life much more convenient and stress free.",
+          "translationJa": "デバイスを効率的に管理することで、日常生活がより便利でストレスフリーになります。",
+          "id": "intermediate-2026-12-09-s10",
+          "startMs": 44809,
+          "endMs": 49643,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "I really appreciate you taking the time to explain this route to me.",
-          "translationJa": "このルートを説明するために時間を割いてくれて本当に感謝します。",
-          "id": "intermediate-2026-12-08-s11",
-          "startMs": 40253,
-          "endMs": 43848,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s11.m4a"
+          "text": "Take your time to understand how these tools work for your own personal needs.",
+          "translationJa": "自分の個人的なニーズのために、これらのツールがどのように機能するか時間をかけて理解しましょう。",
+          "id": "intermediate-2026-12-09-s11",
+          "startMs": 50043,
+          "endMs": 54014,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "destination",
-          "meaningJa": "目的地",
-          "exampleEn": "We reached our destination.",
-          "exampleJa": "目的地に到着しました。"
+          "word": "router",
+          "meaningJa": "ルーター",
+          "exampleEn": "The router is in the hall.",
+          "exampleJa": "ルーターは廊下にあります。"
         },
         {
-          "word": "location",
-          "meaningJa": "場所",
-          "exampleEn": "What is your location?",
-          "exampleJa": "現在地はどこですか？"
+          "word": "signal",
+          "meaningJa": "信号、電波",
+          "exampleEn": "The signal is very weak here.",
+          "exampleJa": "ここは電波がとても弱いです。"
         },
         {
-          "word": "opposite",
-          "meaningJa": "反対側の",
-          "exampleEn": "The shop is opposite the bank.",
-          "exampleJa": "店は銀行の反対側にあります。"
+          "word": "security",
+          "meaningJa": "セキュリティ",
+          "exampleEn": "Improve your online security.",
+          "exampleJa": "オンラインセキュリティを向上させて。"
         },
         {
-          "word": "purchase",
-          "meaningJa": "購入する",
-          "exampleEn": "I need to purchase a ticket.",
-          "exampleJa": "チケットを購入する必要があります。"
+          "word": "cache",
+          "meaningJa": "キャッシュ",
+          "exampleEn": "Clear the browser cache now.",
+          "exampleJa": "ブラウザのキャッシュを今すぐ消去して。"
         },
         {
-          "word": "appreciate",
-          "meaningJa": "感謝する",
-          "exampleEn": "I appreciate your help.",
-          "exampleJa": "助けてくれて感謝します。"
+          "word": "convenient",
+          "meaningJa": "便利な",
+          "exampleEn": "This app is very convenient.",
+          "exampleJa": "このアプリはとても便利です。"
         }
       ],
-      "id": "intermediate-2026-12-08",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate.m4a",
-      "durationSeconds": 42
+      "id": "intermediate-2026-12-09",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate.m4a",
+      "durationSeconds": 52
     },
     {
       "levelGroup": "advanced",
-      "title": "Navigating a New City with Confidence",
+      "title": "Mastering Digital Device Management",
       "cefrLevel": "B2",
-      "summaryJa": "新しい街で道に迷った際に、地元の人に丁寧かつ的確に道を尋ねるための表現を学びます。",
+      "summaryJa": "デジタルデバイスの接続トラブルを解決し、パフォーマンスを最大化する方法を学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/asking-for-directions"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/everyday-devices"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Navigating an unfamiliar city can be challenging even for the most seasoned travelers today.",
-          "translationJa": "見知らぬ街を歩くことは、今日では最も経験豊富な旅行者にとっても難しい場合があります。",
-          "id": "advanced-2026-12-08-s01",
+          "text": "Configuring new digital devices often requires a systematic approach to ensure optimal performance levels.",
+          "translationJa": "新しいデジタルデバイスの設定には、最適なパフォーマンスレベルを確保するための体系的なアプローチが必要です。",
+          "id": "advanced-2026-12-09-s01",
           "startMs": 0,
-          "endMs": 4976,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s01.m4a"
+          "endMs": 6165,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "When you find yourself lost, the best approach is to ask a local person.",
-          "translationJa": "道に迷ってしまったときは、地元の人に尋ねるのが一番良い方法です。",
-          "id": "advanced-2026-12-08-s02",
-          "startMs": 5376,
-          "endMs": 9569,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s02.m4a"
+          "text": "Begin by establishing a stable wireless connection to provide a foundation for further configuration.",
+          "translationJa": "さらなる設定の基盤として、安定したワイヤレス接続を確立することから始めましょう。",
+          "id": "advanced-2026-12-09-s02",
+          "startMs": 6565,
+          "endMs": 12154,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Always start your interaction with a polite greeting to establish a friendly rapport immediately.",
-          "translationJa": "すぐに親しみやすい関係を築くために、常に丁寧な挨拶から会話を始めましょう。",
-          "id": "advanced-2026-12-08-s03",
-          "startMs": 9969,
-          "endMs": 14987,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s03.m4a"
+          "text": "Position your router strategically to minimize interference from surrounding household appliances and physical structures.",
+          "translationJa": "周囲の家電や物理的な構造物からの干渉を最小限に抑えるため、ルーターを戦略的に配置してください。",
+          "id": "advanced-2026-12-09-s03",
+          "startMs": 12554,
+          "endMs": 19102,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "You might say excuse me, but I think I have lost my way here.",
-          "translationJa": "「すみません、道に迷ってしまったようです」と言うのが良いでしょう。",
-          "id": "advanced-2026-12-08-s04",
-          "startMs": 15387,
-          "endMs": 18990,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s04.m4a"
+          "text": "Once connected, prioritize performing all necessary system updates to patch known software vulnerabilities immediately.",
+          "translationJa": "接続したら、既知のソフトウェアの脆弱性に直ちに対処するため、必要なシステム更新を優先的に行いましょう。",
+          "id": "advanced-2026-12-09-s04",
+          "startMs": 19502,
+          "endMs": 26691,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Clearly state your destination and ask for the most efficient route to that place.",
-          "translationJa": "目的地を明確に伝え、そこへの最も効率的な行き方を尋ねてください。",
-          "id": "advanced-2026-12-08-s05",
-          "startMs": 19390,
-          "endMs": 23498,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s05.m4a"
+          "text": "Many users overlook the importance of these updates, yet they are essential for data protection.",
+          "translationJa": "多くのユーザーがこれらの更新の重要性を見落としていますが、それらはデータ保護に不可欠です。",
+          "id": "advanced-2026-12-09-s05",
+          "startMs": 27091,
+          "endMs": 32436,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Local residents often provide helpful tips about landmarks that are not on digital maps.",
-          "translationJa": "地元の住民は、デジタル地図には載っていない目印について役立つ情報を教えてくれることが多いです。",
-          "id": "advanced-2026-12-08-s06",
-          "startMs": 23898,
-          "endMs": 28906,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s06.m4a"
+          "text": "When encountering performance issues, isolate the problem by testing your connection on multiple devices.",
+          "translationJa": "パフォーマンスの問題が発生した場合は、複数のデバイスで接続をテストして問題を切り分けてください。",
+          "id": "advanced-2026-12-09-s06",
+          "startMs": 32836,
+          "endMs": 38863,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Listen carefully to their instructions and confirm the directions by repeating them back aloud.",
-          "translationJa": "彼らの指示を注意深く聞き、声に出して繰り返すことで道順を確認しましょう。",
-          "id": "advanced-2026-12-08-s07",
-          "startMs": 29306,
-          "endMs": 34024,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s07.m4a"
+          "text": "Clearing temporary files or background processes can frequently resolve unexpected application crashes or slow speeds.",
+          "translationJa": "一時ファイルやバックグラウンドプロセスを消去することで、予期せぬアプリのクラッシュや低速な動作を頻繁に解決できます。",
+          "id": "advanced-2026-12-09-s07",
+          "startMs": 39263,
+          "endMs": 46343,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "If the instructions seem complex, do not hesitate to ask them to clarify briefly.",
-          "translationJa": "もし道順が複雑に思えるなら、遠慮せずに簡潔に詳しく説明してもらいましょう。",
-          "id": "advanced-2026-12-08-s08",
-          "startMs": 34424,
-          "endMs": 39529,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s08.m4a"
+          "text": "If problems persist, a factory reset might be necessary after backing up your critical data.",
+          "translationJa": "問題が解決しない場合は、重要なデータをバックアップした後に工場出荷時の状態へリセットすることが必要かもしれません。",
+          "id": "advanced-2026-12-09-s08",
+          "startMs": 46743,
+          "endMs": 52278,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Sometimes it is much easier to follow a simple map drawn on a napkin.",
-          "translationJa": "時には、ナプキンに描かれた簡単な地図に従う方がずっと簡単なこともあります。",
-          "id": "advanced-2026-12-08-s09",
-          "startMs": 39929,
-          "endMs": 43879,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s09.m4a"
+          "text": "Utilizing cloud storage services offers a reliable way to keep your information accessible and secure.",
+          "translationJa": "クラウドストレージサービスを利用することは、情報をアクセスしやすく安全に保つための信頼できる方法です。",
+          "id": "advanced-2026-12-09-s09",
+          "startMs": 52678,
+          "endMs": 58499,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Always remember to thank the person for their time and kindness before walking away.",
-          "translationJa": "立ち去る前に、彼らの時間と親切に対して必ず感謝の気持ちを伝えましょう。",
-          "id": "advanced-2026-12-08-s10",
-          "startMs": 44279,
-          "endMs": 48577,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s10.m4a"
+          "text": "Developing these habits will help you manage your technology with greater confidence and less frustration.",
+          "translationJa": "これらの習慣を身につけることで、より自信を持って、ストレスを少なくテクノロジーを管理できるようになります。",
+          "id": "advanced-2026-12-09-s10",
+          "startMs": 58899,
+          "endMs": 64292,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Learning these basic social skills will make your international travel much more enjoyable overall.",
-          "translationJa": "こうした基本的な対人スキルを学ぶことで、海外旅行全体がより楽しいものになります。",
-          "id": "advanced-2026-12-08-s11",
-          "startMs": 48977,
-          "endMs": 54136,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s11.m4a"
-        },
-        {
-          "index": 11,
-          "text": "Effective communication is truly the key to discovering hidden gems in any foreign location.",
-          "translationJa": "効果的なコミュニケーションこそが、どんな異国の地でも隠れた名所を見つける鍵となります。",
-          "id": "advanced-2026-12-08-s12",
-          "startMs": 54536,
-          "endMs": 59571,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s12.m4a"
+          "text": "Technology is meant to serve your goals rather than becoming an obstacle in your day.",
+          "translationJa": "テクノロジーは、あなたの一日の障害となるのではなく、あなたの目標に役立つためのものです。",
+          "id": "advanced-2026-12-09-s11",
+          "startMs": 64692,
+          "endMs": 68976,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "navigating",
-          "meaningJa": "進路を定めること、道案内",
-          "exampleEn": "She is good at navigating through busy crowds.",
-          "exampleJa": "彼女は混雑した人混みの中を進むのが得意です。"
+          "word": "optimal",
+          "meaningJa": "最適な",
+          "exampleEn": "The optimal solution is here.",
+          "exampleJa": "最適な解決策がここにあります。"
         },
         {
-          "word": "seasoned",
-          "meaningJa": "経験豊富な",
-          "exampleEn": "He is a seasoned traveler who has visited many countries.",
-          "exampleJa": "彼は多くの国を訪れた経験豊富な旅行者です。"
+          "word": "interference",
+          "meaningJa": "干渉",
+          "exampleEn": "Avoid signal interference.",
+          "exampleJa": "信号の干渉を避けて。"
         },
         {
-          "word": "rapport",
-          "meaningJa": "親密な関係",
-          "exampleEn": "It is important to build a rapport with the locals.",
-          "exampleJa": "地元の人々と親密な関係を築くことは重要です。"
+          "word": "vulnerability",
+          "meaningJa": "脆弱性",
+          "exampleEn": "Fix the system vulnerability.",
+          "exampleJa": "システムの脆弱性を修正して。"
         },
         {
-          "word": "landmarks",
-          "meaningJa": "目印、ランドマーク",
-          "exampleEn": "The old clock tower is a famous landmark in this town.",
-          "exampleJa": "古い時計塔はこの街の有名な目印です。"
+          "word": "isolate",
+          "meaningJa": "切り分ける、分離する",
+          "exampleEn": "Isolate the cause of the error.",
+          "exampleJa": "エラーの原因を切り分けて。"
         },
         {
-          "word": "clarify",
-          "meaningJa": "明確にする、はっきりさせる",
-          "exampleEn": "Could you clarify what you mean by that?",
-          "exampleJa": "それによって何を意味するのか明確にしていただけますか？"
+          "word": "persist",
+          "meaningJa": "持続する、しつこく続く",
+          "exampleEn": "If the pain persists, call us.",
+          "exampleJa": "痛みが続く場合は、電話してください。"
         }
       ],
-      "id": "advanced-2026-12-08",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced.m4a",
-      "durationSeconds": 57
+      "id": "advanced-2026-12-09",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced.m4a",
+      "durationSeconds": 67
     }
   ],
-  "topicCategory": "travel_culture"
+  "topicCategory": "science_technology"
 }

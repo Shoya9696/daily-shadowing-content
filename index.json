@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-08T01:10:09Z",
-  "latestLessonDate": "2026-12-08",
+  "generatedAtUtc": "2026-12-08T15:13:38Z",
+  "latestLessonDate": "2026-12-09",
   "days": [
+    {
+      "lessonDate": "2026-12-09",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-09.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Setting Up Your New Devices",
+          "durationSeconds": 34,
+          "summaryJa": "新しいデバイスをWi-Fiに接続し、アプリを更新する基本的な手順について学びます。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Optimizing Your Home Technology",
+          "durationSeconds": 52,
+          "summaryJa": "ホームデバイスの接続を安定させ、効率的に管理するためのヒントを紹介します。"
+        },
+        {
+          "level": "advanced",
+          "title": "Mastering Digital Device Management",
+          "durationSeconds": 67,
+          "summaryJa": "デジタルデバイスの接続トラブルを解決し、パフォーマンスを最大化する方法を学びます。"
+        }
+      ],
+      "topicCategory": "science_technology"
+    },
     {
       "lessonDate": "2026-12-08",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-08.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -756,32 +782,6 @@
         }
       ],
       "topicCategory": "travel_culture"
-    },
-    {
-      "lessonDate": "2026-11-08",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-08.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Starting Your Workday Right",
-          "durationSeconds": 34,
-          "summaryJa": "一日の始まりに重要なタスクに優先順位をつけるためのシンプルな方法。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Mastering Your Daily Productivity",
-          "durationSeconds": 56,
-          "summaryJa": "生産性を高めるために、タスクを管理し、集中力を維持するための実践的なテクニック。"
-        },
-        {
-          "level": "advanced",
-          "title": "Optimizing Workflow for Better Results",
-          "durationSeconds": 65,
-          "summaryJa": "ワークフローを最適化し、日々の業務効率を最大化するための戦略的アプローチ。"
-        }
-      ],
-      "topicCategory": "work_productivity"
     }
   ]
 }
