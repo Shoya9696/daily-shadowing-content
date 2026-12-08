@@ -1,443 +1,434 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-06T15:01:22Z",
-  "lessonDate": "2026-12-07",
+  "generatedAtUtc": "2026-12-08T01:10:09Z",
+  "lessonDate": "2026-12-08",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Quick Notes After Calls",
+      "title": "Finding Your Way in a New City",
       "cefrLevel": "A2",
-      "summaryJa": "通話直後に決定事項や次のステップをメモする習慣についてのレッスンです。",
+      "summaryJa": "新しい街で道を聞くための、丁寧で実用的な表現を学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/short-notes-after-calls"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/asking-for-directions"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Do you often forget details after finishing a long phone call?",
-          "translationJa": "長い電話が終わった後に詳細を忘れてしまうことはよくありますか？",
-          "id": "beginner-2026-12-07-s01",
+          "text": "Excuse me, I am looking for the central train station today.",
+          "translationJa": "すみません、今日は中央駅を探しているのですが。",
+          "id": "beginner-2026-12-08-s01",
           "startMs": 0,
-          "endMs": 3498,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s01.m4a"
+          "endMs": 3770,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "It is very helpful to write short notes immediately after calls.",
-          "translationJa": "通話の直後に短いメモを取ることは非常に役に立ちます。",
-          "id": "beginner-2026-12-07-s02",
-          "startMs": 3898,
-          "endMs": 7471,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s02.m4a"
+          "text": "Could you please tell me the best way to get there?",
+          "translationJa": "そこへ行く一番良い方法を教えていただけますか？",
+          "id": "beginner-2026-12-08-s02",
+          "startMs": 4170,
+          "endMs": 6513,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "You should write down the main decisions made during your conversation.",
-          "translationJa": "会話中に決まった主な決定事項を書き留めるべきです。",
-          "id": "beginner-2026-12-07-s03",
-          "startMs": 7871,
-          "endMs": 11381,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s03.m4a"
+          "text": "I think I am a little lost in this big city.",
+          "translationJa": "この大きな街で少し迷ってしまったようです。",
+          "id": "beginner-2026-12-08-s03",
+          "startMs": 6913,
+          "endMs": 9196,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Also make sure to list the next steps for your team.",
-          "translationJa": "また、チームのための次のステップをリストアップすることも忘れないでください。",
-          "id": "beginner-2026-12-07-s04",
-          "startMs": 11781,
-          "endMs": 14663,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s04.m4a"
+          "text": "You should walk straight ahead until you see the big park.",
+          "translationJa": "大きな公園が見えるまでまっすぐ歩いてください。",
+          "id": "beginner-2026-12-08-s04",
+          "startMs": 9596,
+          "endMs": 12363,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Check if there are any important deadlines you must remember today.",
-          "translationJa": "今日覚えておくべき重要な締め切りがないか確認してください。",
-          "id": "beginner-2026-12-07-s05",
-          "startMs": 15063,
-          "endMs": 18405,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s05.m4a"
+          "text": "Then you need to turn left at the next traffic light.",
+          "translationJa": "それから、次の信号を左に曲がる必要があります。",
+          "id": "beginner-2026-12-08-s05",
+          "startMs": 12763,
+          "endMs": 15362,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Keep your notes simple so you can read them very quickly.",
-          "translationJa": "すぐに読めるようにメモはシンプルに保ちましょう。",
-          "id": "beginner-2026-12-07-s06",
-          "startMs": 18805,
-          "endMs": 21647,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s06.m4a"
+          "text": "The station is right behind the tall blue office building there.",
+          "translationJa": "駅はその高い青いオフィスのビルのすぐ後ろにあります。",
+          "id": "beginner-2026-12-08-s06",
+          "startMs": 15762,
+          "endMs": 18827,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "You can use a digital tool or a simple paper notebook.",
-          "translationJa": "デジタルツールやシンプルな紙のノートを使うことができます。",
-          "id": "beginner-2026-12-07-s07",
-          "startMs": 22047,
-          "endMs": 25000,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s07.m4a"
+          "text": "Thank you very much for your kind help with directions today.",
+          "translationJa": "今日は道を教えてくださって本当にありがとうございます。",
+          "id": "beginner-2026-12-08-s07",
+          "startMs": 19227,
+          "endMs": 22444,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Taking these notes will save you a lot of time later.",
-          "translationJa": "これらのメモを取ることで、後で多くの時間を節約できます。",
-          "id": "beginner-2026-12-07-s08",
-          "startMs": 25400,
-          "endMs": 28035,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s08.m4a"
+          "text": "It is very nice to meet such a helpful local person.",
+          "translationJa": "こんなに親切な地元の方にお会いできてとても嬉しいです。",
+          "id": "beginner-2026-12-08-s08",
+          "startMs": 22844,
+          "endMs": 25802,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Start this good habit today to improve your daily work productivity.",
-          "translationJa": "毎日の仕事の生産性を高めるために、今日からこの良い習慣を始めましょう。",
-          "id": "beginner-2026-12-07-s09",
-          "startMs": 28435,
-          "endMs": 32001,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s09.m4a"
-        },
-        {
-          "index": 9,
-          "text": "You will feel much more organized and prepared for future tasks.",
-          "translationJa": "将来のタスクに対して、より整理され準備ができていると感じるでしょう。",
-          "id": "beginner-2026-12-07-s10",
-          "startMs": 32401,
-          "endMs": 36039,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner-s10.m4a"
+          "text": "I hope you have a wonderful day in this beautiful city.",
+          "translationJa": "この美しい街で素晴らしい一日をお過ごしください。",
+          "id": "beginner-2026-12-08-s09",
+          "startMs": 26202,
+          "endMs": 28880,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "immediately",
-          "meaningJa": "直ちに、すぐに",
-          "exampleEn": "Please send the report immediately.",
-          "exampleJa": "すぐにレポートを送ってください。"
+          "word": "lost",
+          "meaningJa": "迷子になって",
+          "exampleEn": "I am lost.",
+          "exampleJa": "迷子になりました。"
         },
         {
-          "word": "decision",
-          "meaningJa": "決定、決断",
-          "exampleEn": "We made a good decision today.",
-          "exampleJa": "私たちは今日、良い決断をしました。"
+          "word": "straight",
+          "meaningJa": "まっすぐに",
+          "exampleEn": "Walk straight.",
+          "exampleJa": "まっすぐ歩いてください。"
         },
         {
-          "word": "deadline",
-          "meaningJa": "締め切り",
-          "exampleEn": "The deadline is next Monday.",
-          "exampleJa": "締め切りは来週の月曜日です。"
+          "word": "traffic light",
+          "meaningJa": "信号機",
+          "exampleEn": "Turn at the light.",
+          "exampleJa": "信号を曲がってください。"
         },
         {
-          "word": "productivity",
-          "meaningJa": "生産性",
-          "exampleEn": "This tool improves my productivity.",
-          "exampleJa": "このツールは私の生産性を高めます。"
+          "word": "behind",
+          "meaningJa": "～の後ろに",
+          "exampleEn": "It is behind you.",
+          "exampleJa": "それはあなたの後ろにあります。"
         },
         {
-          "word": "organized",
-          "meaningJa": "整理された、整頓された",
-          "exampleEn": "Keep your desk organized.",
-          "exampleJa": "机を整理しておいてください。"
+          "word": "helpful",
+          "meaningJa": "助けになる",
+          "exampleEn": "You are very helpful.",
+          "exampleJa": "とても助かります。"
         }
       ],
-      "id": "beginner-2026-12-07",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/beginner.m4a",
-      "durationSeconds": 34
+      "id": "beginner-2026-12-08",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/beginner.m4a",
+      "durationSeconds": 27
     },
     {
       "levelGroup": "intermediate",
-      "title": "Effective Note-Taking for Productivity",
+      "title": "Navigating Like a Local",
       "cefrLevel": "B1",
-      "summaryJa": "通話後のメモ取りが仕事の効率をどのように向上させるかについてのレッスンです。",
+      "summaryJa": "街中で目的地を探す際、ランドマークを活用した自然な道案内の聞き方。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/short-notes-after-calls"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/asking-for-directions"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Many professionals struggle to recall specific details after completing a busy phone conversation.",
-          "translationJa": "多くのプロフェッショナルは、忙しい電話での会話を終えた後に特定の詳細を思い出すのに苦労します。",
-          "id": "intermediate-2026-12-07-s01",
+          "text": "Pardon me, I am trying to find the historical museum on this map.",
+          "translationJa": "すみません、この地図にある歴史博物館を探しているのですが。",
+          "id": "intermediate-2026-12-08-s01",
           "startMs": 0,
-          "endMs": 5728,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s01.m4a"
+          "endMs": 3912,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "The most effective way to solve this is by taking notes immediately afterwards.",
-          "translationJa": "これを解決する最も効果的な方法は、直後にメモを取ることです。",
-          "id": "intermediate-2026-12-07-s02",
-          "startMs": 6128,
-          "endMs": 10354,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s02.m4a"
+          "text": "Is it possible to walk there from this current location in ten minutes?",
+          "translationJa": "ここから歩いて10分で行くことは可能でしょうか？",
+          "id": "intermediate-2026-12-08-s02",
+          "startMs": 4312,
+          "endMs": 7815,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "You should capture the key decisions and action items discussed during the call.",
-          "translationJa": "電話中に話し合われた主要な決定事項やアクションアイテムを書き留めるべきです。",
-          "id": "intermediate-2026-12-07-s03",
-          "startMs": 10754,
-          "endMs": 14764,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s03.m4a"
+          "text": "Actually, it is a bit far to walk from this specific street corner.",
+          "translationJa": "実は、この角から歩くには少し遠いですよ。",
+          "id": "intermediate-2026-12-08-s03",
+          "startMs": 8215,
+          "endMs": 11904,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Writing these points down ensures that nothing important is forgotten by your team members.",
-          "translationJa": "これらのポイントを書き出すことで、重要なことがチームメンバーによって忘れられることはありません。",
-          "id": "intermediate-2026-12-07-s04",
-          "startMs": 15164,
-          "endMs": 19734,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s04.m4a"
+          "text": "I suggest taking the bus that stops right in front of the library.",
+          "translationJa": "図書館の目の前に停まるバスに乗ることをお勧めします。",
+          "id": "intermediate-2026-12-08-s04",
+          "startMs": 12304,
+          "endMs": 15888,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Always clarify any deadlines mentioned during the meeting to avoid future confusion or mistakes.",
-          "translationJa": "将来の混乱やミスを避けるため、会議中に言及された締め切りは常に明確にしてください。",
-          "id": "intermediate-2026-12-07-s05",
-          "startMs": 20134,
-          "endMs": 25477,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s05.m4a"
+          "text": "You will see a large fountain after you pass the busy shopping district.",
+          "translationJa": "賑やかな商店街を過ぎると大きな噴水が見えてきます。",
+          "id": "intermediate-2026-12-08-s05",
+          "startMs": 16288,
+          "endMs": 19961,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "You do not need to transcribe every single word of the entire conversation today.",
-          "translationJa": "今日の会話のすべての言葉を一言一句書き起こす必要はありません。",
-          "id": "intermediate-2026-12-07-s06",
-          "startMs": 25877,
-          "endMs": 30397,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s06.m4a"
+          "text": "The museum entrance is located on the opposite side of the main square.",
+          "translationJa": "博物館の入り口は広場の反対側にあります。",
+          "id": "intermediate-2026-12-08-s06",
+          "startMs": 20361,
+          "endMs": 23972,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Instead, focus on creating a concise summary that highlights the most critical information provided.",
-          "translationJa": "その代わりに、提供された最も重要な情報を強調した簡潔な要約を作ることに集中してください。",
-          "id": "intermediate-2026-12-07-s07",
-          "startMs": 30797,
-          "endMs": 36529,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s07.m4a"
+          "text": "That sounds much easier than trying to walk through these narrow back streets.",
+          "translationJa": "狭い路地を歩いていくより、ずっと楽そうですね。",
+          "id": "intermediate-2026-12-08-s07",
+          "startMs": 24372,
+          "endMs": 28260,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Keep your notes in one central location so you can access them very easily.",
-          "translationJa": "メモを1か所にまとめておけば、いつでも簡単にアクセスできます。",
-          "id": "intermediate-2026-12-07-s08",
-          "startMs": 36929,
-          "endMs": 41165,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s08.m4a"
+          "text": "Is there a specific ticket I need to purchase before I board the bus?",
+          "translationJa": "バスに乗る前に買っておくべき特別なチケットはありますか？",
+          "id": "intermediate-2026-12-08-s08",
+          "startMs": 28660,
+          "endMs": 32349,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "This simple practice significantly reduces the time spent searching for information later on.",
-          "translationJa": "この単純な習慣は、後で情報を探す時間を大幅に短縮します。",
-          "id": "intermediate-2026-12-07-s09",
-          "startMs": 41565,
-          "endMs": 46649,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s09.m4a"
+          "text": "You can simply pay with coins when you get on the bus today.",
+          "translationJa": "今日はバスに乗る時に小銭で支払えば大丈夫ですよ。",
+          "id": "intermediate-2026-12-08-s09",
+          "startMs": 32749,
+          "endMs": 35841,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "By staying organized, you can focus your mental energy on more creative work tasks.",
-          "translationJa": "整理整頓を心がけることで、より創造的な仕事に精神的なエネルギーを集中できます。",
-          "id": "intermediate-2026-12-07-s10",
-          "startMs": 47049,
-          "endMs": 52011,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s10.m4a"
+          "text": "Thank you for the clear advice on how to reach my destination quickly.",
+          "translationJa": "目的地に早く着くための分かりやすいアドバイスをありがとうございます。",
+          "id": "intermediate-2026-12-08-s10",
+          "startMs": 36241,
+          "endMs": 39853,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Your colleagues will also appreciate the clear communication and the reliable follow-up provided.",
-          "translationJa": "同僚も、明確なコミュニケーションと確実なフォローアップを高く評価するはずです。",
-          "id": "intermediate-2026-12-07-s11",
-          "startMs": 52411,
-          "endMs": 57454,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate-s11.m4a"
+          "text": "I really appreciate you taking the time to explain this route to me.",
+          "translationJa": "このルートを説明するために時間を割いてくれて本当に感謝します。",
+          "id": "intermediate-2026-12-08-s11",
+          "startMs": 40253,
+          "endMs": 43848,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "professional",
-          "meaningJa": "プロフェッショナル、専門家",
-          "exampleEn": "She is a true professional.",
-          "exampleJa": "彼女は真のプロフェッショナルです。"
+          "word": "destination",
+          "meaningJa": "目的地",
+          "exampleEn": "We reached our destination.",
+          "exampleJa": "目的地に到着しました。"
         },
         {
-          "word": "action item",
-          "meaningJa": "取り組むべき事項",
-          "exampleEn": "Let's review our action items.",
-          "exampleJa": "タスクを確認しましょう。"
+          "word": "location",
+          "meaningJa": "場所",
+          "exampleEn": "What is your location?",
+          "exampleJa": "現在地はどこですか？"
         },
         {
-          "word": "transcribe",
-          "meaningJa": "書き起こす",
-          "exampleEn": "I need to transcribe the audio file.",
-          "exampleJa": "音声ファイルを書き起こす必要があります。"
+          "word": "opposite",
+          "meaningJa": "反対側の",
+          "exampleEn": "The shop is opposite the bank.",
+          "exampleJa": "店は銀行の反対側にあります。"
         },
         {
-          "word": "concise",
-          "meaningJa": "簡潔な",
-          "exampleEn": "Please give a concise explanation.",
-          "exampleJa": "簡潔に説明してください。"
+          "word": "purchase",
+          "meaningJa": "購入する",
+          "exampleEn": "I need to purchase a ticket.",
+          "exampleJa": "チケットを購入する必要があります。"
         },
         {
-          "word": "reliable",
-          "meaningJa": "信頼できる",
-          "exampleEn": "He is a reliable partner.",
-          "exampleJa": "彼は信頼できるパートナーです。"
+          "word": "appreciate",
+          "meaningJa": "感謝する",
+          "exampleEn": "I appreciate your help.",
+          "exampleJa": "助けてくれて感謝します。"
         }
       ],
-      "id": "intermediate-2026-12-07",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/intermediate.m4a",
-      "durationSeconds": 55
+      "id": "intermediate-2026-12-08",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/intermediate.m4a",
+      "durationSeconds": 42
     },
     {
       "levelGroup": "advanced",
-      "title": "Mastering Post-Call Documentation",
+      "title": "Navigating a New City with Confidence",
       "cefrLevel": "B2",
-      "summaryJa": "会議や通話の直後に決定事項や次のステップを記録する習慣について学びます。",
+      "summaryJa": "新しい街で道に迷った際に、地元の人に丁寧かつ的確に道を尋ねるための表現を学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/short-notes-after-calls"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/asking-for-directions"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Taking brief notes immediately after a professional call is a highly effective productivity strategy.",
-          "translationJa": "プロフェッショナルな電話の直後に短いメモを取ることは、非常に効果的な生産性向上戦略です。",
-          "id": "advanced-2026-12-07-s01",
+          "text": "Navigating an unfamiliar city can be challenging even for the most seasoned travelers today.",
+          "translationJa": "見知らぬ街を歩くことは、今日では最も経験豊富な旅行者にとっても難しい場合があります。",
+          "id": "advanced-2026-12-08-s01",
           "startMs": 0,
-          "endMs": 5654,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s01.m4a"
+          "endMs": 4976,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many people mistakenly believe they can remember every detail without writing anything down later.",
-          "translationJa": "多くの人は、後で書き留めなくてもすべての詳細を記憶できると誤解しています。",
-          "id": "advanced-2026-12-07-s02",
-          "startMs": 6054,
-          "endMs": 11248,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s02.m4a"
+          "text": "When you find yourself lost, the best approach is to ask a local person.",
+          "translationJa": "道に迷ってしまったときは、地元の人に尋ねるのが一番良い方法です。",
+          "id": "advanced-2026-12-08-s02",
+          "startMs": 5376,
+          "endMs": 9569,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "However, human memory is surprisingly unreliable when you are juggling multiple complex daily tasks.",
-          "translationJa": "しかし、複数の複雑な日常業務を抱えているとき、人間の記憶は驚くほど信頼できません。",
-          "id": "advanced-2026-12-07-s03",
-          "startMs": 11648,
-          "endMs": 17821,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s03.m4a"
+          "text": "Always start your interaction with a polite greeting to establish a friendly rapport immediately.",
+          "translationJa": "すぐに親しみやすい関係を築くために、常に丁寧な挨拶から会話を始めましょう。",
+          "id": "advanced-2026-12-08-s03",
+          "startMs": 9969,
+          "endMs": 14987,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "By documenting the key decisions right away, you effectively prevent important information from slipping through.",
-          "translationJa": "決定事項をすぐに文書化することで、重要な情報が漏れることを効果的に防ぐことができます。",
-          "id": "advanced-2026-12-07-s04",
-          "startMs": 18221,
-          "endMs": 24518,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s04.m4a"
+          "text": "You might say excuse me, but I think I have lost my way here.",
+          "translationJa": "「すみません、道に迷ってしまったようです」と言うのが良いでしょう。",
+          "id": "advanced-2026-12-08-s04",
+          "startMs": 15387,
+          "endMs": 18990,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Focus your summary specifically on agreed deadlines and the next steps for each involved person.",
-          "translationJa": "まとめを作成する際は、合意した締め切りと関係者それぞれの次のステップに焦点を当ててください。",
-          "id": "advanced-2026-12-07-s05",
-          "startMs": 24918,
-          "endMs": 30074,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s05.m4a"
+          "text": "Clearly state your destination and ask for the most efficient route to that place.",
+          "translationJa": "目的地を明確に伝え、そこへの最も効率的な行き方を尋ねてください。",
+          "id": "advanced-2026-12-08-s05",
+          "startMs": 19390,
+          "endMs": 23498,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "You do not need to transcribe the entire conversation to have a useful meeting record.",
-          "translationJa": "役立つ会議記録を残すために、会話のすべてを書き起こす必要はありません。",
-          "id": "advanced-2026-12-07-s06",
-          "startMs": 30474,
-          "endMs": 35250,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s06.m4a"
+          "text": "Local residents often provide helpful tips about landmarks that are not on digital maps.",
+          "translationJa": "地元の住民は、デジタル地図には載っていない目印について役立つ情報を教えてくれることが多いです。",
+          "id": "advanced-2026-12-08-s06",
+          "startMs": 23898,
+          "endMs": 28906,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Instead, aim to capture the essential outcomes that require your future attention or immediate action.",
-          "translationJa": "その代わりに、将来の注意や即時の行動を必要とする不可欠な結果を記録することを目指しましょう。",
-          "id": "advanced-2026-12-07-s07",
-          "startMs": 35650,
-          "endMs": 41336,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s07.m4a"
+          "text": "Listen carefully to their instructions and confirm the directions by repeating them back aloud.",
+          "translationJa": "彼らの指示を注意深く聞き、声に出して繰り返すことで道順を確認しましょう。",
+          "id": "advanced-2026-12-08-s07",
+          "startMs": 29306,
+          "endMs": 34024,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Sharing these concise notes with your colleagues creates transparency and aligns everyone on the project.",
-          "translationJa": "これらの簡潔なメモを同僚と共有することで、透明性が生まれ、全員の認識をプロジェクトで一致させます。",
-          "id": "advanced-2026-12-07-s08",
-          "startMs": 41736,
-          "endMs": 47284,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s08.m4a"
+          "text": "If the instructions seem complex, do not hesitate to ask them to clarify briefly.",
+          "translationJa": "もし道順が複雑に思えるなら、遠慮せずに簡潔に詳しく説明してもらいましょう。",
+          "id": "advanced-2026-12-08-s08",
+          "startMs": 34424,
+          "endMs": 39529,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "This simple habit saves significant time because you avoid repetitive follow-up questions during the week.",
-          "translationJa": "この単純な習慣は、週の途中で繰り返しフォローアップの質問をする必要がなくなるため、大幅な時間短縮になります。",
-          "id": "advanced-2026-12-07-s09",
-          "startMs": 47684,
-          "endMs": 53244,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s09.m4a"
+          "text": "Sometimes it is much easier to follow a simple map drawn on a napkin.",
+          "translationJa": "時には、ナプキンに描かれた簡単な地図に従う方がずっと簡単なこともあります。",
+          "id": "advanced-2026-12-08-s09",
+          "startMs": 39929,
+          "endMs": 43879,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Consistency is truly the secret to maintaining high performance in any fast-paced work environment today.",
-          "translationJa": "一貫性こそが、今日のどのようなペースの速い職場環境においても高いパフォーマンスを維持する秘訣です。",
-          "id": "advanced-2026-12-07-s10",
-          "startMs": 53644,
-          "endMs": 59600,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s10.m4a"
+          "text": "Always remember to thank the person for their time and kindness before walking away.",
+          "translationJa": "立ち去る前に、彼らの時間と親切に対して必ず感謝の気持ちを伝えましょう。",
+          "id": "advanced-2026-12-08-s10",
+          "startMs": 44279,
+          "endMs": 48577,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Start practicing this small routine tomorrow and you will notice an immediate improvement in clarity.",
-          "translationJa": "明日からこの小さなルーチンを実践し始めれば、明確さがすぐに向上することに気づくでしょう。",
-          "id": "advanced-2026-12-07-s11",
-          "startMs": 60000,
-          "endMs": 65145,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s11.m4a"
+          "text": "Learning these basic social skills will make your international travel much more enjoyable overall.",
+          "translationJa": "こうした基本的な対人スキルを学ぶことで、海外旅行全体がより楽しいものになります。",
+          "id": "advanced-2026-12-08-s11",
+          "startMs": 48977,
+          "endMs": 54136,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s11.m4a"
         },
         {
           "index": 11,
-          "text": "Your future self will certainly appreciate the effort you invest in organizing these brief notes.",
-          "translationJa": "将来のあなたは、これらの短いメモを整理するためにあなたが費やした努力をきっと感謝するはずです。",
-          "id": "advanced-2026-12-07-s12",
-          "startMs": 65545,
-          "endMs": 70692,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced-s12.m4a"
+          "text": "Effective communication is truly the key to discovering hidden gems in any foreign location.",
+          "translationJa": "効果的なコミュニケーションこそが、どんな異国の地でも隠れた名所を見つける鍵となります。",
+          "id": "advanced-2026-12-08-s12",
+          "startMs": 54536,
+          "endMs": 59571,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "documenting",
-          "meaningJa": "記録すること",
-          "exampleEn": "Documenting your progress helps track success.",
-          "exampleJa": "進捗を記録することは成功を追跡するのに役立ちます。"
+          "word": "navigating",
+          "meaningJa": "進路を定めること、道案内",
+          "exampleEn": "She is good at navigating through busy crowds.",
+          "exampleJa": "彼女は混雑した人混みの中を進むのが得意です。"
         },
         {
-          "word": "unreliable",
-          "meaningJa": "信頼できない",
-          "exampleEn": "Relying on memory alone is unreliable.",
-          "exampleJa": "記憶だけに頼るのは信頼できません。"
+          "word": "seasoned",
+          "meaningJa": "経験豊富な",
+          "exampleEn": "He is a seasoned traveler who has visited many countries.",
+          "exampleJa": "彼は多くの国を訪れた経験豊富な旅行者です。"
         },
         {
-          "word": "transcribe",
-          "meaningJa": "書き起こす",
-          "exampleEn": "She had to transcribe the audio file.",
-          "exampleJa": "彼女はその音声ファイルを書き起こさなければなりませんでした。"
+          "word": "rapport",
+          "meaningJa": "親密な関係",
+          "exampleEn": "It is important to build a rapport with the locals.",
+          "exampleJa": "地元の人々と親密な関係を築くことは重要です。"
         },
         {
-          "word": "transparency",
-          "meaningJa": "透明性",
-          "exampleEn": "Transparency improves team communication.",
-          "exampleJa": "透明性はチームのコミュニケーションを改善します。"
+          "word": "landmarks",
+          "meaningJa": "目印、ランドマーク",
+          "exampleEn": "The old clock tower is a famous landmark in this town.",
+          "exampleJa": "古い時計塔はこの街の有名な目印です。"
         },
         {
-          "word": "consistency",
-          "meaningJa": "一貫性",
-          "exampleEn": "Consistency is key to learning a language.",
-          "exampleJa": "一貫性は言語学習の鍵です。"
+          "word": "clarify",
+          "meaningJa": "明確にする、はっきりさせる",
+          "exampleEn": "Could you clarify what you mean by that?",
+          "exampleJa": "それによって何を意味するのか明確にしていただけますか？"
         }
       ],
-      "id": "advanced-2026-12-07",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-07/advanced.m4a",
-      "durationSeconds": 69
+      "id": "advanced-2026-12-08",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-08/advanced.m4a",
+      "durationSeconds": 57
     }
   ],
-  "topicCategory": "work_productivity"
+  "topicCategory": "travel_culture"
 }
