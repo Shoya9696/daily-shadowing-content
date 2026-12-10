@@ -1,425 +1,452 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-08T15:13:38Z",
-  "lessonDate": "2026-12-09",
+  "generatedAtUtc": "2026-12-10T02:11:16Z",
+  "lessonDate": "2026-12-10",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Setting Up Your New Devices",
+      "title": "Establishing a Healthy Bedtime Routine",
       "cefrLevel": "A2",
-      "summaryJa": "新しいデバイスをWi-Fiに接続し、アプリを更新する基本的な手順について学びます。",
+      "summaryJa": "睡眠の質を高めるための、毎日決まった時間に寝る習慣について学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/everyday-devices"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/sleep-schedule"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Today I will show you how to set up your new smart device.",
-          "translationJa": "今日は新しいスマートデバイスのセットアップ方法を紹介します。",
-          "id": "beginner-2026-12-09-s01",
+          "text": "Going to bed at the same time every night is very important.",
+          "translationJa": "毎晩同じ時間に寝ることはとても重要です。",
+          "id": "beginner-2026-12-10-s01",
           "startMs": 0,
-          "endMs": 3077,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s01.m4a"
+          "endMs": 3150,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "First you need to find the settings menu on your home screen.",
-          "translationJa": "まず、ホーム画面で設定メニューを見つける必要があります。",
-          "id": "beginner-2026-12-09-s02",
-          "startMs": 3477,
-          "endMs": 6602,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s02.m4a"
+          "text": "This simple habit helps your body feel much more rested every morning.",
+          "translationJa": "この単純な習慣は、毎朝体がより休息を感じる助けになります。",
+          "id": "beginner-2026-12-10-s02",
+          "startMs": 3550,
+          "endMs": 7066,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Select the option for wireless networks to see all available connections now.",
-          "translationJa": "利用可能な接続をすべて表示するために、ワイヤレスネットワークのオプションを選択してください。",
-          "id": "beginner-2026-12-09-s03",
-          "startMs": 7002,
-          "endMs": 11173,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s03.m4a"
+          "text": "You should try to avoid using your bright smartphone before you sleep.",
+          "translationJa": "寝る前には明るいスマートフォンを使うことを避けるべきです。",
+          "id": "beginner-2026-12-10-s03",
+          "startMs": 7466,
+          "endMs": 11023,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Choose your home Wi-Fi name and enter your secret password very carefully.",
-          "translationJa": "自宅のWi-Fi名を選び、パスワードを慎重に入力してください。",
-          "id": "beginner-2026-12-09-s04",
-          "startMs": 11573,
-          "endMs": 15576,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s04.m4a"
+          "text": "The blue light from screens can make it hard to fall asleep.",
+          "translationJa": "画面からのブルーライトは、寝つきを悪くする可能性があります。",
+          "id": "beginner-2026-12-10-s04",
+          "startMs": 11423,
+          "endMs": 14384,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "The device will connect to the internet after you press the button.",
-          "translationJa": "ボタンを押すと、デバイスがインターネットに接続されます。",
-          "id": "beginner-2026-12-09-s05",
-          "startMs": 15976,
-          "endMs": 19169,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s05.m4a"
+          "text": "Instead of looking at your phone, try reading a nice paper book.",
+          "translationJa": "スマホを見る代わりに、素敵な紙の本を読んでみてください。",
+          "id": "beginner-2026-12-10-s05",
+          "startMs": 14784,
+          "endMs": 18299,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Next you should check the app store for any important software updates.",
-          "translationJa": "次に、アプリストアで重要なソフトウェアの更新がないか確認しましょう。",
-          "id": "beginner-2026-12-09-s06",
-          "startMs": 19569,
-          "endMs": 23314,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s06.m4a"
+          "text": "You can also listen to some soft music to relax your mind.",
+          "translationJa": "心をリラックスさせるために、静かな音楽を聴くのも良いでしょう。",
+          "id": "beginner-2026-12-10-s06",
+          "startMs": 18699,
+          "endMs": 21977,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Updating your apps helps your phone run much faster and stay secure.",
-          "translationJa": "アプリを更新すると、スマホの動作が速くなり、安全性が保たれます。",
-          "id": "beginner-2026-12-09-s07",
-          "startMs": 23714,
-          "endMs": 27435,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s07.m4a"
+          "text": "Keeping your room dark and cool will improve your sleep quality quickly.",
+          "translationJa": "部屋を暗く涼しく保つことは、睡眠の質をすぐに改善します。",
+          "id": "beginner-2026-12-10-s07",
+          "startMs": 22377,
+          "endMs": 25823,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "If the device feels slow please restart it to fix small errors.",
-          "translationJa": "デバイスの動作が遅いと感じたら、再起動して小さなエラーを修正してください。",
-          "id": "beginner-2026-12-09-s08",
-          "startMs": 27835,
-          "endMs": 31211,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s08.m4a"
+          "text": "Waking up at the same hour is also helpful for your energy.",
+          "translationJa": "同じ時間に起きることも、エネルギーにとって役立ちます。",
+          "id": "beginner-2026-12-10-s08",
+          "startMs": 26223,
+          "endMs": 29302,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Now you are ready to enjoy using your new technology every day.",
-          "translationJa": "これで、毎日新しいテクノロジーを楽しむ準備ができました。",
-          "id": "beginner-2026-12-09-s09",
-          "startMs": 31611,
-          "endMs": 35135,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner-s09.m4a"
+          "text": "A good sleep schedule makes you feel happy throughout the entire day.",
+          "translationJa": "良い睡眠スケジュールは、一日中あなたを幸せな気分にしてくれます。",
+          "id": "beginner-2026-12-10-s09",
+          "startMs": 29702,
+          "endMs": 33251,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Start your new routine tonight to see how you feel tomorrow morning.",
+          "translationJa": "明日の朝の気分を確認するために、今夜から新しい習慣を始めましょう。",
+          "id": "beginner-2026-12-10-s10",
+          "startMs": 33651,
+          "endMs": 37159,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s10.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "settings",
-          "meaningJa": "設定",
-          "exampleEn": "Check your phone settings.",
-          "exampleJa": "スマホの設定を確認して。"
+          "word": "habit",
+          "meaningJa": "習慣",
+          "exampleEn": "Reading before bed is a good habit.",
+          "exampleJa": "寝る前の読書は良い習慣です。"
         },
         {
-          "word": "wireless",
-          "meaningJa": "ワイヤレスの",
-          "exampleEn": "Is the wireless signal strong?",
-          "exampleJa": "ワイヤレス信号は強いですか？"
+          "word": "rested",
+          "meaningJa": "休息が取れた",
+          "exampleEn": "I feel very rested today.",
+          "exampleJa": "今日はとても体が休まった気分です。"
         },
         {
-          "word": "password",
-          "meaningJa": "パスワード",
-          "exampleEn": "Do not share your password.",
-          "exampleJa": "パスワードを共有しないでください。"
+          "word": "avoid",
+          "meaningJa": "避ける",
+          "exampleEn": "Please avoid eating late at night.",
+          "exampleJa": "夜遅くの食事は避けてください。"
         },
         {
-          "word": "software",
-          "meaningJa": "ソフトウェア",
-          "exampleEn": "Update your software often.",
-          "exampleJa": "ソフトウェアを頻繁に更新して。"
+          "word": "quality",
+          "meaningJa": "質",
+          "exampleEn": "Sleep quality is important for health.",
+          "exampleJa": "睡眠の質は健康にとって重要です。"
         },
         {
-          "word": "restart",
-          "meaningJa": "再起動する",
-          "exampleEn": "You should restart the computer.",
-          "exampleJa": "コンピュータを再起動すべきです。"
+          "word": "throughout",
+          "meaningJa": "～の間ずっと",
+          "exampleEn": "I was busy throughout the day.",
+          "exampleJa": "一日中ずっと忙しかったです。"
         }
       ],
-      "id": "beginner-2026-12-09",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/beginner.m4a",
-      "durationSeconds": 34
+      "id": "beginner-2026-12-10",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner.m4a",
+      "durationSeconds": 35
     },
     {
       "levelGroup": "intermediate",
-      "title": "Optimizing Your Home Technology",
+      "title": "Mastering Your Nightly Sleep Routine",
       "cefrLevel": "B1",
-      "summaryJa": "ホームデバイスの接続を安定させ、効率的に管理するためのヒントを紹介します。",
+      "summaryJa": "睡眠の質を最適化し、毎朝元気に目覚めるための実践的な戦略を紹介します。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/everyday-devices"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/sleep-schedule"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Setting up modern gadgets is usually simple if you follow the basic steps correctly.",
-          "translationJa": "基本的な手順に正しく従えば、現代のガジェットの設定は通常簡単です。",
-          "id": "intermediate-2026-12-09-s01",
+          "text": "Maintaining a consistent sleep schedule is one of the best ways to improve health.",
+          "translationJa": "一貫した睡眠スケジュールを維持することは、健康を改善する最良の方法の一つです。",
+          "id": "intermediate-2026-12-10-s01",
           "startMs": 0,
-          "endMs": 4600,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s01.m4a"
+          "endMs": 4114,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Start by placing your wireless router in a central location for the best signal.",
-          "translationJa": "最高の信号を得るために、ワイヤレスルーターを中央の場所に置くことから始めましょう。",
-          "id": "intermediate-2026-12-09-s02",
-          "startMs": 5000,
-          "endMs": 9333,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s02.m4a"
+          "text": "When you go to bed at a set time, your body prepares for rest.",
+          "translationJa": "決まった時間に就寝すると、体は休息の準備を整えます。",
+          "id": "intermediate-2026-12-10-s02",
+          "startMs": 4514,
+          "endMs": 8196,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Walls and large furniture can often block the signal and create a weak connection.",
-          "translationJa": "壁や大きな家具は信号を遮り、接続を不安定にすることがよくあります。",
-          "id": "intermediate-2026-12-09-s03",
-          "startMs": 9733,
-          "endMs": 13857,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s03.m4a"
+          "text": "However, many people struggle because they use electronic devices right before they go upstairs.",
+          "translationJa": "しかし、多くの人は寝る直前まで電子機器を使っているため、苦労しています。",
+          "id": "intermediate-2026-12-10-s03",
+          "startMs": 8596,
+          "endMs": 14235,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Once connected to Wi-Fi you should immediately check for the latest system software updates.",
-          "translationJa": "Wi-Fiに接続したら、すぐに最新のシステムソフトウェア更新を確認すべきです。",
-          "id": "intermediate-2026-12-09-s04",
-          "startMs": 14257,
-          "endMs": 19228,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s04.m4a"
+          "text": "The blue light emitted from these devices can significantly interfere with your natural sleep cycle.",
+          "translationJa": "これらの機器から放出されるブルーライトは、自然な睡眠サイクルを大きく妨げる可能性があります。",
+          "id": "intermediate-2026-12-10-s04",
+          "startMs": 14635,
+          "endMs": 19883,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "These updates often provide new features and protect your device from potential security threats.",
-          "translationJa": "これらの更新は、多くの場合、新機能を提供し、潜在的なセキュリティの脅威からデバイスを保護します。",
-          "id": "intermediate-2026-12-09-s05",
-          "startMs": 19628,
-          "endMs": 24944,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s05.m4a"
+          "text": "It is highly recommended to turn off all screens at least one hour before bed.",
+          "translationJa": "寝る少なくとも1時間前にはすべての画面をオフにすることが強く推奨されます。",
+          "id": "intermediate-2026-12-10-s05",
+          "startMs": 20283,
+          "endMs": 24390,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "If a specific app fails to open you might need to clear the cache.",
-          "translationJa": "特定のアプリが開かない場合は、キャッシュを消去する必要があるかもしれません。",
-          "id": "intermediate-2026-12-09-s06",
-          "startMs": 25344,
-          "endMs": 28882,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s06.m4a"
+          "text": "Instead of scrolling through social media, try activities that help you unwind and relax.",
+          "translationJa": "SNSをスクロールする代わりに、リラックスして落ち着くための活動を試してください。",
+          "id": "intermediate-2026-12-10-s06",
+          "startMs": 24790,
+          "endMs": 29768,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "You can find this option inside the application manager menu on your mobile device.",
-          "translationJa": "このオプションは、モバイルデバイスのアプリケーション管理メニューの中にあります。",
-          "id": "intermediate-2026-12-09-s07",
-          "startMs": 29282,
-          "endMs": 33919,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s07.m4a"
+          "text": "Taking a warm shower or practicing light stretching can signal that it is time sleep.",
+          "translationJa": "温かいシャワーを浴びたり、軽いストレッチをしたりすることで、睡眠の時間だと体に合図を送れます。",
+          "id": "intermediate-2026-12-10-s07",
+          "startMs": 30168,
+          "endMs": 34696,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Most common technical problems are easily solved by simply restarting the hardware and software.",
-          "translationJa": "ほとんどの一般的な技術的問題は、ハードウェアとソフトウェアを再起動するだけで簡単に解決します。",
-          "id": "intermediate-2026-12-09-s08",
-          "startMs": 34319,
-          "endMs": 39606,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s08.m4a"
+          "text": "You should also ensure that your bedroom environment is quiet, dark, and comfortably cool.",
+          "translationJa": "また、寝室の環境が静かで暗く、快適に涼しいことを確認すべきです。",
+          "id": "intermediate-2026-12-10-s08",
+          "startMs": 35096,
+          "endMs": 40452,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Always remember to keep your login information in a safe and private place online.",
-          "translationJa": "ログイン情報はオンラインの安全でプライベートな場所に保管することを忘れないでください。",
-          "id": "intermediate-2026-12-09-s09",
-          "startMs": 40006,
-          "endMs": 44409,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s09.m4a"
+          "text": "Consistency during the weekends is just as important as it is during the work week.",
+          "translationJa": "週末の一貫性は、平日と同じくらい重要です。",
+          "id": "intermediate-2026-12-10-s09",
+          "startMs": 40852,
+          "endMs": 45136,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Managing your devices efficiently makes your daily life much more convenient and stress free.",
-          "translationJa": "デバイスを効率的に管理することで、日常生活がより便利でストレスフリーになります。",
-          "id": "intermediate-2026-12-09-s10",
-          "startMs": 44809,
-          "endMs": 49643,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s10.m4a"
+          "text": "By following these simple steps, you will wake up feeling refreshed and ready for action.",
+          "translationJa": "これらの簡単なステップに従うことで、リフレッシュして活動の準備ができた状態で目覚めるでしょう。",
+          "id": "intermediate-2026-12-10-s10",
+          "startMs": 45536,
+          "endMs": 50289,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Take your time to understand how these tools work for your own personal needs.",
-          "translationJa": "自分の個人的なニーズのために、これらのツールがどのように機能するか時間をかけて理解しましょう。",
-          "id": "intermediate-2026-12-09-s11",
-          "startMs": 50043,
-          "endMs": 54014,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate-s11.m4a"
+          "text": "Small changes to your nightly routine can lead to massive improvements in your daily energy.",
+          "translationJa": "夜の習慣への小さな変化が、日々のエネルギーの大きな改善につながります。",
+          "id": "intermediate-2026-12-10-s11",
+          "startMs": 50689,
+          "endMs": 55405,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Prioritize your sleep tonight to ensure a much more productive and positive tomorrow morning.",
+          "translationJa": "明日の朝をより生産的でポジティブにするために、今夜の睡眠を優先してください。",
+          "id": "intermediate-2026-12-10-s12",
+          "startMs": 55805,
+          "endMs": 60644,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "router",
-          "meaningJa": "ルーター",
-          "exampleEn": "The router is in the hall.",
-          "exampleJa": "ルーターは廊下にあります。"
+          "word": "consistent",
+          "meaningJa": "一貫した",
+          "exampleEn": "She is very consistent with her exercise.",
+          "exampleJa": "彼女は運動を継続して行っています。"
+        },
+        {
+          "word": "interfere",
+          "meaningJa": "妨げる",
+          "exampleEn": "Noise can interfere with your work.",
+          "exampleJa": "騒音は仕事の妨げになります。"
+        },
+        {
+          "word": "unwind",
+          "meaningJa": "くつろぐ",
+          "exampleEn": "I like to unwind with music.",
+          "exampleJa": "音楽を聴いてくつろぐのが好きです。"
         },
         {
           "word": "signal",
-          "meaningJa": "信号、電波",
-          "exampleEn": "The signal is very weak here.",
-          "exampleJa": "ここは電波がとても弱いです。"
+          "meaningJa": "合図を送る",
+          "exampleEn": "The alarm signals the start of the day.",
+          "exampleJa": "アラームが一日のはじまりを告げます。"
         },
         {
-          "word": "security",
-          "meaningJa": "セキュリティ",
-          "exampleEn": "Improve your online security.",
-          "exampleJa": "オンラインセキュリティを向上させて。"
-        },
-        {
-          "word": "cache",
-          "meaningJa": "キャッシュ",
-          "exampleEn": "Clear the browser cache now.",
-          "exampleJa": "ブラウザのキャッシュを今すぐ消去して。"
-        },
-        {
-          "word": "convenient",
-          "meaningJa": "便利な",
-          "exampleEn": "This app is very convenient.",
-          "exampleJa": "このアプリはとても便利です。"
+          "word": "productive",
+          "meaningJa": "生産的な",
+          "exampleEn": "I had a very productive afternoon.",
+          "exampleJa": "とても生産的な午後を過ごしました。"
         }
       ],
-      "id": "intermediate-2026-12-09",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/intermediate.m4a",
-      "durationSeconds": 52
+      "id": "intermediate-2026-12-10",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate.m4a",
+      "durationSeconds": 58
     },
     {
       "levelGroup": "advanced",
-      "title": "Mastering Digital Device Management",
+      "title": "The Science of Consistent Sleep Hygiene",
       "cefrLevel": "B2",
-      "summaryJa": "デジタルデバイスの接続トラブルを解決し、パフォーマンスを最大化する方法を学びます。",
+      "summaryJa": "睡眠衛生の科学的側面と、生活の質を向上させるための習慣形成について解説します。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/everyday-devices"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/sleep-schedule"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Configuring new digital devices often requires a systematic approach to ensure optimal performance levels.",
-          "translationJa": "新しいデジタルデバイスの設定には、最適なパフォーマンスレベルを確保するための体系的なアプローチが必要です。",
-          "id": "advanced-2026-12-09-s01",
+          "text": "Establishing a rigorous sleep schedule is fundamental for maintaining physical and mental well-being.",
+          "translationJa": "厳格な睡眠スケジュールを確立することは、心身の健康を維持するために不可欠です。",
+          "id": "advanced-2026-12-10-s01",
           "startMs": 0,
-          "endMs": 6165,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s01.m4a"
+          "endMs": 5047,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Begin by establishing a stable wireless connection to provide a foundation for further configuration.",
-          "translationJa": "さらなる設定の基盤として、安定したワイヤレス接続を確立することから始めましょう。",
-          "id": "advanced-2026-12-09-s02",
-          "startMs": 6565,
-          "endMs": 12154,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s02.m4a"
+          "text": "Our bodies operate on an internal clock that thrives when we maintain consistent daily habits.",
+          "translationJa": "私たちの体は、一貫した日々の習慣を維持するときに機能する体内時計で動いています。",
+          "id": "advanced-2026-12-10-s02",
+          "startMs": 5447,
+          "endMs": 10482,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Position your router strategically to minimize interference from surrounding household appliances and physical structures.",
-          "translationJa": "周囲の家電や物理的な構造物からの干渉を最小限に抑えるため、ルーターを戦略的に配置してください。",
-          "id": "advanced-2026-12-09-s03",
-          "startMs": 12554,
-          "endMs": 19102,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s03.m4a"
+          "text": "Irregular sleep patterns often disrupt hormone production and lead to persistent fatigue during the day.",
+          "translationJa": "不規則な睡眠パターンは、しばしばホルモン分泌を乱し、日中の慢性的な疲労につながります。",
+          "id": "advanced-2026-12-10-s03",
+          "startMs": 10882,
+          "endMs": 16254,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Once connected, prioritize performing all necessary system updates to patch known software vulnerabilities immediately.",
-          "translationJa": "接続したら、既知のソフトウェアの脆弱性に直ちに対処するため、必要なシステム更新を優先的に行いましょう。",
-          "id": "advanced-2026-12-09-s04",
-          "startMs": 19502,
-          "endMs": 26691,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s04.m4a"
+          "text": "Exposure to artificial light from screens suppresses melatonin, the hormone essential for falling asleep easily.",
+          "translationJa": "画面からの人工光への曝露は、入眠に不可欠なホルモンであるメラトニンを抑制します。",
+          "id": "advanced-2026-12-10-s04",
+          "startMs": 16654,
+          "endMs": 23048,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Many users overlook the importance of these updates, yet they are essential for data protection.",
-          "translationJa": "多くのユーザーがこれらの更新の重要性を見落としていますが、それらはデータ保護に不可欠です。",
-          "id": "advanced-2026-12-09-s05",
-          "startMs": 27091,
-          "endMs": 32436,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s05.m4a"
+          "text": "Developing a structured wind-down routine helps transition the mind from daily stress to relaxation.",
+          "translationJa": "構造化された就寝前のルーチンを開発することは、心を日々のストレスからリラクゼーションへ移行させる助けになります。",
+          "id": "advanced-2026-12-10-s05",
+          "startMs": 23448,
+          "endMs": 28864,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "When encountering performance issues, isolate the problem by testing your connection on multiple devices.",
-          "translationJa": "パフォーマンスの問題が発生した場合は、複数のデバイスで接続をテストして問題を切り分けてください。",
-          "id": "advanced-2026-12-09-s06",
-          "startMs": 32836,
-          "endMs": 38863,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s06.m4a"
+          "text": "Consider dimming the lights in your home an hour before you plan to retire.",
+          "translationJa": "就寝予定の1時間前には、家の照明を暗くすることを検討してください。",
+          "id": "advanced-2026-12-10-s06",
+          "startMs": 29264,
+          "endMs": 33002,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Clearing temporary files or background processes can frequently resolve unexpected application crashes or slow speeds.",
-          "translationJa": "一時ファイルやバックグラウンドプロセスを消去することで、予期せぬアプリのクラッシュや低速な動作を頻繁に解決できます。",
-          "id": "advanced-2026-12-09-s07",
-          "startMs": 39263,
-          "endMs": 46343,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s07.m4a"
+          "text": "The temperature of your bedroom also plays a critical role in achieving deep restorative sleep.",
+          "translationJa": "寝室の温度もまた、深く回復力のある睡眠を得るために重要な役割を果たします。",
+          "id": "advanced-2026-12-10-s07",
+          "startMs": 33402,
+          "endMs": 38244,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "If problems persist, a factory reset might be necessary after backing up your critical data.",
-          "translationJa": "問題が解決しない場合は、重要なデータをバックアップした後に工場出荷時の状態へリセットすることが必要かもしれません。",
-          "id": "advanced-2026-12-09-s08",
-          "startMs": 46743,
-          "endMs": 52278,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s08.m4a"
+          "text": "Many experts suggest keeping the room slightly cool to mimic natural nighttime temperature drops.",
+          "translationJa": "多くの専門家は、自然な夜間の気温低下を模倣するために、部屋を少し涼しく保つことを提案しています。",
+          "id": "advanced-2026-12-10-s08",
+          "startMs": 38644,
+          "endMs": 44140,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Utilizing cloud storage services offers a reliable way to keep your information accessible and secure.",
-          "translationJa": "クラウドストレージサービスを利用することは、情報をアクセスしやすく安全に保つための信頼できる方法です。",
-          "id": "advanced-2026-12-09-s09",
-          "startMs": 52678,
-          "endMs": 58499,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s09.m4a"
+          "text": "Avoid consuming heavy meals or caffeine in the late afternoon to prevent sleep disturbances.",
+          "translationJa": "睡眠障害を防ぐために、午後の遅い時間に重い食事やカフェインを摂取することは避けてください。",
+          "id": "advanced-2026-12-10-s09",
+          "startMs": 44540,
+          "endMs": 49482,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Developing these habits will help you manage your technology with greater confidence and less frustration.",
-          "translationJa": "これらの習慣を身につけることで、より自信を持って、ストレスを少なくテクノロジーを管理できるようになります。",
-          "id": "advanced-2026-12-09-s10",
-          "startMs": 58899,
-          "endMs": 64292,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s10.m4a"
+          "text": "Consistency on weekends is essential to prevent social jetlag and maintain your natural rhythm.",
+          "translationJa": "社会的時差ボケを防ぎ、自然なリズムを維持するためには、週末の一貫性が不可欠です。",
+          "id": "advanced-2026-12-10-s10",
+          "startMs": 49882,
+          "endMs": 55129,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Technology is meant to serve your goals rather than becoming an obstacle in your day.",
-          "translationJa": "テクノロジーは、あなたの一日の障害となるのではなく、あなたの目標に役立つためのものです。",
-          "id": "advanced-2026-12-09-s11",
-          "startMs": 64692,
-          "endMs": 68976,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced-s11.m4a"
+          "text": "Prioritizing rest is not a luxury but a necessary foundation for long-term health success.",
+          "translationJa": "休息を優先することは贅沢ではなく、長期的な健康の成功のための必要な基盤です。",
+          "id": "advanced-2026-12-10-s11",
+          "startMs": 55529,
+          "endMs": 60844,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Commit to these practices tonight and observe the positive impact on your cognitive performance.",
+          "translationJa": "今夜からこれらの習慣に取り組み、認知機能へのポジティブな影響を観察してください。",
+          "id": "advanced-2026-12-10-s12",
+          "startMs": 61244,
+          "endMs": 66178,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "optimal",
-          "meaningJa": "最適な",
-          "exampleEn": "The optimal solution is here.",
-          "exampleJa": "最適な解決策がここにあります。"
+          "word": "rigorous",
+          "meaningJa": "厳格な",
+          "exampleEn": "He follows a rigorous training schedule.",
+          "exampleJa": "彼は厳格なトレーニングスケジュールに従っています。"
         },
         {
-          "word": "interference",
-          "meaningJa": "干渉",
-          "exampleEn": "Avoid signal interference.",
-          "exampleJa": "信号の干渉を避けて。"
+          "word": "suppress",
+          "meaningJa": "抑制する",
+          "exampleEn": "The medicine suppresses the cough.",
+          "exampleJa": "その薬は咳を抑制します。"
         },
         {
-          "word": "vulnerability",
-          "meaningJa": "脆弱性",
-          "exampleEn": "Fix the system vulnerability.",
-          "exampleJa": "システムの脆弱性を修正して。"
+          "word": "restorative",
+          "meaningJa": "回復力のある",
+          "exampleEn": "A nap can be very restorative.",
+          "exampleJa": "昼寝はとても回復効果があります。"
         },
         {
-          "word": "isolate",
-          "meaningJa": "切り分ける、分離する",
-          "exampleEn": "Isolate the cause of the error.",
-          "exampleJa": "エラーの原因を切り分けて。"
+          "word": "disturbances",
+          "meaningJa": "妨げ",
+          "exampleEn": "The noise caused sleep disturbances.",
+          "exampleJa": "その騒音が睡眠の妨げを引き起こしました。"
         },
         {
-          "word": "persist",
-          "meaningJa": "持続する、しつこく続く",
-          "exampleEn": "If the pain persists, call us.",
-          "exampleJa": "痛みが続く場合は、電話してください。"
+          "word": "cognitive",
+          "meaningJa": "認知の",
+          "exampleEn": "Exercise improves cognitive function.",
+          "exampleJa": "運動は認知機能を向上させます。"
         }
       ],
-      "id": "advanced-2026-12-09",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-09/advanced.m4a",
-      "durationSeconds": 67
+      "id": "advanced-2026-12-10",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced.m4a",
+      "durationSeconds": 64
     }
   ],
-  "topicCategory": "science_technology"
+  "topicCategory": "health_wellness"
 }

@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-08T15:13:38Z",
-  "latestLessonDate": "2026-12-09",
+  "generatedAtUtc": "2026-12-10T02:11:16Z",
+  "latestLessonDate": "2026-12-10",
   "days": [
+    {
+      "lessonDate": "2026-12-10",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-10.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Establishing a Healthy Bedtime Routine",
+          "durationSeconds": 35,
+          "summaryJa": "睡眠の質を高めるための、毎日決まった時間に寝る習慣について学びます。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Mastering Your Nightly Sleep Routine",
+          "durationSeconds": 58,
+          "summaryJa": "睡眠の質を最適化し、毎朝元気に目覚めるための実践的な戦略を紹介します。"
+        },
+        {
+          "level": "advanced",
+          "title": "The Science of Consistent Sleep Hygiene",
+          "durationSeconds": 64,
+          "summaryJa": "睡眠衛生の科学的側面と、生活の質を向上させるための習慣形成について解説します。"
+        }
+      ],
+      "topicCategory": "health_wellness"
+    },
     {
       "lessonDate": "2026-12-09",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-09.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -756,32 +782,6 @@
         }
       ],
       "topicCategory": "science_technology"
-    },
-    {
-      "lessonDate": "2026-11-09",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-09.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Exploring a Local Market",
-          "durationSeconds": 31,
-          "summaryJa": "地元の市場を訪れて、食べ物を探したり店員さんと会話したりする練習。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Tips for Shopping at Markets",
-          "durationSeconds": 47,
-          "summaryJa": "市場で買い物を楽しむためのコツや、地元の人との交流について。"
-        },
-        {
-          "level": "advanced",
-          "title": "The Cultural Experience of Markets",
-          "durationSeconds": 52,
-          "summaryJa": "市場が持つ文化的意義と、旅行者としての心構えについて。"
-        }
-      ],
-      "topicCategory": "travel_culture"
     }
   ]
 }

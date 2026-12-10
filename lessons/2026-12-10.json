@@ -1,0 +1,452 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2026-12-10T02:11:16Z",
+  "lessonDate": "2026-12-10",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Establishing a Healthy Bedtime Routine",
+      "cefrLevel": "A2",
+      "summaryJa": "睡眠の質を高めるための、毎日決まった時間に寝る習慣について学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/sleep-schedule"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Going to bed at the same time every night is very important.",
+          "translationJa": "毎晩同じ時間に寝ることはとても重要です。",
+          "id": "beginner-2026-12-10-s01",
+          "startMs": 0,
+          "endMs": 3150,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "This simple habit helps your body feel much more rested every morning.",
+          "translationJa": "この単純な習慣は、毎朝体がより休息を感じる助けになります。",
+          "id": "beginner-2026-12-10-s02",
+          "startMs": 3550,
+          "endMs": 7066,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "You should try to avoid using your bright smartphone before you sleep.",
+          "translationJa": "寝る前には明るいスマートフォンを使うことを避けるべきです。",
+          "id": "beginner-2026-12-10-s03",
+          "startMs": 7466,
+          "endMs": 11023,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "The blue light from screens can make it hard to fall asleep.",
+          "translationJa": "画面からのブルーライトは、寝つきを悪くする可能性があります。",
+          "id": "beginner-2026-12-10-s04",
+          "startMs": 11423,
+          "endMs": 14384,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Instead of looking at your phone, try reading a nice paper book.",
+          "translationJa": "スマホを見る代わりに、素敵な紙の本を読んでみてください。",
+          "id": "beginner-2026-12-10-s05",
+          "startMs": 14784,
+          "endMs": 18299,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "You can also listen to some soft music to relax your mind.",
+          "translationJa": "心をリラックスさせるために、静かな音楽を聴くのも良いでしょう。",
+          "id": "beginner-2026-12-10-s06",
+          "startMs": 18699,
+          "endMs": 21977,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Keeping your room dark and cool will improve your sleep quality quickly.",
+          "translationJa": "部屋を暗く涼しく保つことは、睡眠の質をすぐに改善します。",
+          "id": "beginner-2026-12-10-s07",
+          "startMs": 22377,
+          "endMs": 25823,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Waking up at the same hour is also helpful for your energy.",
+          "translationJa": "同じ時間に起きることも、エネルギーにとって役立ちます。",
+          "id": "beginner-2026-12-10-s08",
+          "startMs": 26223,
+          "endMs": 29302,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "A good sleep schedule makes you feel happy throughout the entire day.",
+          "translationJa": "良い睡眠スケジュールは、一日中あなたを幸せな気分にしてくれます。",
+          "id": "beginner-2026-12-10-s09",
+          "startMs": 29702,
+          "endMs": 33251,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Start your new routine tonight to see how you feel tomorrow morning.",
+          "translationJa": "明日の朝の気分を確認するために、今夜から新しい習慣を始めましょう。",
+          "id": "beginner-2026-12-10-s10",
+          "startMs": 33651,
+          "endMs": 37159,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner-s10.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "habit",
+          "meaningJa": "習慣",
+          "exampleEn": "Reading before bed is a good habit.",
+          "exampleJa": "寝る前の読書は良い習慣です。"
+        },
+        {
+          "word": "rested",
+          "meaningJa": "休息が取れた",
+          "exampleEn": "I feel very rested today.",
+          "exampleJa": "今日はとても体が休まった気分です。"
+        },
+        {
+          "word": "avoid",
+          "meaningJa": "避ける",
+          "exampleEn": "Please avoid eating late at night.",
+          "exampleJa": "夜遅くの食事は避けてください。"
+        },
+        {
+          "word": "quality",
+          "meaningJa": "質",
+          "exampleEn": "Sleep quality is important for health.",
+          "exampleJa": "睡眠の質は健康にとって重要です。"
+        },
+        {
+          "word": "throughout",
+          "meaningJa": "～の間ずっと",
+          "exampleEn": "I was busy throughout the day.",
+          "exampleJa": "一日中ずっと忙しかったです。"
+        }
+      ],
+      "id": "beginner-2026-12-10",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/beginner.m4a",
+      "durationSeconds": 35
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "Mastering Your Nightly Sleep Routine",
+      "cefrLevel": "B1",
+      "summaryJa": "睡眠の質を最適化し、毎朝元気に目覚めるための実践的な戦略を紹介します。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/sleep-schedule"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Maintaining a consistent sleep schedule is one of the best ways to improve health.",
+          "translationJa": "一貫した睡眠スケジュールを維持することは、健康を改善する最良の方法の一つです。",
+          "id": "intermediate-2026-12-10-s01",
+          "startMs": 0,
+          "endMs": 4114,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "When you go to bed at a set time, your body prepares for rest.",
+          "translationJa": "決まった時間に就寝すると、体は休息の準備を整えます。",
+          "id": "intermediate-2026-12-10-s02",
+          "startMs": 4514,
+          "endMs": 8196,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "However, many people struggle because they use electronic devices right before they go upstairs.",
+          "translationJa": "しかし、多くの人は寝る直前まで電子機器を使っているため、苦労しています。",
+          "id": "intermediate-2026-12-10-s03",
+          "startMs": 8596,
+          "endMs": 14235,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "The blue light emitted from these devices can significantly interfere with your natural sleep cycle.",
+          "translationJa": "これらの機器から放出されるブルーライトは、自然な睡眠サイクルを大きく妨げる可能性があります。",
+          "id": "intermediate-2026-12-10-s04",
+          "startMs": 14635,
+          "endMs": 19883,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "It is highly recommended to turn off all screens at least one hour before bed.",
+          "translationJa": "寝る少なくとも1時間前にはすべての画面をオフにすることが強く推奨されます。",
+          "id": "intermediate-2026-12-10-s05",
+          "startMs": 20283,
+          "endMs": 24390,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Instead of scrolling through social media, try activities that help you unwind and relax.",
+          "translationJa": "SNSをスクロールする代わりに、リラックスして落ち着くための活動を試してください。",
+          "id": "intermediate-2026-12-10-s06",
+          "startMs": 24790,
+          "endMs": 29768,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Taking a warm shower or practicing light stretching can signal that it is time sleep.",
+          "translationJa": "温かいシャワーを浴びたり、軽いストレッチをしたりすることで、睡眠の時間だと体に合図を送れます。",
+          "id": "intermediate-2026-12-10-s07",
+          "startMs": 30168,
+          "endMs": 34696,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "You should also ensure that your bedroom environment is quiet, dark, and comfortably cool.",
+          "translationJa": "また、寝室の環境が静かで暗く、快適に涼しいことを確認すべきです。",
+          "id": "intermediate-2026-12-10-s08",
+          "startMs": 35096,
+          "endMs": 40452,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Consistency during the weekends is just as important as it is during the work week.",
+          "translationJa": "週末の一貫性は、平日と同じくらい重要です。",
+          "id": "intermediate-2026-12-10-s09",
+          "startMs": 40852,
+          "endMs": 45136,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "By following these simple steps, you will wake up feeling refreshed and ready for action.",
+          "translationJa": "これらの簡単なステップに従うことで、リフレッシュして活動の準備ができた状態で目覚めるでしょう。",
+          "id": "intermediate-2026-12-10-s10",
+          "startMs": 45536,
+          "endMs": 50289,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Small changes to your nightly routine can lead to massive improvements in your daily energy.",
+          "translationJa": "夜の習慣への小さな変化が、日々のエネルギーの大きな改善につながります。",
+          "id": "intermediate-2026-12-10-s11",
+          "startMs": 50689,
+          "endMs": 55405,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Prioritize your sleep tonight to ensure a much more productive and positive tomorrow morning.",
+          "translationJa": "明日の朝をより生産的でポジティブにするために、今夜の睡眠を優先してください。",
+          "id": "intermediate-2026-12-10-s12",
+          "startMs": 55805,
+          "endMs": 60644,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate-s12.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "consistent",
+          "meaningJa": "一貫した",
+          "exampleEn": "She is very consistent with her exercise.",
+          "exampleJa": "彼女は運動を継続して行っています。"
+        },
+        {
+          "word": "interfere",
+          "meaningJa": "妨げる",
+          "exampleEn": "Noise can interfere with your work.",
+          "exampleJa": "騒音は仕事の妨げになります。"
+        },
+        {
+          "word": "unwind",
+          "meaningJa": "くつろぐ",
+          "exampleEn": "I like to unwind with music.",
+          "exampleJa": "音楽を聴いてくつろぐのが好きです。"
+        },
+        {
+          "word": "signal",
+          "meaningJa": "合図を送る",
+          "exampleEn": "The alarm signals the start of the day.",
+          "exampleJa": "アラームが一日のはじまりを告げます。"
+        },
+        {
+          "word": "productive",
+          "meaningJa": "生産的な",
+          "exampleEn": "I had a very productive afternoon.",
+          "exampleJa": "とても生産的な午後を過ごしました。"
+        }
+      ],
+      "id": "intermediate-2026-12-10",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/intermediate.m4a",
+      "durationSeconds": 58
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "The Science of Consistent Sleep Hygiene",
+      "cefrLevel": "B2",
+      "summaryJa": "睡眠衛生の科学的側面と、生活の質を向上させるための習慣形成について解説します。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/sleep-schedule"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Establishing a rigorous sleep schedule is fundamental for maintaining physical and mental well-being.",
+          "translationJa": "厳格な睡眠スケジュールを確立することは、心身の健康を維持するために不可欠です。",
+          "id": "advanced-2026-12-10-s01",
+          "startMs": 0,
+          "endMs": 5047,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Our bodies operate on an internal clock that thrives when we maintain consistent daily habits.",
+          "translationJa": "私たちの体は、一貫した日々の習慣を維持するときに機能する体内時計で動いています。",
+          "id": "advanced-2026-12-10-s02",
+          "startMs": 5447,
+          "endMs": 10482,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Irregular sleep patterns often disrupt hormone production and lead to persistent fatigue during the day.",
+          "translationJa": "不規則な睡眠パターンは、しばしばホルモン分泌を乱し、日中の慢性的な疲労につながります。",
+          "id": "advanced-2026-12-10-s03",
+          "startMs": 10882,
+          "endMs": 16254,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Exposure to artificial light from screens suppresses melatonin, the hormone essential for falling asleep easily.",
+          "translationJa": "画面からの人工光への曝露は、入眠に不可欠なホルモンであるメラトニンを抑制します。",
+          "id": "advanced-2026-12-10-s04",
+          "startMs": 16654,
+          "endMs": 23048,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Developing a structured wind-down routine helps transition the mind from daily stress to relaxation.",
+          "translationJa": "構造化された就寝前のルーチンを開発することは、心を日々のストレスからリラクゼーションへ移行させる助けになります。",
+          "id": "advanced-2026-12-10-s05",
+          "startMs": 23448,
+          "endMs": 28864,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Consider dimming the lights in your home an hour before you plan to retire.",
+          "translationJa": "就寝予定の1時間前には、家の照明を暗くすることを検討してください。",
+          "id": "advanced-2026-12-10-s06",
+          "startMs": 29264,
+          "endMs": 33002,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "The temperature of your bedroom also plays a critical role in achieving deep restorative sleep.",
+          "translationJa": "寝室の温度もまた、深く回復力のある睡眠を得るために重要な役割を果たします。",
+          "id": "advanced-2026-12-10-s07",
+          "startMs": 33402,
+          "endMs": 38244,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Many experts suggest keeping the room slightly cool to mimic natural nighttime temperature drops.",
+          "translationJa": "多くの専門家は、自然な夜間の気温低下を模倣するために、部屋を少し涼しく保つことを提案しています。",
+          "id": "advanced-2026-12-10-s08",
+          "startMs": 38644,
+          "endMs": 44140,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Avoid consuming heavy meals or caffeine in the late afternoon to prevent sleep disturbances.",
+          "translationJa": "睡眠障害を防ぐために、午後の遅い時間に重い食事やカフェインを摂取することは避けてください。",
+          "id": "advanced-2026-12-10-s09",
+          "startMs": 44540,
+          "endMs": 49482,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Consistency on weekends is essential to prevent social jetlag and maintain your natural rhythm.",
+          "translationJa": "社会的時差ボケを防ぎ、自然なリズムを維持するためには、週末の一貫性が不可欠です。",
+          "id": "advanced-2026-12-10-s10",
+          "startMs": 49882,
+          "endMs": 55129,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Prioritizing rest is not a luxury but a necessary foundation for long-term health success.",
+          "translationJa": "休息を優先することは贅沢ではなく、長期的な健康の成功のための必要な基盤です。",
+          "id": "advanced-2026-12-10-s11",
+          "startMs": 55529,
+          "endMs": 60844,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Commit to these practices tonight and observe the positive impact on your cognitive performance.",
+          "translationJa": "今夜からこれらの習慣に取り組み、認知機能へのポジティブな影響を観察してください。",
+          "id": "advanced-2026-12-10-s12",
+          "startMs": 61244,
+          "endMs": 66178,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced-s12.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "rigorous",
+          "meaningJa": "厳格な",
+          "exampleEn": "He follows a rigorous training schedule.",
+          "exampleJa": "彼は厳格なトレーニングスケジュールに従っています。"
+        },
+        {
+          "word": "suppress",
+          "meaningJa": "抑制する",
+          "exampleEn": "The medicine suppresses the cough.",
+          "exampleJa": "その薬は咳を抑制します。"
+        },
+        {
+          "word": "restorative",
+          "meaningJa": "回復力のある",
+          "exampleEn": "A nap can be very restorative.",
+          "exampleJa": "昼寝はとても回復効果があります。"
+        },
+        {
+          "word": "disturbances",
+          "meaningJa": "妨げ",
+          "exampleEn": "The noise caused sleep disturbances.",
+          "exampleJa": "その騒音が睡眠の妨げを引き起こしました。"
+        },
+        {
+          "word": "cognitive",
+          "meaningJa": "認知の",
+          "exampleEn": "Exercise improves cognitive function.",
+          "exampleJa": "運動は認知機能を向上させます。"
+        }
+      ],
+      "id": "advanced-2026-12-10",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-10/advanced.m4a",
+      "durationSeconds": 64
+    }
+  ],
+  "topicCategory": "health_wellness"
+}
