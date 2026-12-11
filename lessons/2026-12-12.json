@@ -1,0 +1,452 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2026-12-11T15:08:43Z",
+  "lessonDate": "2026-12-12",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Enjoying Public Parks Responsibly",
+      "cefrLevel": "A2",
+      "summaryJa": "公共の公園でマナーを守り、快適に過ごすための基本的なルールについて学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/public-parks"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Public parks are wonderful places for everyone to enjoy the fresh air.",
+          "translationJa": "公共の公園は、誰もが新鮮な空気を楽しむことができる素晴らしい場所です。",
+          "id": "beginner-2026-12-12-s01",
+          "startMs": 0,
+          "endMs": 3750,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "We should always follow the basic rules when we visit these areas.",
+          "translationJa": "これらの場所を訪れるときは、常に基本的なルールを守るべきです。",
+          "id": "beginner-2026-12-12-s02",
+          "startMs": 4150,
+          "endMs": 7484,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "First, please remember to take all of your trash home with you.",
+          "translationJa": "まず、ゴミはすべて持ち帰ることを忘れないでください。",
+          "id": "beginner-2026-12-12-s03",
+          "startMs": 7884,
+          "endMs": 11403,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Keeping the grass clean helps everyone have a much better time outdoors.",
+          "translationJa": "芝生をきれいに保つことは、みんなが屋外でより楽しく過ごす助けになります。",
+          "id": "beginner-2026-12-12-s04",
+          "startMs": 11803,
+          "endMs": 15481,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Also, it is important to keep your pet on a short leash.",
+          "translationJa": "また、ペットには短いリードをつけておくことも大切です。",
+          "id": "beginner-2026-12-12-s05",
+          "startMs": 15881,
+          "endMs": 19169,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "This keeps other people safe while they walk along the park paths.",
+          "translationJa": "そうすることで、公園の道を歩く他の人々の安全を守ることができます。",
+          "id": "beginner-2026-12-12-s06",
+          "startMs": 19569,
+          "endMs": 23004,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "You should also be careful not to play your music too loudly.",
+          "translationJa": "また、音楽をあまり大きな音で流さないように注意すべきです。",
+          "id": "beginner-2026-12-12-s07",
+          "startMs": 23404,
+          "endMs": 26624,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Many people go to the park to relax in the quiet nature.",
+          "translationJa": "多くの人は、静かな自然の中でリラックスするために公園に行きます。",
+          "id": "beginner-2026-12-12-s08",
+          "startMs": 27024,
+          "endMs": 30151,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "If we all follow these simple steps, our parks will stay beautiful.",
+          "translationJa": "私たちがみんなでこれらの簡単なステップを守れば、公園は美しいまま保たれます。",
+          "id": "beginner-2026-12-12-s09",
+          "startMs": 30551,
+          "endMs": 34403,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Let us work together to protect our favorite green spaces every day.",
+          "translationJa": "毎日、私たちの大好きな緑地を守るために協力しましょう。",
+          "id": "beginner-2026-12-12-s10",
+          "startMs": 34803,
+          "endMs": 38569,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s10.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "Public",
+          "meaningJa": "公共の",
+          "exampleEn": "This is a public park.",
+          "exampleJa": "これは公共の公園です。"
+        },
+        {
+          "word": "Trash",
+          "meaningJa": "ゴミ",
+          "exampleEn": "Please pick up your trash.",
+          "exampleJa": "ゴミを拾ってください。"
+        },
+        {
+          "word": "Leash",
+          "meaningJa": "リード",
+          "exampleEn": "Keep your dog on a leash.",
+          "exampleJa": "犬にはリードをつけてください。"
+        },
+        {
+          "word": "Relax",
+          "meaningJa": "リラックスする",
+          "exampleEn": "I like to relax on weekends.",
+          "exampleJa": "週末はリラックスするのが好きです。"
+        },
+        {
+          "word": "Protect",
+          "meaningJa": "守る",
+          "exampleEn": "We must protect nature.",
+          "exampleJa": "私たちは自然を守らなければなりません。"
+        }
+      ],
+      "id": "beginner-2026-12-12",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner.m4a",
+      "durationSeconds": 37
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "Enjoying Public Parks Responsibly",
+      "cefrLevel": "B1",
+      "summaryJa": "公共の公園を快適に保ち、他の利用者と調和して過ごすためのマナーを学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/public-parks"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Public parks provide a necessary escape from the busy life of the city.",
+          "translationJa": "公共の公園は、忙しい都会の生活からの必要な逃げ場所を提供してくれます。",
+          "id": "intermediate-2026-12-12-s01",
+          "startMs": 0,
+          "endMs": 3831,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "To ensure these spaces remain inviting, every visitor must practice good park etiquette.",
+          "translationJa": "これらの場所を魅力的に保つため、すべての訪問者は良い公園マナーを実践しなければなりません。",
+          "id": "intermediate-2026-12-12-s02",
+          "startMs": 4231,
+          "endMs": 9177,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "The most important rule is to dispose of all waste properly before leaving.",
+          "translationJa": "最も重要なルールは、帰る前にすべてのゴミを適切に処分することです。",
+          "id": "intermediate-2026-12-12-s03",
+          "startMs": 9577,
+          "endMs": 13386,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "If you bring snacks or drinks, please carry your litter home with you.",
+          "translationJa": "軽食や飲み物を持参する場合は、ゴミを家に持ち帰ってください。",
+          "id": "intermediate-2026-12-12-s04",
+          "startMs": 13786,
+          "endMs": 17510,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Responsible pet ownership is another key aspect of enjoying shared public outdoor areas.",
+          "translationJa": "責任あるペットの飼育は、共有の公共屋外エリアを楽しむためのもう一つの重要な側面です。",
+          "id": "intermediate-2026-12-12-s05",
+          "startMs": 17910,
+          "endMs": 22921,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Always keep your dog on a leash to respect the space of others.",
+          "translationJa": "他人のスペースを尊重するために、常に犬にはリードをつけておきましょう。",
+          "id": "intermediate-2026-12-12-s06",
+          "startMs": 23321,
+          "endMs": 26574,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Furthermore, please be mindful of the noise levels you create while visiting parks.",
+          "translationJa": "さらに、公園を訪れる際に発生させる騒音レベルにも配慮してください。",
+          "id": "intermediate-2026-12-12-s07",
+          "startMs": 26974,
+          "endMs": 31457,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Playing loud music can disturb those who are seeking peace and quiet nearby.",
+          "translationJa": "大きな音で音楽を流すと、近くで静けさを求めている人の邪魔になることがあります。",
+          "id": "intermediate-2026-12-12-s08",
+          "startMs": 31857,
+          "endMs": 35860,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Staying on marked paths helps preserve the delicate plants and flowers for everyone.",
+          "translationJa": "決められた道にとどまることは、繊細な植物や花をみんなのために守る助けになります。",
+          "id": "intermediate-2026-12-12-s09",
+          "startMs": 36260,
+          "endMs": 40674,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Small actions like these make a significant difference in our local community environment.",
+          "translationJa": "このような小さな行動が、私たちの地域社会の環境に大きな違いをもたらします。",
+          "id": "intermediate-2026-12-12-s10",
+          "startMs": 41074,
+          "endMs": 45825,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "By following these guidelines, we can ensure the park remains a pleasant destination.",
+          "translationJa": "これらのガイドラインに従うことで、公園が快適な場所であり続けることを確実にできます。",
+          "id": "intermediate-2026-12-12-s11",
+          "startMs": 46225,
+          "endMs": 51140,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Let us all commit to being considerate users of our beautiful green spaces.",
+          "translationJa": "私たちの美しい緑地を思いやりのある利用者として使うことを、みんなで約束しましょう。",
+          "id": "intermediate-2026-12-12-s12",
+          "startMs": 51540,
+          "endMs": 55550,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s12.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "Etiquette",
+          "meaningJa": "マナー、エチケット",
+          "exampleEn": "Good etiquette is important in parks.",
+          "exampleJa": "公園では良いマナーが大切です。"
+        },
+        {
+          "word": "Dispose",
+          "meaningJa": "処分する",
+          "exampleEn": "Dispose of your trash in the bin.",
+          "exampleJa": "ゴミ箱にゴミを捨ててください。"
+        },
+        {
+          "word": "Litter",
+          "meaningJa": "ゴミ",
+          "exampleEn": "Do not leave litter on the ground.",
+          "exampleJa": "地面にゴミを放置しないでください。"
+        },
+        {
+          "word": "Mindful",
+          "meaningJa": "配慮する、気をつける",
+          "exampleEn": "Be mindful of other people.",
+          "exampleJa": "他の人に配慮してください。"
+        },
+        {
+          "word": "Considerate",
+          "meaningJa": "思いやりのある",
+          "exampleEn": "He is a very considerate neighbor.",
+          "exampleJa": "彼はとても思いやりのある隣人です。"
+        }
+      ],
+      "id": "intermediate-2026-12-12",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate.m4a",
+      "durationSeconds": 53
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Enjoying Public Parks Responsibly",
+      "cefrLevel": "B2",
+      "summaryJa": "公共スペースを維持するための市民としての責任と、調和のとれた利用方法について考察します。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/public-parks"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Public parks serve as vital community hubs that require collective care from everyone.",
+          "translationJa": "公共の公園は、みんなからの集団的なケアを必要とする重要なコミュニティの拠点として機能しています。",
+          "id": "advanced-2026-12-12-s01",
+          "startMs": 0,
+          "endMs": 4597,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Maintaining these green spaces demands a shared commitment to basic environmental and social standards.",
+          "translationJa": "これらの緑地を維持するには、基本的な環境基準と社会的基準への共有のコミットメントが求められます。",
+          "id": "advanced-2026-12-12-s02",
+          "startMs": 4997,
+          "endMs": 10795,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "The fundamental principle of park usage is to leave the area exactly as found.",
+          "translationJa": "公園利用の根本原則は、見つけたときと全く同じ状態でその場所を後にすることです。",
+          "id": "advanced-2026-12-12-s03",
+          "startMs": 11195,
+          "endMs": 15514,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Removing all personal waste is essential to prevent pollution and protect local wildlife habitats.",
+          "translationJa": "すべての個人的なゴミを持ち帰ることは、汚染を防ぎ、地域の野生生物の生息地を守るために不可欠です。",
+          "id": "advanced-2026-12-12-s04",
+          "startMs": 15914,
+          "endMs": 21459,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Pet owners bear a specific responsibility to manage their animals with constant, careful supervision.",
+          "translationJa": "ペットの飼い主は、常に注意深く監督して動物を管理する特別な責任を負っています。",
+          "id": "advanced-2026-12-12-s05",
+          "startMs": 21859,
+          "endMs": 27824,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Keeping pets on leashes ensures safety and comfort for all individuals enjoying the park.",
+          "translationJa": "ペットをリードにつないでおくことは、公園を楽しむすべての人にとっての安全性と快適さを保証します。",
+          "id": "advanced-2026-12-12-s06",
+          "startMs": 28224,
+          "endMs": 33052,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Visitors should also respect the acoustic environment by keeping personal noise levels very low.",
+          "translationJa": "訪問者は、個人の騒音レベルを非常に低く保つことで、音響環境を尊重すべきです。",
+          "id": "advanced-2026-12-12-s07",
+          "startMs": 33452,
+          "endMs": 38843,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Many people visit these locations specifically to escape the constant noise of urban life.",
+          "translationJa": "多くの人は、都会生活の絶え間ない騒音から逃れるために、特にこれらの場所を訪れます。",
+          "id": "advanced-2026-12-12-s08",
+          "startMs": 39243,
+          "endMs": 44251,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Staying on designated trails prevents soil erosion and protects vulnerable vegetation from unnecessary damage.",
+          "translationJa": "指定された小道にとどまることは、土壌侵食を防ぎ、傷つきやすい植物を不必要な損傷から守ります。",
+          "id": "advanced-2026-12-12-s09",
+          "startMs": 44651,
+          "endMs": 50946,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "These simple, courteous behaviors foster a welcoming atmosphere for every member of the public.",
+          "translationJa": "これらのシンプルで礼儀正しい行動は、一般の人々全員にとって歓迎的な雰囲気を育みます。",
+          "id": "advanced-2026-12-12-s10",
+          "startMs": 51346,
+          "endMs": 56557,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Our collective actions determine the long-term sustainability and beauty of these cherished public assets.",
+          "translationJa": "私たちの集合的な行動が、これらの大切な公共財産の長期的な持続可能性と美しさを決定します。",
+          "id": "advanced-2026-12-12-s11",
+          "startMs": 56957,
+          "endMs": 62375,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Let us prioritize mutual respect to preserve these precious spaces for future generations today.",
+          "translationJa": "将来の世代のために、今日これらの貴重な空間を守るため、相互尊重を優先しましょう。",
+          "id": "advanced-2026-12-12-s12",
+          "startMs": 62775,
+          "endMs": 68503,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s12.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "Collective",
+          "meaningJa": "集団の、共同の",
+          "exampleEn": "It was a collective effort.",
+          "exampleJa": "それは共同の努力でした。"
+        },
+        {
+          "word": "Fundamental",
+          "meaningJa": "基本的な、根本的な",
+          "exampleEn": "This is a fundamental rule.",
+          "exampleJa": "これが根本的なルールです。"
+        },
+        {
+          "word": "Supervision",
+          "meaningJa": "監督、管理",
+          "exampleEn": "Children need adult supervision.",
+          "exampleJa": "子供には大人の監督が必要です。"
+        },
+        {
+          "word": "Acoustic",
+          "meaningJa": "音響の",
+          "exampleEn": "The acoustic environment is calm.",
+          "exampleJa": "音響環境は穏やかです。"
+        },
+        {
+          "word": "Sustainability",
+          "meaningJa": "持続可能性",
+          "exampleEn": "Environmental sustainability is key.",
+          "exampleJa": "環境の持続可能性が鍵です。"
+        }
+      ],
+      "id": "advanced-2026-12-12",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced.m4a",
+      "durationSeconds": 66
+    }
+  ],
+  "topicCategory": "environment_society"
+}

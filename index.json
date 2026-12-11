@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-11T05:11:27Z",
-  "latestLessonDate": "2026-12-11",
+  "generatedAtUtc": "2026-12-11T15:08:43Z",
+  "latestLessonDate": "2026-12-12",
   "days": [
+    {
+      "lessonDate": "2026-12-12",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-12.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Enjoying Public Parks Responsibly",
+          "durationSeconds": 37,
+          "summaryJa": "公共の公園でマナーを守り、快適に過ごすための基本的なルールについて学びます。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Enjoying Public Parks Responsibly",
+          "durationSeconds": 53,
+          "summaryJa": "公共の公園を快適に保ち、他の利用者と調和して過ごすためのマナーを学びます。"
+        },
+        {
+          "level": "advanced",
+          "title": "Enjoying Public Parks Responsibly",
+          "durationSeconds": 66,
+          "summaryJa": "公共スペースを維持するための市民としての責任と、調和のとれた利用方法について考察します。"
+        }
+      ],
+      "topicCategory": "environment_society"
+    },
     {
       "lessonDate": "2026-12-11",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-11.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -756,32 +782,6 @@
         }
       ],
       "topicCategory": "business_money"
-    },
-    {
-      "lessonDate": "2026-11-11",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-11.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Healthy Snacks for Daily Energy",
-          "durationSeconds": 38,
-          "summaryJa": "健康的な間食の選び方と、エネルギーを維持するためのヒントについて学びます。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Smart Strategies for Balanced Snacking",
-          "durationSeconds": 54,
-          "summaryJa": "間食を賢く取り入れて、一日を通して体調を整えるための戦略を紹介します。"
-        },
-        {
-          "level": "advanced",
-          "title": "Optimizing Nutrition Through Balanced Snacking",
-          "durationSeconds": 62,
-          "summaryJa": "栄養摂取を最適化し、一日を通して安定したパフォーマンスを維持するための間食の考え方。"
-        }
-      ],
-      "topicCategory": "health_wellness"
     }
   ]
 }

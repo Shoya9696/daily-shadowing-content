@@ -1,425 +1,452 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-11T05:11:27Z",
-  "lessonDate": "2026-12-11",
+  "generatedAtUtc": "2026-12-11T15:08:43Z",
+  "lessonDate": "2026-12-12",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Managing Your Monthly Subscriptions",
+      "title": "Enjoying Public Parks Responsibly",
       "cefrLevel": "A2",
-      "summaryJa": "使っていないサブスクリプションを解約し、毎月の支出を管理する方法について学びます。",
+      "summaryJa": "公共の公園でマナーを守り、快適に過ごすための基本的なルールについて学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/subscription-review"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/public-parks"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Do you check your bank account for monthly subscriptions every single month?",
-          "translationJa": "毎月、銀行口座のサブスクリプション料金を確認していますか？",
-          "id": "beginner-2026-12-11-s01",
+          "text": "Public parks are wonderful places for everyone to enjoy the fresh air.",
+          "translationJa": "公共の公園は、誰もが新鮮な空気を楽しむことができる素晴らしい場所です。",
+          "id": "beginner-2026-12-12-s01",
           "startMs": 0,
-          "endMs": 4020,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s01.m4a"
+          "endMs": 3750,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many people pay for services that they do not use very often.",
-          "translationJa": "多くの人が、あまり使わないサービスにお金を払っています。",
-          "id": "beginner-2026-12-11-s02",
-          "startMs": 4420,
-          "endMs": 7872,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s02.m4a"
+          "text": "We should always follow the basic rules when we visit these areas.",
+          "translationJa": "これらの場所を訪れるときは、常に基本的なルールを守るべきです。",
+          "id": "beginner-2026-12-12-s02",
+          "startMs": 4150,
+          "endMs": 7484,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "It is a good idea to look at your list of payments.",
-          "translationJa": "支払いリストを確認するのは良い考えです。",
-          "id": "beginner-2026-12-11-s03",
-          "startMs": 8272,
-          "endMs": 10835,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s03.m4a"
+          "text": "First, please remember to take all of your trash home with you.",
+          "translationJa": "まず、ゴミはすべて持ち帰ることを忘れないでください。",
+          "id": "beginner-2026-12-12-s03",
+          "startMs": 7884,
+          "endMs": 11403,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Maybe you have a video app that you never watch at home.",
-          "translationJa": "家で一度も見ていない動画アプリがあるかもしれません。",
-          "id": "beginner-2026-12-11-s04",
-          "startMs": 11235,
-          "endMs": 13991,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s04.m4a"
+          "text": "Keeping the grass clean helps everyone have a much better time outdoors.",
+          "translationJa": "芝生をきれいに保つことは、みんなが屋外でより楽しく過ごす助けになります。",
+          "id": "beginner-2026-12-12-s04",
+          "startMs": 11803,
+          "endMs": 15481,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Canceling these unused services can save you a lot of extra money.",
-          "translationJa": "使っていないサービスを解約すると、余分なお金をたくさん節約できます。",
-          "id": "beginner-2026-12-11-s05",
-          "startMs": 14391,
-          "endMs": 18048,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s05.m4a"
+          "text": "Also, it is important to keep your pet on a short leash.",
+          "translationJa": "また、ペットには短いリードをつけておくことも大切です。",
+          "id": "beginner-2026-12-12-s05",
+          "startMs": 15881,
+          "endMs": 19169,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "You should write down every subscription you currently have on a paper.",
-          "translationJa": "現在契約しているすべてのサブスクリプションを紙に書き出しましょう。",
-          "id": "beginner-2026-12-11-s06",
-          "startMs": 18448,
-          "endMs": 21865,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s06.m4a"
+          "text": "This keeps other people safe while they walk along the park paths.",
+          "translationJa": "そうすることで、公園の道を歩く他の人々の安全を守ることができます。",
+          "id": "beginner-2026-12-12-s06",
+          "startMs": 19569,
+          "endMs": 23004,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Then you can decide which ones are really important for your life.",
-          "translationJa": "そうすれば、生活にとって本当に重要なものがどれか決められます。",
-          "id": "beginner-2026-12-11-s07",
-          "startMs": 22265,
-          "endMs": 25503,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s07.m4a"
+          "text": "You should also be careful not to play your music too loudly.",
+          "translationJa": "また、音楽をあまり大きな音で流さないように注意すべきです。",
+          "id": "beginner-2026-12-12-s07",
+          "startMs": 23404,
+          "endMs": 26624,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Saving money feels great when you have a clear plan for it.",
-          "translationJa": "明確な計画があれば、お金を貯めることは素晴らしい気分です。",
-          "id": "beginner-2026-12-11-s08",
-          "startMs": 25903,
-          "endMs": 28890,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s08.m4a"
+          "text": "Many people go to the park to relax in the quiet nature.",
+          "translationJa": "多くの人は、静かな自然の中でリラックスするために公園に行きます。",
+          "id": "beginner-2026-12-12-s08",
+          "startMs": 27024,
+          "endMs": 30151,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Start reviewing your monthly expenses today to keep your finances very healthy.",
-          "translationJa": "経済状態を健全に保つために、今日から毎月の支出を見直しましょう。",
-          "id": "beginner-2026-12-11-s09",
-          "startMs": 29290,
-          "endMs": 33785,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s09.m4a"
+          "text": "If we all follow these simple steps, our parks will stay beautiful.",
+          "translationJa": "私たちがみんなでこれらの簡単なステップを守れば、公園は美しいまま保たれます。",
+          "id": "beginner-2026-12-12-s09",
+          "startMs": 30551,
+          "endMs": 34403,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Let us work together to protect our favorite green spaces every day.",
+          "translationJa": "毎日、私たちの大好きな緑地を守るために協力しましょう。",
+          "id": "beginner-2026-12-12-s10",
+          "startMs": 34803,
+          "endMs": 38569,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s10.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "subscription",
-          "meaningJa": "定期購読、サブスクリプション",
-          "exampleEn": "I canceled my music subscription.",
-          "exampleJa": "音楽のサブスクを解約しました。"
+          "word": "Public",
+          "meaningJa": "公共の",
+          "exampleEn": "This is a public park.",
+          "exampleJa": "これは公共の公園です。"
         },
         {
-          "word": "account",
-          "meaningJa": "口座、アカウント",
-          "exampleEn": "Check your bank account.",
-          "exampleJa": "銀行口座を確認してください。"
+          "word": "Trash",
+          "meaningJa": "ゴミ",
+          "exampleEn": "Please pick up your trash.",
+          "exampleJa": "ゴミを拾ってください。"
         },
         {
-          "word": "cancel",
-          "meaningJa": "解約する、取り消す",
-          "exampleEn": "I want to cancel this plan.",
-          "exampleJa": "このプランを解約したいです。"
+          "word": "Leash",
+          "meaningJa": "リード",
+          "exampleEn": "Keep your dog on a leash.",
+          "exampleJa": "犬にはリードをつけてください。"
         },
         {
-          "word": "expense",
-          "meaningJa": "支出、経費",
-          "exampleEn": "Keep track of your expenses.",
-          "exampleJa": "支出を記録しておきましょう。"
+          "word": "Relax",
+          "meaningJa": "リラックスする",
+          "exampleEn": "I like to relax on weekends.",
+          "exampleJa": "週末はリラックスするのが好きです。"
         },
         {
-          "word": "finance",
-          "meaningJa": "財政、経済状態",
-          "exampleEn": "Good finance habits are important.",
-          "exampleJa": "良い金銭習慣は大切です。"
+          "word": "Protect",
+          "meaningJa": "守る",
+          "exampleEn": "We must protect nature.",
+          "exampleJa": "私たちは自然を守らなければなりません。"
         }
       ],
-      "id": "beginner-2026-12-11",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner.m4a",
-      "durationSeconds": 32
+      "id": "beginner-2026-12-12",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner.m4a",
+      "durationSeconds": 37
     },
     {
       "levelGroup": "intermediate",
-      "title": "Smart Ways to Manage Recurring Costs",
+      "title": "Enjoying Public Parks Responsibly",
       "cefrLevel": "B1",
-      "summaryJa": "定期的な支払いを整理し、賢くお金を管理するための実践的なアドバイスです。",
+      "summaryJa": "公共の公園を快適に保ち、他の利用者と調和して過ごすためのマナーを学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/subscription-review"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/public-parks"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Managing monthly recurring costs is an essential skill for keeping your personal budget healthy.",
-          "translationJa": "毎月の定期的なコストを管理することは、個人の予算を健全に保つために不可欠なスキルです。",
-          "id": "intermediate-2026-12-11-s01",
+          "text": "Public parks provide a necessary escape from the busy life of the city.",
+          "translationJa": "公共の公園は、忙しい都会の生活からの必要な逃げ場所を提供してくれます。",
+          "id": "intermediate-2026-12-12-s01",
           "startMs": 0,
-          "endMs": 4939,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s01.m4a"
+          "endMs": 3831,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many of us sign up for digital services and then forget about the automatic payments.",
-          "translationJa": "私たちの多くはデジタルサービスに登録し、その後自動支払いのことを忘れてしまいます。",
-          "id": "intermediate-2026-12-11-s02",
-          "startMs": 5339,
-          "endMs": 9720,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s02.m4a"
+          "text": "To ensure these spaces remain inviting, every visitor must practice good park etiquette.",
+          "translationJa": "これらの場所を魅力的に保つため、すべての訪問者は良い公園マナーを実践しなければなりません。",
+          "id": "intermediate-2026-12-12-s02",
+          "startMs": 4231,
+          "endMs": 9177,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "These small monthly charges can add up to a significant amount over a whole year.",
-          "translationJa": "こうした少額の月額料金も、一年を通すとかなりの金額になります。",
-          "id": "intermediate-2026-12-11-s03",
-          "startMs": 10120,
-          "endMs": 14379,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s03.m4a"
+          "text": "The most important rule is to dispose of all waste properly before leaving.",
+          "translationJa": "最も重要なルールは、帰る前にすべてのゴミを適切に処分することです。",
+          "id": "intermediate-2026-12-12-s03",
+          "startMs": 9577,
+          "endMs": 13386,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Start by reviewing your credit card statement to identify every single active subscription you have.",
-          "translationJa": "まずはクレジットカードの明細書を確認して、現在有効なすべてのサブスクリプションを特定しましょう。",
-          "id": "intermediate-2026-12-11-s04",
-          "startMs": 14779,
-          "endMs": 20215,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s04.m4a"
+          "text": "If you bring snacks or drinks, please carry your litter home with you.",
+          "translationJa": "軽食や飲み物を持参する場合は、ゴミを家に持ち帰ってください。",
+          "id": "intermediate-2026-12-12-s04",
+          "startMs": 13786,
+          "endMs": 17510,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Ask yourself if you have actually used the service within the last thirty days today.",
-          "translationJa": "過去30日以内にそのサービスを実際に使ったかどうか、今日自分に問いかけてみてください。",
-          "id": "intermediate-2026-12-11-s05",
-          "startMs": 20615,
-          "endMs": 24977,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s05.m4a"
+          "text": "Responsible pet ownership is another key aspect of enjoying shared public outdoor areas.",
+          "translationJa": "責任あるペットの飼育は、共有の公共屋外エリアを楽しむためのもう一つの重要な側面です。",
+          "id": "intermediate-2026-12-12-s05",
+          "startMs": 17910,
+          "endMs": 22921,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "If the answer is no, it is probably time to cancel that specific membership plan.",
-          "translationJa": "答えがノーなら、その特定のメンバーシッププランを解約する時期かもしれません。",
-          "id": "intermediate-2026-12-11-s06",
-          "startMs": 25377,
-          "endMs": 30320,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s06.m4a"
+          "text": "Always keep your dog on a leash to respect the space of others.",
+          "translationJa": "他人のスペースを尊重するために、常に犬にはリードをつけておきましょう。",
+          "id": "intermediate-2026-12-12-s06",
+          "startMs": 23321,
+          "endMs": 26574,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Some companies make it difficult to cancel, so look closely at their online account settings.",
-          "translationJa": "解約を難しくしている企業もあるので、オンラインのアカウント設定をよく確認してください。",
-          "id": "intermediate-2026-12-11-s07",
-          "startMs": 30720,
-          "endMs": 35994,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s07.m4a"
+          "text": "Furthermore, please be mindful of the noise levels you create while visiting parks.",
+          "translationJa": "さらに、公園を訪れる際に発生させる騒音レベルにも配慮してください。",
+          "id": "intermediate-2026-12-12-s07",
+          "startMs": 26974,
+          "endMs": 31457,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "You might find that you are paying for multiple streaming platforms with similar movie content.",
-          "translationJa": "似たような映画コンテンツがある複数のストリーミングプラットフォームにお金を払っていることに気づくかもしれません。",
-          "id": "intermediate-2026-12-11-s08",
-          "startMs": 36394,
-          "endMs": 41379,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s08.m4a"
+          "text": "Playing loud music can disturb those who are seeking peace and quiet nearby.",
+          "translationJa": "大きな音で音楽を流すと、近くで静けさを求めている人の邪魔になることがあります。",
+          "id": "intermediate-2026-12-12-s08",
+          "startMs": 31857,
+          "endMs": 35860,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Consolidating your services can simplify your life and help you save money for future goals.",
-          "translationJa": "サービスを統合すれば、生活をシンプルにし、将来の目標のためにお金を貯める助けになります。",
-          "id": "intermediate-2026-12-11-s09",
-          "startMs": 41779,
-          "endMs": 46783,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s09.m4a"
+          "text": "Staying on marked paths helps preserve the delicate plants and flowers for everyone.",
+          "translationJa": "決められた道にとどまることは、繊細な植物や花をみんなのために守る助けになります。",
+          "id": "intermediate-2026-12-12-s09",
+          "startMs": 36260,
+          "endMs": 40674,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Making this a quarterly habit will ensure your financial health remains in a good state.",
-          "translationJa": "これを四半期ごとの習慣にすれば、あなたの経済的健康状態を良好に保つことができます。",
-          "id": "intermediate-2026-12-11-s10",
-          "startMs": 47183,
-          "endMs": 51587,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s10.m4a"
+          "text": "Small actions like these make a significant difference in our local community environment.",
+          "translationJa": "このような小さな行動が、私たちの地域社会の環境に大きな違いをもたらします。",
+          "id": "intermediate-2026-12-12-s10",
+          "startMs": 41074,
+          "endMs": 45825,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Take control of your digital subscriptions today and enjoy the extra savings in your wallet.",
-          "translationJa": "今日からデジタルサブスクリプションを管理して、財布の中の余分な貯蓄を楽しみましょう。",
-          "id": "intermediate-2026-12-11-s11",
-          "startMs": 51987,
-          "endMs": 56840,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s11.m4a"
+          "text": "By following these guidelines, we can ensure the park remains a pleasant destination.",
+          "translationJa": "これらのガイドラインに従うことで、公園が快適な場所であり続けることを確実にできます。",
+          "id": "intermediate-2026-12-12-s11",
+          "startMs": 46225,
+          "endMs": 51140,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Let us all commit to being considerate users of our beautiful green spaces.",
+          "translationJa": "私たちの美しい緑地を思いやりのある利用者として使うことを、みんなで約束しましょう。",
+          "id": "intermediate-2026-12-12-s12",
+          "startMs": 51540,
+          "endMs": 55550,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "recurring",
-          "meaningJa": "繰り返される、定期的な",
-          "exampleEn": "I have recurring payments every month.",
-          "exampleJa": "毎月定期的な支払いがあります。"
+          "word": "Etiquette",
+          "meaningJa": "マナー、エチケット",
+          "exampleEn": "Good etiquette is important in parks.",
+          "exampleJa": "公園では良いマナーが大切です。"
         },
         {
-          "word": "statement",
-          "meaningJa": "明細書",
-          "exampleEn": "Check your bank statement.",
-          "exampleJa": "銀行の明細書を確認して。"
+          "word": "Dispose",
+          "meaningJa": "処分する",
+          "exampleEn": "Dispose of your trash in the bin.",
+          "exampleJa": "ゴミ箱にゴミを捨ててください。"
         },
         {
-          "word": "identify",
-          "meaningJa": "特定する、確認する",
-          "exampleEn": "I need to identify the problem.",
-          "exampleJa": "問題を特定する必要があります。"
+          "word": "Litter",
+          "meaningJa": "ゴミ",
+          "exampleEn": "Do not leave litter on the ground.",
+          "exampleJa": "地面にゴミを放置しないでください。"
         },
         {
-          "word": "membership",
-          "meaningJa": "会員資格",
-          "exampleEn": "My membership expires next month.",
-          "exampleJa": "会員資格が来月切れます。"
+          "word": "Mindful",
+          "meaningJa": "配慮する、気をつける",
+          "exampleEn": "Be mindful of other people.",
+          "exampleJa": "他の人に配慮してください。"
         },
         {
-          "word": "consolidate",
-          "meaningJa": "統合する、整理する",
-          "exampleEn": "Let's consolidate our accounts.",
-          "exampleJa": "口座を統合しましょう。"
+          "word": "Considerate",
+          "meaningJa": "思いやりのある",
+          "exampleEn": "He is a very considerate neighbor.",
+          "exampleJa": "彼はとても思いやりのある隣人です。"
         }
       ],
-      "id": "intermediate-2026-12-11",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate.m4a",
-      "durationSeconds": 55
+      "id": "intermediate-2026-12-12",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate.m4a",
+      "durationSeconds": 53
     },
     {
       "levelGroup": "advanced",
-      "title": "Optimizing Your Subscription Portfolio",
+      "title": "Enjoying Public Parks Responsibly",
       "cefrLevel": "B2",
-      "summaryJa": "サブスクリプションのポートフォリオを最適化し、無駄な支出を削るための戦略的なアプローチです。",
+      "summaryJa": "公共スペースを維持するための市民としての責任と、調和のとれた利用方法について考察します。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/subscription-review"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/public-parks"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "In the modern digital economy, subscription models have become the default for many software products.",
-          "translationJa": "現代のデジタル経済において、サブスクリプションモデルは多くのソフトウェア製品の標準となっています。",
-          "id": "advanced-2026-12-11-s01",
+          "text": "Public parks serve as vital community hubs that require collective care from everyone.",
+          "translationJa": "公共の公園は、みんなからの集団的なケアを必要とする重要なコミュニティの拠点として機能しています。",
+          "id": "advanced-2026-12-12-s01",
           "startMs": 0,
-          "endMs": 5721,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s01.m4a"
+          "endMs": 4597,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "While these services offer convenience, they often lead to hidden financial leaks in our budget.",
-          "translationJa": "これらのサービスは利便性を提供しますが、予算における隠れた金銭的損失につながることがよくあります。",
-          "id": "advanced-2026-12-11-s02",
-          "startMs": 6121,
-          "endMs": 11174,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s02.m4a"
+          "text": "Maintaining these green spaces demands a shared commitment to basic environmental and social standards.",
+          "translationJa": "これらの緑地を維持するには、基本的な環境基準と社会的基準への共有のコミットメントが求められます。",
+          "id": "advanced-2026-12-12-s02",
+          "startMs": 4997,
+          "endMs": 10795,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "A proactive approach to managing your subscription portfolio is essential for maintaining financial discipline daily.",
-          "translationJa": "サブスクリプションポートフォリオを管理するための先を見越したアプローチは、日々の財政規律を保つために不可欠です。",
-          "id": "advanced-2026-12-11-s03",
-          "startMs": 11574,
-          "endMs": 17770,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s03.m4a"
+          "text": "The fundamental principle of park usage is to leave the area exactly as found.",
+          "translationJa": "公園利用の根本原則は、見つけたときと全く同じ状態でその場所を後にすることです。",
+          "id": "advanced-2026-12-12-s03",
+          "startMs": 11195,
+          "endMs": 15514,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Begin by auditing your monthly transactions to reveal every automated payment currently linked to your accounts.",
-          "translationJa": "まずは月々の取引を監査し、現在あなたのアカウントにリンクされているすべての自動支払いを明らかにしましょう。",
-          "id": "advanced-2026-12-11-s04",
-          "startMs": 18170,
-          "endMs": 23944,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s04.m4a"
+          "text": "Removing all personal waste is essential to prevent pollution and protect local wildlife habitats.",
+          "translationJa": "すべての個人的なゴミを持ち帰ることは、汚染を防ぎ、地域の野生生物の生息地を守るために不可欠です。",
+          "id": "advanced-2026-12-12-s04",
+          "startMs": 15914,
+          "endMs": 21459,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Evaluate the value proposition of each service relative to your actual usage and personal needs.",
-          "translationJa": "各サービスの価値提案を、実際の利用状況や個人的なニーズと照らし合わせて評価してください。",
-          "id": "advanced-2026-12-11-s05",
-          "startMs": 24344,
-          "endMs": 29704,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s05.m4a"
+          "text": "Pet owners bear a specific responsibility to manage their animals with constant, careful supervision.",
+          "translationJa": "ペットの飼い主は、常に注意深く監督して動物を管理する特別な責任を負っています。",
+          "id": "advanced-2026-12-12-s05",
+          "startMs": 21859,
+          "endMs": 27824,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "It is surprisingly common to pay for premium features that remain entirely unused by the customer.",
-          "translationJa": "顧客が全く使わないプレミアム機能にお金を払っていることは、驚くほどよくあることです。",
-          "id": "advanced-2026-12-11-s06",
-          "startMs": 30104,
-          "endMs": 35465,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s06.m4a"
+          "text": "Keeping pets on leashes ensures safety and comfort for all individuals enjoying the park.",
+          "translationJa": "ペットをリードにつないでおくことは、公園を楽しむすべての人にとっての安全性と快適さを保証します。",
+          "id": "advanced-2026-12-12-s06",
+          "startMs": 28224,
+          "endMs": 33052,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "If a service provides redundant content, do not hesitate to prune your subscription list immediately.",
-          "translationJa": "もしサービスが重複するコンテンツを提供しているなら、迷わずサブスクリプションリストを整理してください。",
-          "id": "advanced-2026-12-11-s07",
-          "startMs": 35865,
-          "endMs": 41539,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s07.m4a"
+          "text": "Visitors should also respect the acoustic environment by keeping personal noise levels very low.",
+          "translationJa": "訪問者は、個人の騒音レベルを非常に低く保つことで、音響環境を尊重すべきです。",
+          "id": "advanced-2026-12-12-s07",
+          "startMs": 33452,
+          "endMs": 38843,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Leverage specialized mobile applications designed to track and manage all your recurring digital service commitments.",
-          "translationJa": "すべての定期的なデジタルサービスの契約を追跡・管理するために設計された、専門のモバイルアプリを活用しましょう。",
-          "id": "advanced-2026-12-11-s08",
-          "startMs": 41939,
-          "endMs": 48108,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s08.m4a"
+          "text": "Many people visit these locations specifically to escape the constant noise of urban life.",
+          "translationJa": "多くの人は、都会生活の絶え間ない騒音から逃れるために、特にこれらの場所を訪れます。",
+          "id": "advanced-2026-12-12-s08",
+          "startMs": 39243,
+          "endMs": 44251,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "These tools can send helpful reminders before a renewal date occurs for any particular service.",
-          "translationJa": "これらのツールは、特定のサービスの更新日が来る前に役立つ通知を送ってくれます。",
-          "id": "advanced-2026-12-11-s09",
-          "startMs": 48508,
-          "endMs": 53696,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s09.m4a"
+          "text": "Staying on designated trails prevents soil erosion and protects vulnerable vegetation from unnecessary damage.",
+          "translationJa": "指定された小道にとどまることは、土壌侵食を防ぎ、傷つきやすい植物を不必要な損傷から守ります。",
+          "id": "advanced-2026-12-12-s09",
+          "startMs": 44651,
+          "endMs": 50946,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "By streamlining your digital overhead, you reclaim significant capital for more meaningful long-term investments.",
-          "translationJa": "デジタル上の諸経費を効率化することで、より有意義な長期投資のために大きな資本を取り戻せます。",
-          "id": "advanced-2026-12-11-s10",
-          "startMs": 54096,
-          "endMs": 60370,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s10.m4a"
+          "text": "These simple, courteous behaviors foster a welcoming atmosphere for every member of the public.",
+          "translationJa": "これらのシンプルで礼儀正しい行動は、一般の人々全員にとって歓迎的な雰囲気を育みます。",
+          "id": "advanced-2026-12-12-s10",
+          "startMs": 51346,
+          "endMs": 56557,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Commit to this audit process regularly to prevent subscription fatigue and optimize your overall spending power.",
-          "translationJa": "サブスクリプション疲れを防ぎ、全体的な購買力を最適化するために、この監査プロセスを定期的に実行しましょう。",
-          "id": "advanced-2026-12-11-s11",
-          "startMs": 60770,
-          "endMs": 66830,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s11.m4a"
+          "text": "Our collective actions determine the long-term sustainability and beauty of these cherished public assets.",
+          "translationJa": "私たちの集合的な行動が、これらの大切な公共財産の長期的な持続可能性と美しさを決定します。",
+          "id": "advanced-2026-12-12-s11",
+          "startMs": 56957,
+          "endMs": 62375,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Let us prioritize mutual respect to preserve these precious spaces for future generations today.",
+          "translationJa": "将来の世代のために、今日これらの貴重な空間を守るため、相互尊重を優先しましょう。",
+          "id": "advanced-2026-12-12-s12",
+          "startMs": 62775,
+          "endMs": 68503,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "proactive",
-          "meaningJa": "先を見越した、積極的な",
-          "exampleEn": "We need a proactive strategy.",
-          "exampleJa": "先を見越した戦略が必要です。"
+          "word": "Collective",
+          "meaningJa": "集団の、共同の",
+          "exampleEn": "It was a collective effort.",
+          "exampleJa": "それは共同の努力でした。"
         },
         {
-          "word": "audit",
-          "meaningJa": "監査する、精査する",
-          "exampleEn": "I will audit my budget.",
-          "exampleJa": "予算を精査します。"
+          "word": "Fundamental",
+          "meaningJa": "基本的な、根本的な",
+          "exampleEn": "This is a fundamental rule.",
+          "exampleJa": "これが根本的なルールです。"
         },
         {
-          "word": "redundant",
-          "meaningJa": "余分な、重複した",
-          "exampleEn": "Remove redundant information.",
-          "exampleJa": "重複した情報を削除して。"
+          "word": "Supervision",
+          "meaningJa": "監督、管理",
+          "exampleEn": "Children need adult supervision.",
+          "exampleJa": "子供には大人の監督が必要です。"
         },
         {
-          "word": "prune",
-          "meaningJa": "整理する、削減する",
-          "exampleEn": "Prune your expenses.",
-          "exampleJa": "支出を削減してください。"
+          "word": "Acoustic",
+          "meaningJa": "音響の",
+          "exampleEn": "The acoustic environment is calm.",
+          "exampleJa": "音響環境は穏やかです。"
         },
         {
-          "word": "overhead",
-          "meaningJa": "諸経費、間接費",
-          "exampleEn": "Reduce your digital overhead.",
-          "exampleJa": "デジタル上の諸経費を減らしましょう。"
+          "word": "Sustainability",
+          "meaningJa": "持続可能性",
+          "exampleEn": "Environmental sustainability is key.",
+          "exampleJa": "環境の持続可能性が鍵です。"
         }
       ],
-      "id": "advanced-2026-12-11",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced.m4a",
-      "durationSeconds": 65
+      "id": "advanced-2026-12-12",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced.m4a",
+      "durationSeconds": 66
     }
   ],
-  "topicCategory": "business_money"
+  "topicCategory": "environment_society"
 }
