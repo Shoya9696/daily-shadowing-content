@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-10T02:11:16Z",
-  "latestLessonDate": "2026-12-10",
+  "generatedAtUtc": "2026-12-11T05:11:27Z",
+  "latestLessonDate": "2026-12-11",
   "days": [
+    {
+      "lessonDate": "2026-12-11",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-11.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Managing Your Monthly Subscriptions",
+          "durationSeconds": 32,
+          "summaryJa": "使っていないサブスクリプションを解約し、毎月の支出を管理する方法について学びます。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Smart Ways to Manage Recurring Costs",
+          "durationSeconds": 55,
+          "summaryJa": "定期的な支払いを整理し、賢くお金を管理するための実践的なアドバイスです。"
+        },
+        {
+          "level": "advanced",
+          "title": "Optimizing Your Subscription Portfolio",
+          "durationSeconds": 65,
+          "summaryJa": "サブスクリプションのポートフォリオを最適化し、無駄な支出を削るための戦略的なアプローチです。"
+        }
+      ],
+      "topicCategory": "business_money"
+    },
     {
       "lessonDate": "2026-12-10",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-10.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -756,32 +782,6 @@
         }
       ],
       "topicCategory": "health_wellness"
-    },
-    {
-      "lessonDate": "2026-11-10",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-10.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Managing Battery Life and Backups",
-          "durationSeconds": 38,
-          "summaryJa": "スマートフォンのバッテリーを長持ちさせる方法と、大切なデータを安全にバックアップするコツについて学びます。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Practical Tips for Digital Maintenance",
-          "durationSeconds": 51,
-          "summaryJa": "日常のデジタル機器を快適に使用するためのバッテリー管理とデータ保護のヒント。"
-        },
-        {
-          "level": "advanced",
-          "title": "Optimizing Device Longevity and Data Security",
-          "durationSeconds": 67,
-          "summaryJa": "デバイスの寿命を延ばし、デジタル資産を保護するための専門的かつ実践的な戦略。"
-        }
-      ],
-      "topicCategory": "science_technology"
     }
   ]
 }

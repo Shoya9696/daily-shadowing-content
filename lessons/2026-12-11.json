@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2026-12-11T05:11:27Z",
+  "lessonDate": "2026-12-11",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Managing Your Monthly Subscriptions",
+      "cefrLevel": "A2",
+      "summaryJa": "使っていないサブスクリプションを解約し、毎月の支出を管理する方法について学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/subscription-review"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Do you check your bank account for monthly subscriptions every single month?",
+          "translationJa": "毎月、銀行口座のサブスクリプション料金を確認していますか？",
+          "id": "beginner-2026-12-11-s01",
+          "startMs": 0,
+          "endMs": 4020,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Many people pay for services that they do not use very often.",
+          "translationJa": "多くの人が、あまり使わないサービスにお金を払っています。",
+          "id": "beginner-2026-12-11-s02",
+          "startMs": 4420,
+          "endMs": 7872,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "It is a good idea to look at your list of payments.",
+          "translationJa": "支払いリストを確認するのは良い考えです。",
+          "id": "beginner-2026-12-11-s03",
+          "startMs": 8272,
+          "endMs": 10835,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Maybe you have a video app that you never watch at home.",
+          "translationJa": "家で一度も見ていない動画アプリがあるかもしれません。",
+          "id": "beginner-2026-12-11-s04",
+          "startMs": 11235,
+          "endMs": 13991,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Canceling these unused services can save you a lot of extra money.",
+          "translationJa": "使っていないサービスを解約すると、余分なお金をたくさん節約できます。",
+          "id": "beginner-2026-12-11-s05",
+          "startMs": 14391,
+          "endMs": 18048,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "You should write down every subscription you currently have on a paper.",
+          "translationJa": "現在契約しているすべてのサブスクリプションを紙に書き出しましょう。",
+          "id": "beginner-2026-12-11-s06",
+          "startMs": 18448,
+          "endMs": 21865,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Then you can decide which ones are really important for your life.",
+          "translationJa": "そうすれば、生活にとって本当に重要なものがどれか決められます。",
+          "id": "beginner-2026-12-11-s07",
+          "startMs": 22265,
+          "endMs": 25503,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Saving money feels great when you have a clear plan for it.",
+          "translationJa": "明確な計画があれば、お金を貯めることは素晴らしい気分です。",
+          "id": "beginner-2026-12-11-s08",
+          "startMs": 25903,
+          "endMs": 28890,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Start reviewing your monthly expenses today to keep your finances very healthy.",
+          "translationJa": "経済状態を健全に保つために、今日から毎月の支出を見直しましょう。",
+          "id": "beginner-2026-12-11-s09",
+          "startMs": 29290,
+          "endMs": 33785,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner-s09.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "subscription",
+          "meaningJa": "定期購読、サブスクリプション",
+          "exampleEn": "I canceled my music subscription.",
+          "exampleJa": "音楽のサブスクを解約しました。"
+        },
+        {
+          "word": "account",
+          "meaningJa": "口座、アカウント",
+          "exampleEn": "Check your bank account.",
+          "exampleJa": "銀行口座を確認してください。"
+        },
+        {
+          "word": "cancel",
+          "meaningJa": "解約する、取り消す",
+          "exampleEn": "I want to cancel this plan.",
+          "exampleJa": "このプランを解約したいです。"
+        },
+        {
+          "word": "expense",
+          "meaningJa": "支出、経費",
+          "exampleEn": "Keep track of your expenses.",
+          "exampleJa": "支出を記録しておきましょう。"
+        },
+        {
+          "word": "finance",
+          "meaningJa": "財政、経済状態",
+          "exampleEn": "Good finance habits are important.",
+          "exampleJa": "良い金銭習慣は大切です。"
+        }
+      ],
+      "id": "beginner-2026-12-11",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/beginner.m4a",
+      "durationSeconds": 32
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "Smart Ways to Manage Recurring Costs",
+      "cefrLevel": "B1",
+      "summaryJa": "定期的な支払いを整理し、賢くお金を管理するための実践的なアドバイスです。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/subscription-review"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Managing monthly recurring costs is an essential skill for keeping your personal budget healthy.",
+          "translationJa": "毎月の定期的なコストを管理することは、個人の予算を健全に保つために不可欠なスキルです。",
+          "id": "intermediate-2026-12-11-s01",
+          "startMs": 0,
+          "endMs": 4939,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Many of us sign up for digital services and then forget about the automatic payments.",
+          "translationJa": "私たちの多くはデジタルサービスに登録し、その後自動支払いのことを忘れてしまいます。",
+          "id": "intermediate-2026-12-11-s02",
+          "startMs": 5339,
+          "endMs": 9720,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "These small monthly charges can add up to a significant amount over a whole year.",
+          "translationJa": "こうした少額の月額料金も、一年を通すとかなりの金額になります。",
+          "id": "intermediate-2026-12-11-s03",
+          "startMs": 10120,
+          "endMs": 14379,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Start by reviewing your credit card statement to identify every single active subscription you have.",
+          "translationJa": "まずはクレジットカードの明細書を確認して、現在有効なすべてのサブスクリプションを特定しましょう。",
+          "id": "intermediate-2026-12-11-s04",
+          "startMs": 14779,
+          "endMs": 20215,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Ask yourself if you have actually used the service within the last thirty days today.",
+          "translationJa": "過去30日以内にそのサービスを実際に使ったかどうか、今日自分に問いかけてみてください。",
+          "id": "intermediate-2026-12-11-s05",
+          "startMs": 20615,
+          "endMs": 24977,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "If the answer is no, it is probably time to cancel that specific membership plan.",
+          "translationJa": "答えがノーなら、その特定のメンバーシッププランを解約する時期かもしれません。",
+          "id": "intermediate-2026-12-11-s06",
+          "startMs": 25377,
+          "endMs": 30320,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Some companies make it difficult to cancel, so look closely at their online account settings.",
+          "translationJa": "解約を難しくしている企業もあるので、オンラインのアカウント設定をよく確認してください。",
+          "id": "intermediate-2026-12-11-s07",
+          "startMs": 30720,
+          "endMs": 35994,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "You might find that you are paying for multiple streaming platforms with similar movie content.",
+          "translationJa": "似たような映画コンテンツがある複数のストリーミングプラットフォームにお金を払っていることに気づくかもしれません。",
+          "id": "intermediate-2026-12-11-s08",
+          "startMs": 36394,
+          "endMs": 41379,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Consolidating your services can simplify your life and help you save money for future goals.",
+          "translationJa": "サービスを統合すれば、生活をシンプルにし、将来の目標のためにお金を貯める助けになります。",
+          "id": "intermediate-2026-12-11-s09",
+          "startMs": 41779,
+          "endMs": 46783,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Making this a quarterly habit will ensure your financial health remains in a good state.",
+          "translationJa": "これを四半期ごとの習慣にすれば、あなたの経済的健康状態を良好に保つことができます。",
+          "id": "intermediate-2026-12-11-s10",
+          "startMs": 47183,
+          "endMs": 51587,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Take control of your digital subscriptions today and enjoy the extra savings in your wallet.",
+          "translationJa": "今日からデジタルサブスクリプションを管理して、財布の中の余分な貯蓄を楽しみましょう。",
+          "id": "intermediate-2026-12-11-s11",
+          "startMs": 51987,
+          "endMs": 56840,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "recurring",
+          "meaningJa": "繰り返される、定期的な",
+          "exampleEn": "I have recurring payments every month.",
+          "exampleJa": "毎月定期的な支払いがあります。"
+        },
+        {
+          "word": "statement",
+          "meaningJa": "明細書",
+          "exampleEn": "Check your bank statement.",
+          "exampleJa": "銀行の明細書を確認して。"
+        },
+        {
+          "word": "identify",
+          "meaningJa": "特定する、確認する",
+          "exampleEn": "I need to identify the problem.",
+          "exampleJa": "問題を特定する必要があります。"
+        },
+        {
+          "word": "membership",
+          "meaningJa": "会員資格",
+          "exampleEn": "My membership expires next month.",
+          "exampleJa": "会員資格が来月切れます。"
+        },
+        {
+          "word": "consolidate",
+          "meaningJa": "統合する、整理する",
+          "exampleEn": "Let's consolidate our accounts.",
+          "exampleJa": "口座を統合しましょう。"
+        }
+      ],
+      "id": "intermediate-2026-12-11",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/intermediate.m4a",
+      "durationSeconds": 55
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Optimizing Your Subscription Portfolio",
+      "cefrLevel": "B2",
+      "summaryJa": "サブスクリプションのポートフォリオを最適化し、無駄な支出を削るための戦略的なアプローチです。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/subscription-review"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "In the modern digital economy, subscription models have become the default for many software products.",
+          "translationJa": "現代のデジタル経済において、サブスクリプションモデルは多くのソフトウェア製品の標準となっています。",
+          "id": "advanced-2026-12-11-s01",
+          "startMs": 0,
+          "endMs": 5721,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "While these services offer convenience, they often lead to hidden financial leaks in our budget.",
+          "translationJa": "これらのサービスは利便性を提供しますが、予算における隠れた金銭的損失につながることがよくあります。",
+          "id": "advanced-2026-12-11-s02",
+          "startMs": 6121,
+          "endMs": 11174,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "A proactive approach to managing your subscription portfolio is essential for maintaining financial discipline daily.",
+          "translationJa": "サブスクリプションポートフォリオを管理するための先を見越したアプローチは、日々の財政規律を保つために不可欠です。",
+          "id": "advanced-2026-12-11-s03",
+          "startMs": 11574,
+          "endMs": 17770,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Begin by auditing your monthly transactions to reveal every automated payment currently linked to your accounts.",
+          "translationJa": "まずは月々の取引を監査し、現在あなたのアカウントにリンクされているすべての自動支払いを明らかにしましょう。",
+          "id": "advanced-2026-12-11-s04",
+          "startMs": 18170,
+          "endMs": 23944,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Evaluate the value proposition of each service relative to your actual usage and personal needs.",
+          "translationJa": "各サービスの価値提案を、実際の利用状況や個人的なニーズと照らし合わせて評価してください。",
+          "id": "advanced-2026-12-11-s05",
+          "startMs": 24344,
+          "endMs": 29704,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "It is surprisingly common to pay for premium features that remain entirely unused by the customer.",
+          "translationJa": "顧客が全く使わないプレミアム機能にお金を払っていることは、驚くほどよくあることです。",
+          "id": "advanced-2026-12-11-s06",
+          "startMs": 30104,
+          "endMs": 35465,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "If a service provides redundant content, do not hesitate to prune your subscription list immediately.",
+          "translationJa": "もしサービスが重複するコンテンツを提供しているなら、迷わずサブスクリプションリストを整理してください。",
+          "id": "advanced-2026-12-11-s07",
+          "startMs": 35865,
+          "endMs": 41539,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Leverage specialized mobile applications designed to track and manage all your recurring digital service commitments.",
+          "translationJa": "すべての定期的なデジタルサービスの契約を追跡・管理するために設計された、専門のモバイルアプリを活用しましょう。",
+          "id": "advanced-2026-12-11-s08",
+          "startMs": 41939,
+          "endMs": 48108,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "These tools can send helpful reminders before a renewal date occurs for any particular service.",
+          "translationJa": "これらのツールは、特定のサービスの更新日が来る前に役立つ通知を送ってくれます。",
+          "id": "advanced-2026-12-11-s09",
+          "startMs": 48508,
+          "endMs": 53696,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "By streamlining your digital overhead, you reclaim significant capital for more meaningful long-term investments.",
+          "translationJa": "デジタル上の諸経費を効率化することで、より有意義な長期投資のために大きな資本を取り戻せます。",
+          "id": "advanced-2026-12-11-s10",
+          "startMs": 54096,
+          "endMs": 60370,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Commit to this audit process regularly to prevent subscription fatigue and optimize your overall spending power.",
+          "translationJa": "サブスクリプション疲れを防ぎ、全体的な購買力を最適化するために、この監査プロセスを定期的に実行しましょう。",
+          "id": "advanced-2026-12-11-s11",
+          "startMs": 60770,
+          "endMs": 66830,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "proactive",
+          "meaningJa": "先を見越した、積極的な",
+          "exampleEn": "We need a proactive strategy.",
+          "exampleJa": "先を見越した戦略が必要です。"
+        },
+        {
+          "word": "audit",
+          "meaningJa": "監査する、精査する",
+          "exampleEn": "I will audit my budget.",
+          "exampleJa": "予算を精査します。"
+        },
+        {
+          "word": "redundant",
+          "meaningJa": "余分な、重複した",
+          "exampleEn": "Remove redundant information.",
+          "exampleJa": "重複した情報を削除して。"
+        },
+        {
+          "word": "prune",
+          "meaningJa": "整理する、削減する",
+          "exampleEn": "Prune your expenses.",
+          "exampleJa": "支出を削減してください。"
+        },
+        {
+          "word": "overhead",
+          "meaningJa": "諸経費、間接費",
+          "exampleEn": "Reduce your digital overhead.",
+          "exampleJa": "デジタル上の諸経費を減らしましょう。"
+        }
+      ],
+      "id": "advanced-2026-12-11",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-11/advanced.m4a",
+      "durationSeconds": 65
+    }
+  ],
+  "topicCategory": "business_money"
+}
