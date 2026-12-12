@@ -1,0 +1,443 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2026-12-12T15:01:15Z",
+  "lessonDate": "2026-12-13",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Starting a Friendly Conversation",
+      "cefrLevel": "A2",
+      "summaryJa": "自然なスモールトークの始め方と、会話を続けるための簡単なコツを学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/making-small-talk"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Small talk is a great way to meet new people today.",
+          "translationJa": "スモールトークは、今日新しい人々と出会うための素晴らしい方法です。",
+          "id": "beginner-2026-12-13-s01",
+          "startMs": 0,
+          "endMs": 2846,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "You can start by saying hello to someone near you now.",
+          "translationJa": "今、あなたの近くにいる人に挨拶をすることから始めてみましょう。",
+          "id": "beginner-2026-12-13-s02",
+          "startMs": 3246,
+          "endMs": 6222,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Always try to choose a topic that is easy for everyone.",
+          "translationJa": "誰にとっても話しやすい話題を選ぶように常に心がけてください。",
+          "id": "beginner-2026-12-13-s03",
+          "startMs": 6622,
+          "endMs": 9690,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "The weather is often the easiest subject to talk about here.",
+          "translationJa": "天気は、ここで話すのに最も簡単な話題であることが多いです。",
+          "id": "beginner-2026-12-13-s04",
+          "startMs": 10090,
+          "endMs": 13144,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "You could also ask about their plans for the coming weekend.",
+          "translationJa": "今度の週末の予定について尋ねてみるのも良いでしょう。",
+          "id": "beginner-2026-12-13-s05",
+          "startMs": 13544,
+          "endMs": 16485,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Listen carefully to their answer and smile at them very warmly.",
+          "translationJa": "相手の答えを注意深く聞き、とても温かく微笑んでください。",
+          "id": "beginner-2026-12-13-s06",
+          "startMs": 16885,
+          "endMs": 20233,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Ask a simple follow up question to keep the talk going.",
+          "translationJa": "会話を続けるために、簡単なフォローアップの質問をしてみましょう。",
+          "id": "beginner-2026-12-13-s07",
+          "startMs": 20633,
+          "endMs": 23730,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "This helps you build a nice connection with your new friend.",
+          "translationJa": "これは新しい友達と良い関係を築くのに役立ちます。",
+          "id": "beginner-2026-12-13-s08",
+          "startMs": 24130,
+          "endMs": 26915,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Remember that being polite is the most important part of talking.",
+          "translationJa": "礼儀正しくあることが会話において最も重要な部分だと覚えておきましょう。",
+          "id": "beginner-2026-12-13-s09",
+          "startMs": 27315,
+          "endMs": 30643,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "You will get better at this with a little more practice.",
+          "translationJa": "もう少し練習すれば、これをもっと上手にできるようになりますよ。",
+          "id": "beginner-2026-12-13-s10",
+          "startMs": 31043,
+          "endMs": 33659,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s10.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "Small talk",
+          "meaningJa": "雑談",
+          "exampleEn": "Small talk helps people feel comfortable.",
+          "exampleJa": "雑談は人々をリラックスさせるのに役立ちます。"
+        },
+        {
+          "word": "Subject",
+          "meaningJa": "話題",
+          "exampleEn": "What is the subject of our talk?",
+          "exampleJa": "私たちの会話の話題は何ですか？"
+        },
+        {
+          "word": "Follow up",
+          "meaningJa": "追跡の、補足の",
+          "exampleEn": "Ask a follow up question.",
+          "exampleJa": "追跡の質問をしてください。"
+        },
+        {
+          "word": "Connection",
+          "meaningJa": "つながり",
+          "exampleEn": "We built a strong connection.",
+          "exampleJa": "私たちは強いつながりを築きました。"
+        },
+        {
+          "word": "Polite",
+          "meaningJa": "礼儀正しい",
+          "exampleEn": "Please be polite to everyone.",
+          "exampleJa": "誰に対しても礼儀正しくしてください。"
+        }
+      ],
+      "id": "beginner-2026-12-13",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner.m4a",
+      "durationSeconds": 32
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "Keeping the Conversation Flowing",
+      "cefrLevel": "B1",
+      "summaryJa": "会話をスムーズに続けるための質問のテクニックと、心地よい雰囲気の作り方を紹介します。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/making-small-talk"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Small talk is the foundation of building lasting relationships in both work and social settings.",
+          "translationJa": "スモールトークは、仕事や社交の場で永続的な人間関係を築くための基礎となります。",
+          "id": "intermediate-2026-12-13-s01",
+          "startMs": 0,
+          "endMs": 5064,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Many people feel nervous when they start a conversation with someone they do not know.",
+          "translationJa": "多くの人は、知らない人と会話を始めるときに緊張を感じてしまいます。",
+          "id": "intermediate-2026-12-13-s02",
+          "startMs": 5464,
+          "endMs": 9938,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "However, you can make it much easier by focusing on simple and open ended questions.",
+          "translationJa": "しかし、シンプルで答えが広がる質問に集中することで、ずっと楽に話せるようになります。",
+          "id": "intermediate-2026-12-13-s03",
+          "startMs": 10338,
+          "endMs": 15292,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Instead of asking yes or no questions, ask about their experiences or personal opinions instead.",
+          "translationJa": "はい、いいえで答える質問ではなく、相手の経験や個人的な意見について尋ねてみましょう。",
+          "id": "intermediate-2026-12-13-s04",
+          "startMs": 15692,
+          "endMs": 21331,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "For instance, you could ask how they started their current hobby or project this year.",
+          "translationJa": "例えば、今年どのように今の趣味やプロジェクトを始めたのかを聞くことができます。",
+          "id": "intermediate-2026-12-13-s05",
+          "startMs": 21731,
+          "endMs": 26191,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Active listening is also essential because it shows you truly value what the person says.",
+          "translationJa": "相手が言ったことを本当に大切にしていることを示すため、積極的な傾聴も不可欠です。",
+          "id": "intermediate-2026-12-13-s06",
+          "startMs": 26591,
+          "endMs": 31359,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Make sure to maintain good eye contact and nod occasionally to show your full interest.",
+          "translationJa": "しっかりとアイコンタクトを保ち、時々頷いて、強い関心があることを示してください。",
+          "id": "intermediate-2026-12-13-s07",
+          "startMs": 31759,
+          "endMs": 36117,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "If the conversation slows down, try mentioning a common experience you both share right now.",
+          "translationJa": "会話が停滞したら、今二人で共有している共通の経験について触れてみてください。",
+          "id": "intermediate-2026-12-13-s08",
+          "startMs": 36517,
+          "endMs": 41750,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Sharing a light comment about the environment can bridge the gap between you and them.",
+          "translationJa": "環境について軽いコメントを共有することは、あなたと相手の間の距離を縮められます。",
+          "id": "intermediate-2026-12-13-s09",
+          "startMs": 42150,
+          "endMs": 46432,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Always keep the mood positive to ensure that the other person feels comfortable and relaxed.",
+          "translationJa": "相手が心地よくリラックスできるように、常に前向きな雰囲気を保つようにしましょう。",
+          "id": "intermediate-2026-12-13-s10",
+          "startMs": 46832,
+          "endMs": 51629,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "With patience and kindness, you can turn any small talk into a meaningful new friendship.",
+          "translationJa": "忍耐と親切心があれば、どんなスモールトークも意味のある新しい友情に変えられます。",
+          "id": "intermediate-2026-12-13-s11",
+          "startMs": 52029,
+          "endMs": 56908,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "Foundation",
+          "meaningJa": "基礎",
+          "exampleEn": "Trust is the foundation of friendship.",
+          "exampleJa": "信頼は友情の基礎です。"
+        },
+        {
+          "word": "Open ended",
+          "meaningJa": "答えが広がる",
+          "exampleEn": "Ask open ended questions.",
+          "exampleJa": "答えが広がる質問をしましょう。"
+        },
+        {
+          "word": "Essential",
+          "meaningJa": "不可欠な",
+          "exampleEn": "Water is essential for life.",
+          "exampleJa": "水は生命に不可欠です。"
+        },
+        {
+          "word": "Maintain",
+          "meaningJa": "保つ",
+          "exampleEn": "Maintain a steady pace.",
+          "exampleJa": "一定のペースを保ってください。"
+        },
+        {
+          "word": "Bridge the gap",
+          "meaningJa": "距離を縮める",
+          "exampleEn": "We bridged the gap between us.",
+          "exampleJa": "私たちは距離を縮めました。"
+        }
+      ],
+      "id": "intermediate-2026-12-13",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate.m4a",
+      "durationSeconds": 55
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "The Art of Engaging Conversation",
+      "cefrLevel": "B2",
+      "summaryJa": "洗練されたコミュニケーション術として、相手との共通点を見つけ、会話を豊かにする方法を解説します。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/making-small-talk"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Mastering the art of small talk is a critical skill for navigating diverse social environments effectively.",
+          "translationJa": "スモールトークの技術を習得することは、多様な社交環境を効果的に切り抜けるために重要なスキルです。",
+          "id": "advanced-2026-12-13-s01",
+          "startMs": 0,
+          "endMs": 5786,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Rather than viewing it as filler, consider it an opportunity to establish genuine rapport with others.",
+          "translationJa": "それを単なる時間埋めと見なすのではなく、他者と真の信頼関係を築く機会だと捉えてください。",
+          "id": "advanced-2026-12-13-s02",
+          "startMs": 6186,
+          "endMs": 11603,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "The key lies in shifting your focus from yourself to the person standing before you today.",
+          "translationJa": "秘訣は、自分自身から今日目の前に立っている相手へと意識を向けることにあります。",
+          "id": "advanced-2026-12-13-s03",
+          "startMs": 12003,
+          "endMs": 16555,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Ask insightful questions that invite the other person to share their stories in great detail.",
+          "translationJa": "相手が詳細な物語を共有したくなるような、洞察に満ちた質問を投げかけましょう。",
+          "id": "advanced-2026-12-13-s04",
+          "startMs": 16955,
+          "endMs": 21816,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "If someone mentions a particular interest, use that as a jumping point for further relevant discussion.",
+          "translationJa": "もし相手が特定の関心事について触れたら、それをさらに関連する議論へと発展させる足がかりにしてください。",
+          "id": "advanced-2026-12-13-s05",
+          "startMs": 22216,
+          "endMs": 27786,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Authentic curiosity is the most powerful tool you have to make any interaction feel truly engaging.",
+          "translationJa": "本物の好奇心は、どんな交流をも本当に魅力的に感じさせるためにあなたが持つ最も強力なツールです。",
+          "id": "advanced-2026-12-13-s06",
+          "startMs": 28186,
+          "endMs": 33797,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Avoid interrogating the other person by balancing your questions with thoughtful comments about your own life.",
+          "translationJa": "質問ばかりで尋問のようにならないよう、自分の人生についての思慮深いコメントを交えてバランスを取ってください。",
+          "id": "advanced-2026-12-13-s07",
+          "startMs": 34197,
+          "endMs": 39859,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Body language also plays a significant role in how your message is received by your listener.",
+          "translationJa": "ボディランゲージも、メッセージが聞き手にどのように受け取られるかに重要な役割を果たします。",
+          "id": "advanced-2026-12-13-s08",
+          "startMs": 40259,
+          "endMs": 45116,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Keep your posture open and ensure your facial expressions remain aligned with the tone of conversation.",
+          "translationJa": "姿勢をオープンに保ち、会話のトーンに合わせて表情を維持するように心がけてください。",
+          "id": "advanced-2026-12-13-s09",
+          "startMs": 45516,
+          "endMs": 50866,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Even during brief encounters, the quality of your attention can leave a lasting positive impression behind.",
+          "translationJa": "短い出会いの間であっても、あなたの注意の質が、永続的な良い印象を後に残すことができます。",
+          "id": "advanced-2026-12-13-s10",
+          "startMs": 51266,
+          "endMs": 57137,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Ultimately, the goal is to create a comfortable space where both parties feel heard and valued.",
+          "translationJa": "最終的に、目的は双方が尊重され、意見を聞いてもらえていると感じる心地よい空間を作ることです。",
+          "id": "advanced-2026-12-13-s11",
+          "startMs": 57537,
+          "endMs": 62640,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Practice these subtle techniques daily to become a more confident and charismatic communicator in any setting.",
+          "translationJa": "あらゆる環境でより自信に満ちた魅力的な話し手になるために、これらの繊細なテクニックを毎日練習しましょう。",
+          "id": "advanced-2026-12-13-s12",
+          "startMs": 63040,
+          "endMs": 68739,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s12.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "Rapport",
+          "meaningJa": "信頼関係",
+          "exampleEn": "She builds rapport easily.",
+          "exampleJa": "彼女は簡単に信頼関係を築きます。"
+        },
+        {
+          "word": "Insightful",
+          "meaningJa": "洞察に満ちた",
+          "exampleEn": "That was an insightful comment.",
+          "exampleJa": "それは洞察に満ちたコメントでした。"
+        },
+        {
+          "word": "Authentic",
+          "meaningJa": "本物の",
+          "exampleEn": "He showed authentic interest.",
+          "exampleJa": "彼は本物の関心を示しました。"
+        },
+        {
+          "word": "Interrogate",
+          "meaningJa": "尋問する",
+          "exampleEn": "Do not interrogate the guests.",
+          "exampleJa": "ゲストを尋問しないでください。"
+        },
+        {
+          "word": "Charismatic",
+          "meaningJa": "魅力的な",
+          "exampleEn": "She is a charismatic speaker.",
+          "exampleJa": "彼女は魅力的な話し手です。"
+        }
+      ],
+      "id": "advanced-2026-12-13",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced.m4a",
+      "durationSeconds": 67
+    }
+  ],
+  "topicCategory": "communication_relationships"
+}

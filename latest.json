@@ -1,452 +1,443 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-11T15:08:43Z",
-  "lessonDate": "2026-12-12",
+  "generatedAtUtc": "2026-12-12T15:01:15Z",
+  "lessonDate": "2026-12-13",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Enjoying Public Parks Responsibly",
+      "title": "Starting a Friendly Conversation",
       "cefrLevel": "A2",
-      "summaryJa": "公共の公園でマナーを守り、快適に過ごすための基本的なルールについて学びます。",
+      "summaryJa": "自然なスモールトークの始め方と、会話を続けるための簡単なコツを学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/public-parks"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/making-small-talk"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Public parks are wonderful places for everyone to enjoy the fresh air.",
-          "translationJa": "公共の公園は、誰もが新鮮な空気を楽しむことができる素晴らしい場所です。",
-          "id": "beginner-2026-12-12-s01",
+          "text": "Small talk is a great way to meet new people today.",
+          "translationJa": "スモールトークは、今日新しい人々と出会うための素晴らしい方法です。",
+          "id": "beginner-2026-12-13-s01",
           "startMs": 0,
-          "endMs": 3750,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s01.m4a"
+          "endMs": 2846,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "We should always follow the basic rules when we visit these areas.",
-          "translationJa": "これらの場所を訪れるときは、常に基本的なルールを守るべきです。",
-          "id": "beginner-2026-12-12-s02",
-          "startMs": 4150,
-          "endMs": 7484,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s02.m4a"
+          "text": "You can start by saying hello to someone near you now.",
+          "translationJa": "今、あなたの近くにいる人に挨拶をすることから始めてみましょう。",
+          "id": "beginner-2026-12-13-s02",
+          "startMs": 3246,
+          "endMs": 6222,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "First, please remember to take all of your trash home with you.",
-          "translationJa": "まず、ゴミはすべて持ち帰ることを忘れないでください。",
-          "id": "beginner-2026-12-12-s03",
-          "startMs": 7884,
-          "endMs": 11403,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s03.m4a"
+          "text": "Always try to choose a topic that is easy for everyone.",
+          "translationJa": "誰にとっても話しやすい話題を選ぶように常に心がけてください。",
+          "id": "beginner-2026-12-13-s03",
+          "startMs": 6622,
+          "endMs": 9690,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Keeping the grass clean helps everyone have a much better time outdoors.",
-          "translationJa": "芝生をきれいに保つことは、みんなが屋外でより楽しく過ごす助けになります。",
-          "id": "beginner-2026-12-12-s04",
-          "startMs": 11803,
-          "endMs": 15481,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s04.m4a"
+          "text": "The weather is often the easiest subject to talk about here.",
+          "translationJa": "天気は、ここで話すのに最も簡単な話題であることが多いです。",
+          "id": "beginner-2026-12-13-s04",
+          "startMs": 10090,
+          "endMs": 13144,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Also, it is important to keep your pet on a short leash.",
-          "translationJa": "また、ペットには短いリードをつけておくことも大切です。",
-          "id": "beginner-2026-12-12-s05",
-          "startMs": 15881,
-          "endMs": 19169,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s05.m4a"
+          "text": "You could also ask about their plans for the coming weekend.",
+          "translationJa": "今度の週末の予定について尋ねてみるのも良いでしょう。",
+          "id": "beginner-2026-12-13-s05",
+          "startMs": 13544,
+          "endMs": 16485,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "This keeps other people safe while they walk along the park paths.",
-          "translationJa": "そうすることで、公園の道を歩く他の人々の安全を守ることができます。",
-          "id": "beginner-2026-12-12-s06",
-          "startMs": 19569,
-          "endMs": 23004,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s06.m4a"
+          "text": "Listen carefully to their answer and smile at them very warmly.",
+          "translationJa": "相手の答えを注意深く聞き、とても温かく微笑んでください。",
+          "id": "beginner-2026-12-13-s06",
+          "startMs": 16885,
+          "endMs": 20233,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "You should also be careful not to play your music too loudly.",
-          "translationJa": "また、音楽をあまり大きな音で流さないように注意すべきです。",
-          "id": "beginner-2026-12-12-s07",
-          "startMs": 23404,
-          "endMs": 26624,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s07.m4a"
+          "text": "Ask a simple follow up question to keep the talk going.",
+          "translationJa": "会話を続けるために、簡単なフォローアップの質問をしてみましょう。",
+          "id": "beginner-2026-12-13-s07",
+          "startMs": 20633,
+          "endMs": 23730,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Many people go to the park to relax in the quiet nature.",
-          "translationJa": "多くの人は、静かな自然の中でリラックスするために公園に行きます。",
-          "id": "beginner-2026-12-12-s08",
-          "startMs": 27024,
-          "endMs": 30151,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s08.m4a"
+          "text": "This helps you build a nice connection with your new friend.",
+          "translationJa": "これは新しい友達と良い関係を築くのに役立ちます。",
+          "id": "beginner-2026-12-13-s08",
+          "startMs": 24130,
+          "endMs": 26915,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "If we all follow these simple steps, our parks will stay beautiful.",
-          "translationJa": "私たちがみんなでこれらの簡単なステップを守れば、公園は美しいまま保たれます。",
-          "id": "beginner-2026-12-12-s09",
-          "startMs": 30551,
-          "endMs": 34403,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s09.m4a"
+          "text": "Remember that being polite is the most important part of talking.",
+          "translationJa": "礼儀正しくあることが会話において最も重要な部分だと覚えておきましょう。",
+          "id": "beginner-2026-12-13-s09",
+          "startMs": 27315,
+          "endMs": 30643,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Let us work together to protect our favorite green spaces every day.",
-          "translationJa": "毎日、私たちの大好きな緑地を守るために協力しましょう。",
-          "id": "beginner-2026-12-12-s10",
-          "startMs": 34803,
-          "endMs": 38569,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner-s10.m4a"
+          "text": "You will get better at this with a little more practice.",
+          "translationJa": "もう少し練習すれば、これをもっと上手にできるようになりますよ。",
+          "id": "beginner-2026-12-13-s10",
+          "startMs": 31043,
+          "endMs": 33659,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s10.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "Public",
-          "meaningJa": "公共の",
-          "exampleEn": "This is a public park.",
-          "exampleJa": "これは公共の公園です。"
+          "word": "Small talk",
+          "meaningJa": "雑談",
+          "exampleEn": "Small talk helps people feel comfortable.",
+          "exampleJa": "雑談は人々をリラックスさせるのに役立ちます。"
         },
         {
-          "word": "Trash",
-          "meaningJa": "ゴミ",
-          "exampleEn": "Please pick up your trash.",
-          "exampleJa": "ゴミを拾ってください。"
+          "word": "Subject",
+          "meaningJa": "話題",
+          "exampleEn": "What is the subject of our talk?",
+          "exampleJa": "私たちの会話の話題は何ですか？"
         },
         {
-          "word": "Leash",
-          "meaningJa": "リード",
-          "exampleEn": "Keep your dog on a leash.",
-          "exampleJa": "犬にはリードをつけてください。"
+          "word": "Follow up",
+          "meaningJa": "追跡の、補足の",
+          "exampleEn": "Ask a follow up question.",
+          "exampleJa": "追跡の質問をしてください。"
         },
         {
-          "word": "Relax",
-          "meaningJa": "リラックスする",
-          "exampleEn": "I like to relax on weekends.",
-          "exampleJa": "週末はリラックスするのが好きです。"
+          "word": "Connection",
+          "meaningJa": "つながり",
+          "exampleEn": "We built a strong connection.",
+          "exampleJa": "私たちは強いつながりを築きました。"
         },
         {
-          "word": "Protect",
-          "meaningJa": "守る",
-          "exampleEn": "We must protect nature.",
-          "exampleJa": "私たちは自然を守らなければなりません。"
+          "word": "Polite",
+          "meaningJa": "礼儀正しい",
+          "exampleEn": "Please be polite to everyone.",
+          "exampleJa": "誰に対しても礼儀正しくしてください。"
         }
       ],
-      "id": "beginner-2026-12-12",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/beginner.m4a",
-      "durationSeconds": 37
+      "id": "beginner-2026-12-13",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner.m4a",
+      "durationSeconds": 32
     },
     {
       "levelGroup": "intermediate",
-      "title": "Enjoying Public Parks Responsibly",
+      "title": "Keeping the Conversation Flowing",
       "cefrLevel": "B1",
-      "summaryJa": "公共の公園を快適に保ち、他の利用者と調和して過ごすためのマナーを学びます。",
+      "summaryJa": "会話をスムーズに続けるための質問のテクニックと、心地よい雰囲気の作り方を紹介します。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/public-parks"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/making-small-talk"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Public parks provide a necessary escape from the busy life of the city.",
-          "translationJa": "公共の公園は、忙しい都会の生活からの必要な逃げ場所を提供してくれます。",
-          "id": "intermediate-2026-12-12-s01",
+          "text": "Small talk is the foundation of building lasting relationships in both work and social settings.",
+          "translationJa": "スモールトークは、仕事や社交の場で永続的な人間関係を築くための基礎となります。",
+          "id": "intermediate-2026-12-13-s01",
           "startMs": 0,
-          "endMs": 3831,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s01.m4a"
+          "endMs": 5064,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "To ensure these spaces remain inviting, every visitor must practice good park etiquette.",
-          "translationJa": "これらの場所を魅力的に保つため、すべての訪問者は良い公園マナーを実践しなければなりません。",
-          "id": "intermediate-2026-12-12-s02",
-          "startMs": 4231,
-          "endMs": 9177,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s02.m4a"
+          "text": "Many people feel nervous when they start a conversation with someone they do not know.",
+          "translationJa": "多くの人は、知らない人と会話を始めるときに緊張を感じてしまいます。",
+          "id": "intermediate-2026-12-13-s02",
+          "startMs": 5464,
+          "endMs": 9938,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "The most important rule is to dispose of all waste properly before leaving.",
-          "translationJa": "最も重要なルールは、帰る前にすべてのゴミを適切に処分することです。",
-          "id": "intermediate-2026-12-12-s03",
-          "startMs": 9577,
-          "endMs": 13386,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s03.m4a"
+          "text": "However, you can make it much easier by focusing on simple and open ended questions.",
+          "translationJa": "しかし、シンプルで答えが広がる質問に集中することで、ずっと楽に話せるようになります。",
+          "id": "intermediate-2026-12-13-s03",
+          "startMs": 10338,
+          "endMs": 15292,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "If you bring snacks or drinks, please carry your litter home with you.",
-          "translationJa": "軽食や飲み物を持参する場合は、ゴミを家に持ち帰ってください。",
-          "id": "intermediate-2026-12-12-s04",
-          "startMs": 13786,
-          "endMs": 17510,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s04.m4a"
+          "text": "Instead of asking yes or no questions, ask about their experiences or personal opinions instead.",
+          "translationJa": "はい、いいえで答える質問ではなく、相手の経験や個人的な意見について尋ねてみましょう。",
+          "id": "intermediate-2026-12-13-s04",
+          "startMs": 15692,
+          "endMs": 21331,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Responsible pet ownership is another key aspect of enjoying shared public outdoor areas.",
-          "translationJa": "責任あるペットの飼育は、共有の公共屋外エリアを楽しむためのもう一つの重要な側面です。",
-          "id": "intermediate-2026-12-12-s05",
-          "startMs": 17910,
-          "endMs": 22921,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s05.m4a"
+          "text": "For instance, you could ask how they started their current hobby or project this year.",
+          "translationJa": "例えば、今年どのように今の趣味やプロジェクトを始めたのかを聞くことができます。",
+          "id": "intermediate-2026-12-13-s05",
+          "startMs": 21731,
+          "endMs": 26191,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Always keep your dog on a leash to respect the space of others.",
-          "translationJa": "他人のスペースを尊重するために、常に犬にはリードをつけておきましょう。",
-          "id": "intermediate-2026-12-12-s06",
-          "startMs": 23321,
-          "endMs": 26574,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s06.m4a"
+          "text": "Active listening is also essential because it shows you truly value what the person says.",
+          "translationJa": "相手が言ったことを本当に大切にしていることを示すため、積極的な傾聴も不可欠です。",
+          "id": "intermediate-2026-12-13-s06",
+          "startMs": 26591,
+          "endMs": 31359,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Furthermore, please be mindful of the noise levels you create while visiting parks.",
-          "translationJa": "さらに、公園を訪れる際に発生させる騒音レベルにも配慮してください。",
-          "id": "intermediate-2026-12-12-s07",
-          "startMs": 26974,
-          "endMs": 31457,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s07.m4a"
+          "text": "Make sure to maintain good eye contact and nod occasionally to show your full interest.",
+          "translationJa": "しっかりとアイコンタクトを保ち、時々頷いて、強い関心があることを示してください。",
+          "id": "intermediate-2026-12-13-s07",
+          "startMs": 31759,
+          "endMs": 36117,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Playing loud music can disturb those who are seeking peace and quiet nearby.",
-          "translationJa": "大きな音で音楽を流すと、近くで静けさを求めている人の邪魔になることがあります。",
-          "id": "intermediate-2026-12-12-s08",
-          "startMs": 31857,
-          "endMs": 35860,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s08.m4a"
+          "text": "If the conversation slows down, try mentioning a common experience you both share right now.",
+          "translationJa": "会話が停滞したら、今二人で共有している共通の経験について触れてみてください。",
+          "id": "intermediate-2026-12-13-s08",
+          "startMs": 36517,
+          "endMs": 41750,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Staying on marked paths helps preserve the delicate plants and flowers for everyone.",
-          "translationJa": "決められた道にとどまることは、繊細な植物や花をみんなのために守る助けになります。",
-          "id": "intermediate-2026-12-12-s09",
-          "startMs": 36260,
-          "endMs": 40674,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s09.m4a"
+          "text": "Sharing a light comment about the environment can bridge the gap between you and them.",
+          "translationJa": "環境について軽いコメントを共有することは、あなたと相手の間の距離を縮められます。",
+          "id": "intermediate-2026-12-13-s09",
+          "startMs": 42150,
+          "endMs": 46432,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Small actions like these make a significant difference in our local community environment.",
-          "translationJa": "このような小さな行動が、私たちの地域社会の環境に大きな違いをもたらします。",
-          "id": "intermediate-2026-12-12-s10",
-          "startMs": 41074,
-          "endMs": 45825,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s10.m4a"
+          "text": "Always keep the mood positive to ensure that the other person feels comfortable and relaxed.",
+          "translationJa": "相手が心地よくリラックスできるように、常に前向きな雰囲気を保つようにしましょう。",
+          "id": "intermediate-2026-12-13-s10",
+          "startMs": 46832,
+          "endMs": 51629,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "By following these guidelines, we can ensure the park remains a pleasant destination.",
-          "translationJa": "これらのガイドラインに従うことで、公園が快適な場所であり続けることを確実にできます。",
-          "id": "intermediate-2026-12-12-s11",
-          "startMs": 46225,
-          "endMs": 51140,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s11.m4a"
-        },
-        {
-          "index": 11,
-          "text": "Let us all commit to being considerate users of our beautiful green spaces.",
-          "translationJa": "私たちの美しい緑地を思いやりのある利用者として使うことを、みんなで約束しましょう。",
-          "id": "intermediate-2026-12-12-s12",
-          "startMs": 51540,
-          "endMs": 55550,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate-s12.m4a"
+          "text": "With patience and kindness, you can turn any small talk into a meaningful new friendship.",
+          "translationJa": "忍耐と親切心があれば、どんなスモールトークも意味のある新しい友情に変えられます。",
+          "id": "intermediate-2026-12-13-s11",
+          "startMs": 52029,
+          "endMs": 56908,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "Etiquette",
-          "meaningJa": "マナー、エチケット",
-          "exampleEn": "Good etiquette is important in parks.",
-          "exampleJa": "公園では良いマナーが大切です。"
+          "word": "Foundation",
+          "meaningJa": "基礎",
+          "exampleEn": "Trust is the foundation of friendship.",
+          "exampleJa": "信頼は友情の基礎です。"
         },
         {
-          "word": "Dispose",
-          "meaningJa": "処分する",
-          "exampleEn": "Dispose of your trash in the bin.",
-          "exampleJa": "ゴミ箱にゴミを捨ててください。"
+          "word": "Open ended",
+          "meaningJa": "答えが広がる",
+          "exampleEn": "Ask open ended questions.",
+          "exampleJa": "答えが広がる質問をしましょう。"
         },
         {
-          "word": "Litter",
-          "meaningJa": "ゴミ",
-          "exampleEn": "Do not leave litter on the ground.",
-          "exampleJa": "地面にゴミを放置しないでください。"
+          "word": "Essential",
+          "meaningJa": "不可欠な",
+          "exampleEn": "Water is essential for life.",
+          "exampleJa": "水は生命に不可欠です。"
         },
         {
-          "word": "Mindful",
-          "meaningJa": "配慮する、気をつける",
-          "exampleEn": "Be mindful of other people.",
-          "exampleJa": "他の人に配慮してください。"
+          "word": "Maintain",
+          "meaningJa": "保つ",
+          "exampleEn": "Maintain a steady pace.",
+          "exampleJa": "一定のペースを保ってください。"
         },
         {
-          "word": "Considerate",
-          "meaningJa": "思いやりのある",
-          "exampleEn": "He is a very considerate neighbor.",
-          "exampleJa": "彼はとても思いやりのある隣人です。"
+          "word": "Bridge the gap",
+          "meaningJa": "距離を縮める",
+          "exampleEn": "We bridged the gap between us.",
+          "exampleJa": "私たちは距離を縮めました。"
         }
       ],
-      "id": "intermediate-2026-12-12",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/intermediate.m4a",
-      "durationSeconds": 53
+      "id": "intermediate-2026-12-13",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate.m4a",
+      "durationSeconds": 55
     },
     {
       "levelGroup": "advanced",
-      "title": "Enjoying Public Parks Responsibly",
+      "title": "The Art of Engaging Conversation",
       "cefrLevel": "B2",
-      "summaryJa": "公共スペースを維持するための市民としての責任と、調和のとれた利用方法について考察します。",
+      "summaryJa": "洗練されたコミュニケーション術として、相手との共通点を見つけ、会話を豊かにする方法を解説します。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/public-parks"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/making-small-talk"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Public parks serve as vital community hubs that require collective care from everyone.",
-          "translationJa": "公共の公園は、みんなからの集団的なケアを必要とする重要なコミュニティの拠点として機能しています。",
-          "id": "advanced-2026-12-12-s01",
+          "text": "Mastering the art of small talk is a critical skill for navigating diverse social environments effectively.",
+          "translationJa": "スモールトークの技術を習得することは、多様な社交環境を効果的に切り抜けるために重要なスキルです。",
+          "id": "advanced-2026-12-13-s01",
           "startMs": 0,
-          "endMs": 4597,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s01.m4a"
+          "endMs": 5786,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Maintaining these green spaces demands a shared commitment to basic environmental and social standards.",
-          "translationJa": "これらの緑地を維持するには、基本的な環境基準と社会的基準への共有のコミットメントが求められます。",
-          "id": "advanced-2026-12-12-s02",
-          "startMs": 4997,
-          "endMs": 10795,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s02.m4a"
+          "text": "Rather than viewing it as filler, consider it an opportunity to establish genuine rapport with others.",
+          "translationJa": "それを単なる時間埋めと見なすのではなく、他者と真の信頼関係を築く機会だと捉えてください。",
+          "id": "advanced-2026-12-13-s02",
+          "startMs": 6186,
+          "endMs": 11603,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "The fundamental principle of park usage is to leave the area exactly as found.",
-          "translationJa": "公園利用の根本原則は、見つけたときと全く同じ状態でその場所を後にすることです。",
-          "id": "advanced-2026-12-12-s03",
-          "startMs": 11195,
-          "endMs": 15514,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s03.m4a"
+          "text": "The key lies in shifting your focus from yourself to the person standing before you today.",
+          "translationJa": "秘訣は、自分自身から今日目の前に立っている相手へと意識を向けることにあります。",
+          "id": "advanced-2026-12-13-s03",
+          "startMs": 12003,
+          "endMs": 16555,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Removing all personal waste is essential to prevent pollution and protect local wildlife habitats.",
-          "translationJa": "すべての個人的なゴミを持ち帰ることは、汚染を防ぎ、地域の野生生物の生息地を守るために不可欠です。",
-          "id": "advanced-2026-12-12-s04",
-          "startMs": 15914,
-          "endMs": 21459,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s04.m4a"
+          "text": "Ask insightful questions that invite the other person to share their stories in great detail.",
+          "translationJa": "相手が詳細な物語を共有したくなるような、洞察に満ちた質問を投げかけましょう。",
+          "id": "advanced-2026-12-13-s04",
+          "startMs": 16955,
+          "endMs": 21816,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Pet owners bear a specific responsibility to manage their animals with constant, careful supervision.",
-          "translationJa": "ペットの飼い主は、常に注意深く監督して動物を管理する特別な責任を負っています。",
-          "id": "advanced-2026-12-12-s05",
-          "startMs": 21859,
-          "endMs": 27824,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s05.m4a"
+          "text": "If someone mentions a particular interest, use that as a jumping point for further relevant discussion.",
+          "translationJa": "もし相手が特定の関心事について触れたら、それをさらに関連する議論へと発展させる足がかりにしてください。",
+          "id": "advanced-2026-12-13-s05",
+          "startMs": 22216,
+          "endMs": 27786,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Keeping pets on leashes ensures safety and comfort for all individuals enjoying the park.",
-          "translationJa": "ペットをリードにつないでおくことは、公園を楽しむすべての人にとっての安全性と快適さを保証します。",
-          "id": "advanced-2026-12-12-s06",
-          "startMs": 28224,
-          "endMs": 33052,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s06.m4a"
+          "text": "Authentic curiosity is the most powerful tool you have to make any interaction feel truly engaging.",
+          "translationJa": "本物の好奇心は、どんな交流をも本当に魅力的に感じさせるためにあなたが持つ最も強力なツールです。",
+          "id": "advanced-2026-12-13-s06",
+          "startMs": 28186,
+          "endMs": 33797,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Visitors should also respect the acoustic environment by keeping personal noise levels very low.",
-          "translationJa": "訪問者は、個人の騒音レベルを非常に低く保つことで、音響環境を尊重すべきです。",
-          "id": "advanced-2026-12-12-s07",
-          "startMs": 33452,
-          "endMs": 38843,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s07.m4a"
+          "text": "Avoid interrogating the other person by balancing your questions with thoughtful comments about your own life.",
+          "translationJa": "質問ばかりで尋問のようにならないよう、自分の人生についての思慮深いコメントを交えてバランスを取ってください。",
+          "id": "advanced-2026-12-13-s07",
+          "startMs": 34197,
+          "endMs": 39859,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Many people visit these locations specifically to escape the constant noise of urban life.",
-          "translationJa": "多くの人は、都会生活の絶え間ない騒音から逃れるために、特にこれらの場所を訪れます。",
-          "id": "advanced-2026-12-12-s08",
-          "startMs": 39243,
-          "endMs": 44251,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s08.m4a"
+          "text": "Body language also plays a significant role in how your message is received by your listener.",
+          "translationJa": "ボディランゲージも、メッセージが聞き手にどのように受け取られるかに重要な役割を果たします。",
+          "id": "advanced-2026-12-13-s08",
+          "startMs": 40259,
+          "endMs": 45116,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Staying on designated trails prevents soil erosion and protects vulnerable vegetation from unnecessary damage.",
-          "translationJa": "指定された小道にとどまることは、土壌侵食を防ぎ、傷つきやすい植物を不必要な損傷から守ります。",
-          "id": "advanced-2026-12-12-s09",
-          "startMs": 44651,
-          "endMs": 50946,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s09.m4a"
+          "text": "Keep your posture open and ensure your facial expressions remain aligned with the tone of conversation.",
+          "translationJa": "姿勢をオープンに保ち、会話のトーンに合わせて表情を維持するように心がけてください。",
+          "id": "advanced-2026-12-13-s09",
+          "startMs": 45516,
+          "endMs": 50866,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "These simple, courteous behaviors foster a welcoming atmosphere for every member of the public.",
-          "translationJa": "これらのシンプルで礼儀正しい行動は、一般の人々全員にとって歓迎的な雰囲気を育みます。",
-          "id": "advanced-2026-12-12-s10",
-          "startMs": 51346,
-          "endMs": 56557,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s10.m4a"
+          "text": "Even during brief encounters, the quality of your attention can leave a lasting positive impression behind.",
+          "translationJa": "短い出会いの間であっても、あなたの注意の質が、永続的な良い印象を後に残すことができます。",
+          "id": "advanced-2026-12-13-s10",
+          "startMs": 51266,
+          "endMs": 57137,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Our collective actions determine the long-term sustainability and beauty of these cherished public assets.",
-          "translationJa": "私たちの集合的な行動が、これらの大切な公共財産の長期的な持続可能性と美しさを決定します。",
-          "id": "advanced-2026-12-12-s11",
-          "startMs": 56957,
-          "endMs": 62375,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s11.m4a"
+          "text": "Ultimately, the goal is to create a comfortable space where both parties feel heard and valued.",
+          "translationJa": "最終的に、目的は双方が尊重され、意見を聞いてもらえていると感じる心地よい空間を作ることです。",
+          "id": "advanced-2026-12-13-s11",
+          "startMs": 57537,
+          "endMs": 62640,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s11.m4a"
         },
         {
           "index": 11,
-          "text": "Let us prioritize mutual respect to preserve these precious spaces for future generations today.",
-          "translationJa": "将来の世代のために、今日これらの貴重な空間を守るため、相互尊重を優先しましょう。",
-          "id": "advanced-2026-12-12-s12",
-          "startMs": 62775,
-          "endMs": 68503,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced-s12.m4a"
+          "text": "Practice these subtle techniques daily to become a more confident and charismatic communicator in any setting.",
+          "translationJa": "あらゆる環境でより自信に満ちた魅力的な話し手になるために、これらの繊細なテクニックを毎日練習しましょう。",
+          "id": "advanced-2026-12-13-s12",
+          "startMs": 63040,
+          "endMs": 68739,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "Collective",
-          "meaningJa": "集団の、共同の",
-          "exampleEn": "It was a collective effort.",
-          "exampleJa": "それは共同の努力でした。"
+          "word": "Rapport",
+          "meaningJa": "信頼関係",
+          "exampleEn": "She builds rapport easily.",
+          "exampleJa": "彼女は簡単に信頼関係を築きます。"
         },
         {
-          "word": "Fundamental",
-          "meaningJa": "基本的な、根本的な",
-          "exampleEn": "This is a fundamental rule.",
-          "exampleJa": "これが根本的なルールです。"
+          "word": "Insightful",
+          "meaningJa": "洞察に満ちた",
+          "exampleEn": "That was an insightful comment.",
+          "exampleJa": "それは洞察に満ちたコメントでした。"
         },
         {
-          "word": "Supervision",
-          "meaningJa": "監督、管理",
-          "exampleEn": "Children need adult supervision.",
-          "exampleJa": "子供には大人の監督が必要です。"
+          "word": "Authentic",
+          "meaningJa": "本物の",
+          "exampleEn": "He showed authentic interest.",
+          "exampleJa": "彼は本物の関心を示しました。"
         },
         {
-          "word": "Acoustic",
-          "meaningJa": "音響の",
-          "exampleEn": "The acoustic environment is calm.",
-          "exampleJa": "音響環境は穏やかです。"
+          "word": "Interrogate",
+          "meaningJa": "尋問する",
+          "exampleEn": "Do not interrogate the guests.",
+          "exampleJa": "ゲストを尋問しないでください。"
         },
         {
-          "word": "Sustainability",
-          "meaningJa": "持続可能性",
-          "exampleEn": "Environmental sustainability is key.",
-          "exampleJa": "環境の持続可能性が鍵です。"
+          "word": "Charismatic",
+          "meaningJa": "魅力的な",
+          "exampleEn": "She is a charismatic speaker.",
+          "exampleJa": "彼女は魅力的な話し手です。"
         }
       ],
-      "id": "advanced-2026-12-12",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-12/advanced.m4a",
-      "durationSeconds": 66
+      "id": "advanced-2026-12-13",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced.m4a",
+      "durationSeconds": 67
     }
   ],
-  "topicCategory": "environment_society"
+  "topicCategory": "communication_relationships"
 }
