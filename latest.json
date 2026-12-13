@@ -1,443 +1,434 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-12T15:01:15Z",
-  "lessonDate": "2026-12-13",
+  "generatedAtUtc": "2026-12-13T15:01:14Z",
+  "lessonDate": "2026-12-14",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Starting a Friendly Conversation",
+      "title": "New Hospital Rules for Drinking Water",
       "cefrLevel": "A2",
-      "summaryJa": "自然なスモールトークの始め方と、会話を続けるための簡単なコツを学びます。",
+      "summaryJa": "NHSの新しいガイドラインにより、手術前の水分補給に関するルールが緩和されました。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/making-small-talk"
+        "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Small talk is a great way to meet new people today.",
-          "translationJa": "スモールトークは、今日新しい人々と出会うための素晴らしい方法です。",
-          "id": "beginner-2026-12-13-s01",
+          "text": "Hospitals in the UK are changing their rules for surgery patients today.",
+          "translationJa": "イギリスの病院は今日、手術を受ける患者のためのルールを変更しています。",
+          "id": "beginner-2026-12-14-s01",
           "startMs": 0,
-          "endMs": 2846,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s01.m4a"
+          "endMs": 3990,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "You can start by saying hello to someone near you now.",
-          "translationJa": "今、あなたの近くにいる人に挨拶をすることから始めてみましょう。",
-          "id": "beginner-2026-12-13-s02",
-          "startMs": 3246,
-          "endMs": 6222,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s02.m4a"
+          "text": "In the past, people could not drink any water before their operation.",
+          "translationJa": "これまでは、手術前に水を飲むことはできませんでした。",
+          "id": "beginner-2026-12-14-s02",
+          "startMs": 4390,
+          "endMs": 8206,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Always try to choose a topic that is easy for everyone.",
-          "translationJa": "誰にとっても話しやすい話題を選ぶように常に心がけてください。",
-          "id": "beginner-2026-12-13-s03",
-          "startMs": 6622,
-          "endMs": 9690,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s03.m4a"
+          "text": "Patients often felt very thirsty while waiting for their turn in hospital.",
+          "translationJa": "患者は病院で順番を待つ間、しばしば強い喉の渇きを感じていました。",
+          "id": "beginner-2026-12-14-s03",
+          "startMs": 8606,
+          "endMs": 12365,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "The weather is often the easiest subject to talk about here.",
-          "translationJa": "天気は、ここで話すのに最も簡単な話題であることが多いです。",
-          "id": "beginner-2026-12-13-s04",
-          "startMs": 10090,
-          "endMs": 13144,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s04.m4a"
+          "text": "Now, new medical guidelines say that this old rule is not necessary.",
+          "translationJa": "現在、新しい医療ガイドラインでは、この古いルールは必要ないとされています。",
+          "id": "beginner-2026-12-14-s04",
+          "startMs": 12765,
+          "endMs": 16766,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "You could also ask about their plans for the coming weekend.",
-          "translationJa": "今度の週末の予定について尋ねてみるのも良いでしょう。",
-          "id": "beginner-2026-12-13-s05",
-          "startMs": 13544,
-          "endMs": 16485,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s05.m4a"
+          "text": "Most patients can now drink small amounts of water before the surgery.",
+          "translationJa": "ほとんどの患者は、手術前に少量の水を飲むことができるようになりました。",
+          "id": "beginner-2026-12-14-s05",
+          "startMs": 17166,
+          "endMs": 20909,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Listen carefully to their answer and smile at them very warmly.",
-          "translationJa": "相手の答えを注意深く聞き、とても温かく微笑んでください。",
-          "id": "beginner-2026-12-13-s06",
-          "startMs": 16885,
-          "endMs": 20233,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s06.m4a"
+          "text": "You can sip water until it is time to go to surgery.",
+          "translationJa": "手術の時間になるまで水を少しずつ飲むことができます。",
+          "id": "beginner-2026-12-14-s06",
+          "startMs": 21309,
+          "endMs": 24146,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Ask a simple follow up question to keep the talk going.",
-          "translationJa": "会話を続けるために、簡単なフォローアップの質問をしてみましょう。",
-          "id": "beginner-2026-12-13-s07",
-          "startMs": 20633,
-          "endMs": 23730,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s07.m4a"
+          "text": "This change will make the whole experience much more comfortable for everyone.",
+          "translationJa": "この変更により、誰もがより快適に過ごせるようになるでしょう。",
+          "id": "beginner-2026-12-14-s07",
+          "startMs": 24546,
+          "endMs": 28375,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "This helps you build a nice connection with your new friend.",
-          "translationJa": "これは新しい友達と良い関係を築くのに役立ちます。",
-          "id": "beginner-2026-12-13-s08",
-          "startMs": 24130,
-          "endMs": 26915,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s08.m4a"
+          "text": "Doctors believe that being hydrated helps patients recover better after the procedure.",
+          "translationJa": "医師たちは、水分補給が手術後の患者の回復を助けると信じています。",
+          "id": "beginner-2026-12-14-s08",
+          "startMs": 28775,
+          "endMs": 33449,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Remember that being polite is the most important part of talking.",
-          "translationJa": "礼儀正しくあることが会話において最も重要な部分だと覚えておきましょう。",
-          "id": "beginner-2026-12-13-s09",
-          "startMs": 27315,
-          "endMs": 30643,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s09.m4a"
-        },
-        {
-          "index": 9,
-          "text": "You will get better at this with a little more practice.",
-          "translationJa": "もう少し練習すれば、これをもっと上手にできるようになりますよ。",
-          "id": "beginner-2026-12-13-s10",
-          "startMs": 31043,
-          "endMs": 33659,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner-s10.m4a"
+          "text": "This is a very positive update for patients across the entire country.",
+          "translationJa": "これは国中の患者にとって非常に前向きなアップデートです。",
+          "id": "beginner-2026-12-14-s09",
+          "startMs": 33849,
+          "endMs": 37690,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "Small talk",
-          "meaningJa": "雑談",
-          "exampleEn": "Small talk helps people feel comfortable.",
-          "exampleJa": "雑談は人々をリラックスさせるのに役立ちます。"
+          "word": "surgery",
+          "meaningJa": "手術",
+          "exampleEn": "The surgery was successful.",
+          "exampleJa": "手術は成功しました。"
         },
         {
-          "word": "Subject",
-          "meaningJa": "話題",
-          "exampleEn": "What is the subject of our talk?",
-          "exampleJa": "私たちの会話の話題は何ですか？"
+          "word": "guidelines",
+          "meaningJa": "指針、ガイドライン",
+          "exampleEn": "Follow the safety guidelines.",
+          "exampleJa": "安全ガイドラインに従ってください。"
         },
         {
-          "word": "Follow up",
-          "meaningJa": "追跡の、補足の",
-          "exampleEn": "Ask a follow up question.",
-          "exampleJa": "追跡の質問をしてください。"
+          "word": "thirsty",
+          "meaningJa": "喉が渇いた",
+          "exampleEn": "I am very thirsty.",
+          "exampleJa": "とても喉が渇いています。"
         },
         {
-          "word": "Connection",
-          "meaningJa": "つながり",
-          "exampleEn": "We built a strong connection.",
-          "exampleJa": "私たちは強いつながりを築きました。"
+          "word": "operation",
+          "meaningJa": "手術",
+          "exampleEn": "She needs an operation.",
+          "exampleJa": "彼女は手術が必要です。"
         },
         {
-          "word": "Polite",
-          "meaningJa": "礼儀正しい",
-          "exampleEn": "Please be polite to everyone.",
-          "exampleJa": "誰に対しても礼儀正しくしてください。"
+          "word": "hydrated",
+          "meaningJa": "水分が補給された",
+          "exampleEn": "Stay hydrated during exercise.",
+          "exampleJa": "運動中は水分を補給してください。"
         }
       ],
-      "id": "beginner-2026-12-13",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/beginner.m4a",
-      "durationSeconds": 32
+      "id": "beginner-2026-12-14",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner.m4a",
+      "durationSeconds": 36
     },
     {
       "levelGroup": "intermediate",
-      "title": "Keeping the Conversation Flowing",
+      "title": "NHS Updates Surgery Hydration Policy",
       "cefrLevel": "B1",
-      "summaryJa": "会話をスムーズに続けるための質問のテクニックと、心地よい雰囲気の作り方を紹介します。",
+      "summaryJa": "NHSが手術前の絶飲食ルールを見直し、患者が直前まで水を飲めるように変更しました。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/making-small-talk"
+        "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Small talk is the foundation of building lasting relationships in both work and social settings.",
-          "translationJa": "スモールトークは、仕事や社交の場で永続的な人間関係を築くための基礎となります。",
-          "id": "intermediate-2026-12-13-s01",
+          "text": "The National Health Service has officially updated its guidelines regarding fluid intake before surgery.",
+          "translationJa": "国民保健サービス（NHS）は、手術前の水分摂取に関するガイドラインを正式に更新しました。",
+          "id": "intermediate-2026-12-14-s01",
           "startMs": 0,
-          "endMs": 5064,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s01.m4a"
+          "endMs": 5422,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many people feel nervous when they start a conversation with someone they do not know.",
-          "translationJa": "多くの人は、知らない人と会話を始めるときに緊張を感じてしまいます。",
-          "id": "intermediate-2026-12-13-s02",
-          "startMs": 5464,
-          "endMs": 9938,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s02.m4a"
+          "text": "For many years, patients were strictly told to stop drinking water hours before their procedures.",
+          "translationJa": "長年、患者は手術の数時間前から水を飲むことを厳しく制限されてきました。",
+          "id": "intermediate-2026-12-14-s02",
+          "startMs": 5822,
+          "endMs": 11257,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "However, you can make it much easier by focusing on simple and open ended questions.",
-          "translationJa": "しかし、シンプルで答えが広がる質問に集中することで、ずっと楽に話せるようになります。",
-          "id": "intermediate-2026-12-13-s03",
-          "startMs": 10338,
-          "endMs": 15292,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s03.m4a"
+          "text": "This long-standing rule was intended to reduce potential risks during the administration of anesthesia.",
+          "translationJa": "この長年のルールは、麻酔投与中の潜在的なリスクを減らすことを目的としていました。",
+          "id": "intermediate-2026-12-14-s03",
+          "startMs": 11657,
+          "endMs": 17008,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Instead of asking yes or no questions, ask about their experiences or personal opinions instead.",
-          "translationJa": "はい、いいえで答える質問ではなく、相手の経験や個人的な意見について尋ねてみましょう。",
-          "id": "intermediate-2026-12-13-s04",
-          "startMs": 15692,
-          "endMs": 21331,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s04.m4a"
+          "text": "However, medical experts now argue that this practice is outdated and causes unnecessary patient discomfort.",
+          "translationJa": "しかし、医療専門家は現在、この習慣は時代遅れであり、患者に不必要な不快感を与えていると主張しています。",
+          "id": "intermediate-2026-12-14-s04",
+          "startMs": 17408,
+          "endMs": 23848,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "For instance, you could ask how they started their current hobby or project this year.",
-          "translationJa": "例えば、今年どのように今の趣味やプロジェクトを始めたのかを聞くことができます。",
-          "id": "intermediate-2026-12-13-s05",
-          "startMs": 21731,
-          "endMs": 26191,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s05.m4a"
+          "text": "Under the new policy, most patients are encouraged to sip water right up to the surgery.",
+          "translationJa": "新しい方針の下では、ほとんどの患者が手術の直前まで水を飲むことが推奨されています。",
+          "id": "intermediate-2026-12-14-s05",
+          "startMs": 24248,
+          "endMs": 29004,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Active listening is also essential because it shows you truly value what the person says.",
-          "translationJa": "相手が言ったことを本当に大切にしていることを示すため、積極的な傾聴も不可欠です。",
-          "id": "intermediate-2026-12-13-s06",
-          "startMs": 26591,
-          "endMs": 31359,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s06.m4a"
+          "text": "Doctors believe that keeping patients hydrated can significantly improve their overall recovery process after surgery.",
+          "translationJa": "医師たちは、患者の水分を保つことが、手術後の全体的な回復過程を大幅に改善できると考えています。",
+          "id": "intermediate-2026-12-14-s06",
+          "startMs": 29404,
+          "endMs": 35959,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Make sure to maintain good eye contact and nod occasionally to show your full interest.",
-          "translationJa": "しっかりとアイコンタクトを保ち、時々頷いて、強い関心があることを示してください。",
-          "id": "intermediate-2026-12-13-s07",
-          "startMs": 31759,
-          "endMs": 36117,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s07.m4a"
+          "text": "Staying hydrated helps the body handle the stress of operations much more effectively than before.",
+          "translationJa": "水分を補給しておくことは、体が手術のストレスに以前よりもずっと効果的に対処する助けとなります。",
+          "id": "intermediate-2026-12-14-s07",
+          "startMs": 36359,
+          "endMs": 41713,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "If the conversation slows down, try mentioning a common experience you both share right now.",
-          "translationJa": "会話が停滞したら、今二人で共有している共通の経験について触れてみてください。",
-          "id": "intermediate-2026-12-13-s08",
-          "startMs": 36517,
-          "endMs": 41750,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s08.m4a"
+          "text": "This change is expected to be implemented in hospitals across the United Kingdom very soon.",
+          "translationJa": "この変更は、イギリス中の病院でまもなく実施される予定です。",
+          "id": "intermediate-2026-12-14-s08",
+          "startMs": 42113,
+          "endMs": 47197,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Sharing a light comment about the environment can bridge the gap between you and them.",
-          "translationJa": "環境について軽いコメントを共有することは、あなたと相手の間の距離を縮められます。",
-          "id": "intermediate-2026-12-13-s09",
-          "startMs": 42150,
-          "endMs": 46432,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s09.m4a"
+          "text": "It represents a shift toward more patient-centered care within the national health system today.",
+          "translationJa": "これは、今日の国民保健システムにおいて、より患者中心のケアへと移行することを意味しています。",
+          "id": "intermediate-2026-12-14-s09",
+          "startMs": 47597,
+          "endMs": 52412,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Always keep the mood positive to ensure that the other person feels comfortable and relaxed.",
-          "translationJa": "相手が心地よくリラックスできるように、常に前向きな雰囲気を保つようにしましょう。",
-          "id": "intermediate-2026-12-13-s10",
-          "startMs": 46832,
-          "endMs": 51629,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s10.m4a"
+          "text": "Patients should always consult their surgical team for specific instructions before their scheduled hospital visit.",
+          "translationJa": "患者は病院に行く前に、必ず手術チームに具体的な指示を確認すべきです。",
+          "id": "intermediate-2026-12-14-s10",
+          "startMs": 52812,
+          "endMs": 58777,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "With patience and kindness, you can turn any small talk into a meaningful new friendship.",
-          "translationJa": "忍耐と親切心があれば、どんなスモールトークも意味のある新しい友情に変えられます。",
-          "id": "intermediate-2026-12-13-s11",
-          "startMs": 52029,
-          "endMs": 56908,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate-s11.m4a"
+          "text": "These updates aim to balance patient safety with comfort during difficult medical experiences.",
+          "translationJa": "これらの更新は、困難な医療体験において、患者の安全性と快適さのバランスをとることを目的としています。",
+          "id": "intermediate-2026-12-14-s11",
+          "startMs": 59177,
+          "endMs": 64469,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "Foundation",
-          "meaningJa": "基礎",
-          "exampleEn": "Trust is the foundation of friendship.",
-          "exampleJa": "信頼は友情の基礎です。"
+          "word": "officially",
+          "meaningJa": "公式に",
+          "exampleEn": "The news was officially announced.",
+          "exampleJa": "ニュースは公式に発表されました。"
         },
         {
-          "word": "Open ended",
-          "meaningJa": "答えが広がる",
-          "exampleEn": "Ask open ended questions.",
-          "exampleJa": "答えが広がる質問をしましょう。"
+          "word": "anesthesia",
+          "meaningJa": "麻酔",
+          "exampleEn": "The patient was put under anesthesia.",
+          "exampleJa": "患者は麻酔をかけられました。"
         },
         {
-          "word": "Essential",
-          "meaningJa": "不可欠な",
-          "exampleEn": "Water is essential for life.",
-          "exampleJa": "水は生命に不可欠です。"
+          "word": "outdated",
+          "meaningJa": "時代遅れの",
+          "exampleEn": "This information is outdated.",
+          "exampleJa": "この情報は時代遅れです。"
         },
         {
-          "word": "Maintain",
-          "meaningJa": "保つ",
-          "exampleEn": "Maintain a steady pace.",
-          "exampleJa": "一定のペースを保ってください。"
+          "word": "implemented",
+          "meaningJa": "実行された、導入された",
+          "exampleEn": "The plan was implemented.",
+          "exampleJa": "計画が実行されました。"
         },
         {
-          "word": "Bridge the gap",
-          "meaningJa": "距離を縮める",
-          "exampleEn": "We bridged the gap between us.",
-          "exampleJa": "私たちは距離を縮めました。"
+          "word": "consult",
+          "meaningJa": "相談する、確認する",
+          "exampleEn": "Consult your doctor for advice.",
+          "exampleJa": "医師にアドバイスを求めてください。"
         }
       ],
-      "id": "intermediate-2026-12-13",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/intermediate.m4a",
-      "durationSeconds": 55
+      "id": "intermediate-2026-12-14",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate.m4a",
+      "durationSeconds": 63
     },
     {
       "levelGroup": "advanced",
-      "title": "The Art of Engaging Conversation",
+      "title": "New NHS Guidelines Update Surgery Hydration Rules",
       "cefrLevel": "B2",
-      "summaryJa": "洗練されたコミュニケーション術として、相手との共通点を見つけ、会話を豊かにする方法を解説します。",
+      "summaryJa": "NHSは、手術前の水分摂取に関する古い制限を緩和し、患者が手術直前まで少量の水を飲めるようにする新しいガイドラインを発表しました。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/making-small-talk"
+        "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Mastering the art of small talk is a critical skill for navigating diverse social environments effectively.",
-          "translationJa": "スモールトークの技術を習得することは、多様な社交環境を効果的に切り抜けるために重要なスキルです。",
-          "id": "advanced-2026-12-13-s01",
+          "text": "The National Health Service has officially updated its long-standing guidelines regarding patient hydration before surgery.",
+          "translationJa": "国民保健サービス（NHS）は、手術前の患者の水分補給に関する長年のガイドラインを正式に更新しました。",
+          "id": "advanced-2026-12-14-s01",
           "startMs": 0,
-          "endMs": 5786,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s01.m4a"
+          "endMs": 6444,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Rather than viewing it as filler, consider it an opportunity to establish genuine rapport with others.",
-          "translationJa": "それを単なる時間埋めと見なすのではなく、他者と真の信頼関係を築く機会だと捉えてください。",
-          "id": "advanced-2026-12-13-s02",
-          "startMs": 6186,
-          "endMs": 11603,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s02.m4a"
+          "text": "Previously, patients were strictly required to stop consuming all fluids at least two hours before operations.",
+          "translationJa": "以前は、患者は手術の少なくとも2時間前までにすべての水分の摂取を中止することが厳格に求められていました。",
+          "id": "advanced-2026-12-14-s02",
+          "startMs": 6844,
+          "endMs": 13262,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "The key lies in shifting your focus from yourself to the person standing before you today.",
-          "translationJa": "秘訣は、自分自身から今日目の前に立っている相手へと意識を向けることにあります。",
-          "id": "advanced-2026-12-13-s03",
-          "startMs": 12003,
-          "endMs": 16555,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s03.m4a"
+          "text": "Medical experts now suggest that such rigid restrictions are often unnecessary for the majority of patients.",
+          "translationJa": "現在、医療専門家は、そのような厳しい制限は大多数の患者にとって不必要である場合が多いと示唆しています。",
+          "id": "advanced-2026-12-14-s03",
+          "startMs": 13662,
+          "endMs": 19796,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Ask insightful questions that invite the other person to share their stories in great detail.",
-          "translationJa": "相手が詳細な物語を共有したくなるような、洞察に満ちた質問を投げかけましょう。",
-          "id": "advanced-2026-12-13-s04",
-          "startMs": 16955,
-          "endMs": 21816,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s04.m4a"
+          "text": "Under the new protocol, individuals can safely drink clear water until they are called for surgery.",
+          "translationJa": "新しい手順の下では、個人は手術に呼ばれるまで安全に透明な水を飲むことができます。",
+          "id": "advanced-2026-12-14-s04",
+          "startMs": 20196,
+          "endMs": 25614,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "If someone mentions a particular interest, use that as a jumping point for further relevant discussion.",
-          "translationJa": "もし相手が特定の関心事について触れたら、それをさらに関連する議論へと発展させる足がかりにしてください。",
-          "id": "advanced-2026-12-13-s05",
-          "startMs": 22216,
-          "endMs": 27786,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s05.m4a"
+          "text": "This significant shift aims to improve overall patient comfort and reduce anxiety during the pre-operative period.",
+          "translationJa": "この大きな転換は、手術前の期間における患者の全体的な快適さを向上させ、不安を軽減することを目的としています。",
+          "id": "advanced-2026-12-14-s05",
+          "startMs": 26014,
+          "endMs": 32259,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Authentic curiosity is the most powerful tool you have to make any interaction feel truly engaging.",
-          "translationJa": "本物の好奇心は、どんな交流をも本当に魅力的に感じさせるためにあなたが持つ最も強力なツールです。",
-          "id": "advanced-2026-12-13-s06",
-          "startMs": 28186,
-          "endMs": 33797,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s06.m4a"
+          "text": "Dehydration can often leave patients feeling unwell and may even complicate their recovery process after anesthesia.",
+          "translationJa": "脱水症状は患者の体調を崩しやすく、麻酔後の回復過程を複雑にする可能性さえあります。",
+          "id": "advanced-2026-12-14-s06",
+          "startMs": 32659,
+          "endMs": 39050,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Avoid interrogating the other person by balancing your questions with thoughtful comments about your own life.",
-          "translationJa": "質問ばかりで尋問のようにならないよう、自分の人生についての思慮深いコメントを交えてバランスを取ってください。",
-          "id": "advanced-2026-12-13-s07",
-          "startMs": 34197,
-          "endMs": 39859,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s07.m4a"
+          "text": "Hospital staff believe that allowing sips of water will make the surgical experience much more manageable.",
+          "translationJa": "病院スタッフは、少量の水分摂取を許可することで、手術の体験がより管理しやすくなると考えています。",
+          "id": "advanced-2026-12-14-s07",
+          "startMs": 39450,
+          "endMs": 44868,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Body language also plays a significant role in how your message is received by your listener.",
-          "translationJa": "ボディランゲージも、メッセージが聞き手にどのように受け取られるかに重要な役割を果たします。",
-          "id": "advanced-2026-12-13-s08",
-          "startMs": 40259,
-          "endMs": 45116,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s08.m4a"
+          "text": "These updated rules are based on extensive clinical research regarding the safety of clear fluid intake.",
+          "translationJa": "これらの更新された規則は、透明な水分の摂取の安全性に関する広範な臨床研究に基づいています。",
+          "id": "advanced-2026-12-14-s08",
+          "startMs": 45268,
+          "endMs": 50885,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Keep your posture open and ensure your facial expressions remain aligned with the tone of conversation.",
-          "translationJa": "姿勢をオープンに保ち、会話のトーンに合わせて表情を維持するように心がけてください。",
-          "id": "advanced-2026-12-13-s09",
-          "startMs": 45516,
-          "endMs": 50866,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s09.m4a"
+          "text": "However, patients should still consult with their surgical team to ensure they follow specific individual requirements.",
+          "translationJa": "しかし、患者は特定の個別の要件に従っていることを確認するために、依然として手術チームに相談する必要があります。",
+          "id": "advanced-2026-12-14-s09",
+          "startMs": 51285,
+          "endMs": 57818,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Even during brief encounters, the quality of your attention can leave a lasting positive impression behind.",
-          "translationJa": "短い出会いの間であっても、あなたの注意の質が、永続的な良い印象を後に残すことができます。",
-          "id": "advanced-2026-12-13-s10",
-          "startMs": 51266,
-          "endMs": 57137,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s10.m4a"
+          "text": "The healthcare community welcomes this sensible modernization of standard practices to enhance daily clinical surgical care.",
+          "translationJa": "医療コミュニティは、日常的な外科診療を向上させるための、標準的な慣行のこの賢明な近代化を歓迎しています。",
+          "id": "advanced-2026-12-14-s10",
+          "startMs": 58218,
+          "endMs": 65057,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Ultimately, the goal is to create a comfortable space where both parties feel heard and valued.",
-          "translationJa": "最終的に、目的は双方が尊重され、意見を聞いてもらえていると感じる心地よい空間を作ることです。",
-          "id": "advanced-2026-12-13-s11",
-          "startMs": 57537,
-          "endMs": 62640,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s11.m4a"
+          "text": "Implementing these changes across hospitals will take time but promises better outcomes for future surgical patients.",
+          "translationJa": "病院全体でこれらの変更を実施するには時間がかかりますが、将来の手術患者にとってより良い結果が約束されます。",
+          "id": "advanced-2026-12-14-s11",
+          "startMs": 65457,
+          "endMs": 71909,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s11.m4a"
         },
         {
           "index": 11,
-          "text": "Practice these subtle techniques daily to become a more confident and charismatic communicator in any setting.",
-          "translationJa": "あらゆる環境でより自信に満ちた魅力的な話し手になるために、これらの繊細なテクニックを毎日練習しましょう。",
-          "id": "advanced-2026-12-13-s12",
-          "startMs": 63040,
-          "endMs": 68739,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced-s12.m4a"
+          "text": "Clear communication between doctors and patients remains vital for successfully adopting these new medical safety standards.",
+          "translationJa": "医師と患者間の明確なコミュニケーションは、これらの新しい医療安全基準を導入するために不可欠なままです。",
+          "id": "advanced-2026-12-14-s12",
+          "startMs": 72309,
+          "endMs": 79099,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "Rapport",
-          "meaningJa": "信頼関係",
-          "exampleEn": "She builds rapport easily.",
-          "exampleJa": "彼女は簡単に信頼関係を築きます。"
+          "word": "Hydration",
+          "meaningJa": "水分補給",
+          "exampleEn": "Proper hydration is essential for a quick recovery.",
+          "exampleJa": "早い回復には適切な水分補給が不可欠です。"
         },
         {
-          "word": "Insightful",
-          "meaningJa": "洞察に満ちた",
-          "exampleEn": "That was an insightful comment.",
-          "exampleJa": "それは洞察に満ちたコメントでした。"
+          "word": "Protocol",
+          "meaningJa": "手順、議定書",
+          "exampleEn": "The hospital changed its protocol for patient care.",
+          "exampleJa": "病院は患者ケアの手順を変更しました。"
         },
         {
-          "word": "Authentic",
-          "meaningJa": "本物の",
-          "exampleEn": "He showed authentic interest.",
-          "exampleJa": "彼は本物の関心を示しました。"
+          "word": "Pre-operative",
+          "meaningJa": "手術前の",
+          "exampleEn": "Patients receive pre-operative instructions from their doctors.",
+          "exampleJa": "患者は医師から手術前の指示を受け取ります。"
         },
         {
-          "word": "Interrogate",
-          "meaningJa": "尋問する",
-          "exampleEn": "Do not interrogate the guests.",
-          "exampleJa": "ゲストを尋問しないでください。"
+          "word": "Anesthesia",
+          "meaningJa": "麻酔",
+          "exampleEn": "The patient was put under general anesthesia.",
+          "exampleJa": "患者は全身麻酔をかけられました。"
         },
         {
-          "word": "Charismatic",
-          "meaningJa": "魅力的な",
-          "exampleEn": "She is a charismatic speaker.",
-          "exampleJa": "彼女は魅力的な話し手です。"
+          "word": "Modernization",
+          "meaningJa": "現代化",
+          "exampleEn": "The city underwent a rapid modernization process.",
+          "exampleJa": "その都市は急速な現代化の過程を経ました。"
         }
       ],
-      "id": "advanced-2026-12-13",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-13/advanced.m4a",
-      "durationSeconds": 67
+      "id": "advanced-2026-12-14",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced.m4a",
+      "durationSeconds": 77
     }
   ],
-  "topicCategory": "communication_relationships"
+  "topicCategory": "news"
 }

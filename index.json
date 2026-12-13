@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-12T15:01:15Z",
-  "latestLessonDate": "2026-12-13",
+  "generatedAtUtc": "2026-12-13T15:01:14Z",
+  "latestLessonDate": "2026-12-14",
   "days": [
+    {
+      "lessonDate": "2026-12-14",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-14.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "New Hospital Rules for Drinking Water",
+          "durationSeconds": 36,
+          "summaryJa": "NHSの新しいガイドラインにより、手術前の水分補給に関するルールが緩和されました。"
+        },
+        {
+          "level": "intermediate",
+          "title": "NHS Updates Surgery Hydration Policy",
+          "durationSeconds": 63,
+          "summaryJa": "NHSが手術前の絶飲食ルールを見直し、患者が直前まで水を飲めるように変更しました。"
+        },
+        {
+          "level": "advanced",
+          "title": "New NHS Guidelines Update Surgery Hydration Rules",
+          "durationSeconds": 77,
+          "summaryJa": "NHSは、手術前の水分摂取に関する古い制限を緩和し、患者が手術直前まで少量の水を飲めるようにする新しいガイドラインを発表しました。"
+        }
+      ],
+      "topicCategory": "news"
+    },
     {
       "lessonDate": "2026-12-13",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-13.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -756,32 +782,6 @@
         }
       ],
       "topicCategory": "communication_relationships"
-    },
-    {
-      "lessonDate": "2026-11-13",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-13.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Easy Ways to Save Energy",
-          "durationSeconds": 33,
-          "summaryJa": "家庭でできる簡単な節電方法について学びます。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Practical Habits for Energy Conservation",
-          "durationSeconds": 52,
-          "summaryJa": "日常生活でエネルギー消費を抑えるための具体的な習慣。"
-        },
-        {
-          "level": "advanced",
-          "title": "Optimizing Home Energy Efficiency",
-          "durationSeconds": 62,
-          "summaryJa": "家庭のエネルギー効率を最大化するための高度な視点。"
-        }
-      ],
-      "topicCategory": "environment_society"
     }
   ]
 }
