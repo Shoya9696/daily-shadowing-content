@@ -1,434 +1,434 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-15T02:25:20Z",
-  "lessonDate": "2026-12-15",
+  "generatedAtUtc": "2026-12-15T22:02:32Z",
+  "lessonDate": "2026-12-16",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Making Weekend Errands Easier",
+      "title": "Starting Your Work Day Right",
       "cefrLevel": "A2",
-      "summaryJa": "週末の用事を効率的に済ませるためのヒント。",
+      "summaryJa": "一日の始まりに重要なタスクに優先順位をつけるためのシンプルな方法。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/everyday_life/weekend-errands"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/prioritizing-tasks"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Many people feel tired when they have many errands on the weekend.",
-          "translationJa": "週末に多くの用事があると、多くの人が疲れを感じます。",
-          "id": "beginner-2026-12-15-s01",
+          "text": "Every morning I sit down to plan my work schedule carefully.",
+          "translationJa": "毎朝、私は仕事のスケジュールを慎重に計画するために座ります。",
+          "id": "beginner-2026-12-16-s01",
           "startMs": 0,
-          "endMs": 3371,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s01.m4a"
+          "endMs": 3305,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "You can save a lot of time by planning your route early.",
-          "translationJa": "ルートを早めに計画することで、多くの時間を節約できます。",
-          "id": "beginner-2026-12-15-s02",
-          "startMs": 3771,
-          "endMs": 6480,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s02.m4a"
+          "text": "I always choose three big tasks that I must finish today.",
+          "translationJa": "私は今日必ず終わらせなければならない3つの大きなタスクを常に選びます。",
+          "id": "beginner-2026-12-16-s02",
+          "startMs": 3705,
+          "endMs": 6917,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "First, write down all the things you need to do on Saturday.",
-          "translationJa": "まず、土曜日にやるべきことをすべて書き出しましょう。",
-          "id": "beginner-2026-12-15-s03",
-          "startMs": 6880,
-          "endMs": 10190,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s03.m4a"
+          "text": "It is important to focus on these goals before doing others.",
+          "translationJa": "他のことをする前に、これらの目標に集中することが大切です。",
+          "id": "beginner-2026-12-16-s03",
+          "startMs": 7317,
+          "endMs": 10553,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Try to group tasks that are located in the same local area.",
-          "translationJa": "同じ地域にある用事をまとめて行うようにしましょう。",
-          "id": "beginner-2026-12-15-s04",
-          "startMs": 10590,
-          "endMs": 13887,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s04.m4a"
+          "text": "I write these important items on a small piece of paper.",
+          "translationJa": "私はこれらの重要な項目を小さな紙に書き出します。",
+          "id": "beginner-2026-12-16-s04",
+          "startMs": 10953,
+          "endMs": 14026,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "This way you do not have to drive back and forth often.",
-          "translationJa": "そうすれば、何度もあちこちへ車で移動する必要がなくなります。",
-          "id": "beginner-2026-12-15-s05",
-          "startMs": 14287,
-          "endMs": 17095,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s05.m4a"
+          "text": "This simple habit helps me stay organized throughout the busy day.",
+          "translationJa": "このシンプルな習慣が、忙しい一日を通して整理された状態を保つのに役立ちます。",
+          "id": "beginner-2026-12-16-s05",
+          "startMs": 14426,
+          "endMs": 17861,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "It is also helpful to go to the supermarket during quiet hours.",
-          "translationJa": "すいている時間帯にスーパーへ行くのも役立ちます。",
-          "id": "beginner-2026-12-15-s06",
-          "startMs": 17495,
-          "endMs": 21137,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s06.m4a"
+          "text": "Sometimes smaller tasks can wait until the afternoon is almost over.",
+          "translationJa": "時々、小さなタスクは午後がほとんど終わるまで待つことができます。",
+          "id": "beginner-2026-12-16-s06",
+          "startMs": 18261,
+          "endMs": 22118,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Checking your shopping list before you leave home is very important too.",
-          "translationJa": "家を出る前に買い物リストを確認することも非常に大切です。",
-          "id": "beginner-2026-12-15-s07",
-          "startMs": 21537,
-          "endMs": 25204,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s07.m4a"
+          "text": "My mind feels much clearer when I know exactly what comes next.",
+          "translationJa": "次に何をすべきかが正確にわかっていると、頭の中がずっとすっきりします。",
+          "id": "beginner-2026-12-16-s07",
+          "startMs": 22518,
+          "endMs": 26203,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "If you are organized, you will have more free time to relax.",
-          "translationJa": "計画的に行動すれば、リラックスする自由な時間が増えます。",
-          "id": "beginner-2026-12-15-s08",
-          "startMs": 25604,
-          "endMs": 28991,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s08.m4a"
+          "text": "Do not let too many small emails distract you from your work.",
+          "translationJa": "あまりにも多くの小さなメールに仕事の邪魔をさせないでください。",
+          "id": "beginner-2026-12-16-s08",
+          "startMs": 26603,
+          "endMs": 29927,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Enjoy your weekend by finishing all your hard work on Saturday morning.",
-          "translationJa": "土曜日の午前中にすべての仕事を終えて、週末を楽しみましょう。",
-          "id": "beginner-2026-12-15-s09",
-          "startMs": 29391,
-          "endMs": 33056,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s09.m4a"
+          "text": "You will feel very proud when you check off every single task.",
+          "translationJa": "すべてのタスクにチェックを入れるとき、とても誇らしい気持ちになるでしょう。",
+          "id": "beginner-2026-12-16-s09",
+          "startMs": 30327,
+          "endMs": 33605,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/beginner-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Good planning is the secret to a very happy work life.",
+          "translationJa": "良い計画こそが、幸せな仕事生活の秘訣です。",
+          "id": "beginner-2026-12-16-s10",
+          "startMs": 34005,
+          "endMs": 36946,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/beginner-s10.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "errands",
-          "meaningJa": "用事",
-          "exampleEn": "I have to run some errands this afternoon.",
-          "exampleJa": "今日の午後はいくつか用事を済ませなければなりません。"
+          "word": "schedule",
+          "meaningJa": "予定、スケジュール",
+          "exampleEn": "Check your schedule for tomorrow.",
+          "exampleJa": "明日のスケジュールを確認してください。"
         },
         {
-          "word": "route",
-          "meaningJa": "ルート、経路",
-          "exampleEn": "What is the best route to the store?",
-          "exampleJa": "店への一番いいルートは何ですか？"
+          "word": "finish",
+          "meaningJa": "終える、完了する",
+          "exampleEn": "I need to finish this report.",
+          "exampleJa": "このレポートを終える必要があります。"
         },
         {
-          "word": "group",
-          "meaningJa": "まとめる",
-          "exampleEn": "Let's group these tasks by location.",
-          "exampleJa": "これらのタスクを場所ごとにまとめましょう。"
+          "word": "focus",
+          "meaningJa": "集中する",
+          "exampleEn": "Focus on your work.",
+          "exampleJa": "仕事に集中しなさい。"
         },
         {
-          "word": "organized",
-          "meaningJa": "計画的な、整理された",
-          "exampleEn": "She is a very organized person.",
-          "exampleJa": "彼女はとても計画的な人です。"
+          "word": "habit",
+          "meaningJa": "習慣",
+          "exampleEn": "Reading is a good habit.",
+          "exampleJa": "読書は良い習慣です。"
         },
         {
-          "word": "relax",
-          "meaningJa": "リラックスする",
-          "exampleEn": "I want to relax this weekend.",
-          "exampleJa": "今週末はリラックスしたいです。"
+          "word": "distract",
+          "meaningJa": "気を散らす",
+          "exampleEn": "Don't let noise distract you.",
+          "exampleJa": "騒音で気を散らさないで。"
         }
       ],
-      "id": "beginner-2026-12-15",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner.m4a",
-      "durationSeconds": 31
+      "id": "beginner-2026-12-16",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/beginner.m4a",
+      "durationSeconds": 35
     },
     {
       "levelGroup": "intermediate",
-      "title": "Mastering Your Weekend To-Do List",
+      "title": "Mastering Your Daily Workflow",
       "cefrLevel": "B1",
-      "summaryJa": "週末の用事を効率よくこなすための計画術。",
+      "summaryJa": "生産性を向上させるためのタスクの優先順位付けと時間管理のテクニック。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/everyday_life/weekend-errands"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/prioritizing-tasks"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Most of us spend our precious weekends running many different errands around the town.",
-          "translationJa": "私たちのほとんどは、貴重な週末を街中で様々な用事を済ませることに費やしています。",
-          "id": "intermediate-2026-12-15-s01",
+          "text": "Many people struggle to manage their busy schedules effectively during the work week.",
+          "translationJa": "多くの人が平日、忙しいスケジュールを効果的に管理することに苦労しています。",
+          "id": "intermediate-2026-12-16-s01",
           "startMs": 0,
-          "endMs": 4149,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s01.m4a"
+          "endMs": 4451,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "However, you can easily turn this stressful chore into a very efficient morning routine.",
-          "translationJa": "しかし、このストレスのたまる雑用を、とても効率的な朝のルーティンに簡単に変えることができます。",
-          "id": "intermediate-2026-12-15-s02",
-          "startMs": 4549,
-          "endMs": 9410,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s02.m4a"
+          "text": "The key to productivity is learning how to prioritize your most important daily tasks.",
+          "translationJa": "生産性の鍵は、最も重要な日々のタスクを優先順位付けする方法を学ぶことです。",
+          "id": "intermediate-2026-12-16-s02",
+          "startMs": 4851,
+          "endMs": 9704,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "The secret to success is creating a logical plan before you leave your house.",
-          "translationJa": "成功の秘訣は、家を出る前に論理的な計画を立てることです。",
-          "id": "intermediate-2026-12-15-s03",
-          "startMs": 9810,
-          "endMs": 13886,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s03.m4a"
+          "text": "Start your morning by identifying the three primary goals you want to achieve today.",
+          "translationJa": "今日達成したい3つの主要な目標を特定することから朝を始めてください。",
+          "id": "intermediate-2026-12-16-s03",
+          "startMs": 10104,
+          "endMs": 14681,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Start by listing every task you need to complete during your busy weekend trip.",
-          "translationJa": "忙しい週末の外出中に完了させる必要のあるすべてのタスクをリストアップすることから始めましょう。",
-          "id": "intermediate-2026-12-15-s04",
-          "startMs": 14286,
-          "endMs": 18398,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s04.m4a"
+          "text": "By focusing on these big items first, you avoid the trap of constant busywork.",
+          "translationJa": "これらの大きな項目に最初に集中することで、常に忙しくしている罠を回避できます。",
+          "id": "intermediate-2026-12-16-s04",
+          "startMs": 15081,
+          "endMs": 19764,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Next, categorize these items based on their physical location to minimize your total travel.",
-          "translationJa": "次に、移動距離を最小限にするために、物理的な場所に基づいてこれらの項目を分類します。",
-          "id": "intermediate-2026-12-15-s05",
-          "startMs": 18798,
-          "endMs": 24308,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s05.m4a"
+          "text": "You should also try to block off specific times for deep and focused work.",
+          "translationJa": "また、深く集中して仕事をするための特定の時間を確保するように努めるべきです。",
+          "id": "intermediate-2026-12-16-s05",
+          "startMs": 20164,
+          "endMs": 24232,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Try to visit the busiest stores first to avoid waiting in long lines later on.",
-          "translationJa": "後の長い行列を避けるために、最も混雑する店を先に訪れるようにしましょう。",
-          "id": "intermediate-2026-12-15-s06",
-          "startMs": 24708,
-          "endMs": 28992,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s06.m4a"
+          "text": "During these blocks, turn off all notifications to keep your mind completely on track.",
+          "translationJa": "この時間帯は、すべての通知をオフにして、完全に仕事に集中し続けましょう。",
+          "id": "intermediate-2026-12-16-s06",
+          "startMs": 24632,
+          "endMs": 29678,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "If you combine errands like grocery shopping and picking up dry cleaning, you save time.",
-          "translationJa": "食料品の買い物やクリーニングの受け取りといった用事を組み合わせれば、時間を節約できます。",
-          "id": "intermediate-2026-12-15-s07",
-          "startMs": 29392,
-          "endMs": 34196,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s07.m4a"
+          "text": "It is also helpful to review your progress before you leave the office daily.",
+          "translationJa": "毎日オフィスを出る前に、進捗状況を確認することも役立ちます。",
+          "id": "intermediate-2026-12-16-s07",
+          "startMs": 30078,
+          "endMs": 34092,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Always keep a backup plan in case one of your favorite shops is surprisingly closed.",
-          "translationJa": "お気に入りの店が思いがけず閉まっている場合に備えて、常に予備の計画を持っていてください。",
-          "id": "intermediate-2026-12-15-s08",
-          "startMs": 34596,
-          "endMs": 39359,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s08.m4a"
+          "text": "Reflecting on your accomplishments helps you plan a better strategy for the next morning.",
+          "translationJa": "達成したことを振り返ることは、翌朝のためのより良い戦略を立てるのに役立ちます。",
+          "id": "intermediate-2026-12-16-s08",
+          "startMs": 34492,
+          "endMs": 38958,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Being flexible allows you to finish everything quickly without feeling any unnecessary mental pressure.",
-          "translationJa": "柔軟であることは、余計な精神的プレッシャーを感じることなくすべてを素早く終わらせる助けになります。",
-          "id": "intermediate-2026-12-15-s09",
-          "startMs": 39759,
-          "endMs": 45139,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s09.m4a"
+          "text": "Avoiding burnout requires you to set realistic boundaries regarding your professional responsibilities and time.",
+          "translationJa": "燃え尽き症候群を避けるには、職務責任と時間に関して現実的な境界線を設定することが必要です。",
+          "id": "intermediate-2026-12-16-s09",
+          "startMs": 39358,
+          "endMs": 45438,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Once your list is fully completed, you can finally enjoy the rest of the day.",
-          "translationJa": "リストがすべて完了すれば、ようやくその日の残りの時間を楽しむことができます。",
-          "id": "intermediate-2026-12-15-s10",
-          "startMs": 45539,
-          "endMs": 49744,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s10.m4a"
+          "text": "Remember that quality of output is always more important than the total number of tasks.",
+          "translationJa": "アウトプットの質は、タスクの合計数よりも常に重要であることを忘れないでください。",
+          "id": "intermediate-2026-12-16-s10",
+          "startMs": 45838,
+          "endMs": 50547,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Effective planning is truly the key to having a relaxing and productive weekend at home.",
-          "translationJa": "効果的な計画こそが、家でリラックスして生産的な週末を過ごすための鍵なのです。",
-          "id": "intermediate-2026-12-15-s11",
-          "startMs": 50144,
-          "endMs": 54645,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s11.m4a"
+          "text": "With these small changes, you can transform your daily experience and reduce your stress.",
+          "translationJa": "これらの小さな変更で、日々の経験を変え、ストレスを軽減することができます。",
+          "id": "intermediate-2026-12-16-s11",
+          "startMs": 50947,
+          "endMs": 55802,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "precious",
-          "meaningJa": "貴重な",
-          "exampleEn": "Time is precious.",
-          "exampleJa": "時間は貴重です。"
+          "word": "productivity",
+          "meaningJa": "生産性",
+          "exampleEn": "Improving productivity is our goal.",
+          "exampleJa": "生産性を向上させることが私たちの目標です。"
         },
         {
-          "word": "chore",
-          "meaningJa": "雑用",
-          "exampleEn": "Doing the dishes is a daily chore.",
-          "exampleJa": "皿洗いは毎日の雑用です。"
+          "word": "prioritize",
+          "meaningJa": "優先順位をつける",
+          "exampleEn": "You need to prioritize your tasks.",
+          "exampleJa": "タスクに優先順位をつける必要があります。"
         },
         {
-          "word": "logical",
-          "meaningJa": "論理的な",
-          "exampleEn": "He gave a logical explanation.",
-          "exampleJa": "彼は論理的な説明をしました。"
+          "word": "achieve",
+          "meaningJa": "達成する",
+          "exampleEn": "We achieved our sales target.",
+          "exampleJa": "私たちは売上目標を達成しました。"
         },
         {
-          "word": "categorize",
-          "meaningJa": "分類する",
-          "exampleEn": "Categorize these books by genre.",
-          "exampleJa": "これらの本をジャンルごとに分類してください。"
-        },
-        {
-          "word": "flexible",
-          "meaningJa": "柔軟な",
-          "exampleEn": "Please be flexible with your schedule.",
-          "exampleJa": "スケジュールには柔軟に対応してください。"
-        }
-      ],
-      "id": "intermediate-2026-12-15",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate.m4a",
-      "durationSeconds": 53
-    },
-    {
-      "levelGroup": "advanced",
-      "title": "Mastering the Art of Weekend Errands",
-      "cefrLevel": "B2",
-      "summaryJa": "週末の用事を効率的にこなすための、タスクのグループ化やルート計画のコツについてのレッスンです。",
-      "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/everyday_life/weekend-errands"
-      ],
-      "sentences": [
-        {
-          "index": 0,
-          "text": "Many people find that weekend errands consume far too much of their precious free time.",
-          "translationJa": "多くの人は、週末の用事が貴重な自由時間をあまりにも多く消費してしまうと感じています。",
-          "id": "advanced-2026-12-15-s01",
-          "startMs": 0,
-          "endMs": 4706,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s01.m4a"
-        },
-        {
-          "index": 1,
-          "text": "The secret to reclaiming your Saturday is to approach your to-do list with a strategy.",
-          "translationJa": "土曜日を取り戻すための秘訣は、やるべきことリストに対して戦略的に取り組むことです。",
-          "id": "advanced-2026-12-15-s02",
-          "startMs": 5106,
-          "endMs": 9391,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s02.m4a"
-        },
-        {
-          "index": 2,
-          "text": "Start by grouping similar tasks together based on their physical locations around your local neighborhood.",
-          "translationJa": "まずは、近所の物理的な場所に基づいて、似たようなタスクをグループ化することから始めましょう。",
-          "id": "advanced-2026-12-15-s03",
-          "startMs": 9791,
-          "endMs": 15424,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s03.m4a"
-        },
-        {
-          "index": 3,
-          "text": "This simple method prevents you from driving back and forth unnecessarily across the entire city.",
-          "translationJa": "この単純な方法は、街中を不必要に行ったり来たりすることを防いでくれます。",
-          "id": "advanced-2026-12-15-s04",
-          "startMs": 15824,
-          "endMs": 21082,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s04.m4a"
-        },
-        {
-          "index": 4,
-          "text": "You should also aim to complete your most demanding chores early on a Saturday morning.",
-          "translationJa": "また、最も大変な雑用は土曜日の早い時間に終わらせることを目指すべきです。",
-          "id": "advanced-2026-12-15-s05",
-          "startMs": 21482,
-          "endMs": 25886,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s05.m4a"
-        },
-        {
-          "index": 5,
-          "text": "By tackling the hardest items first, you maintain higher energy levels throughout the entire afternoon.",
-          "translationJa": "一番大変な項目から先に取り組むことで、午後中ずっと高いエネルギーレベルを維持できます。",
-          "id": "advanced-2026-12-15-s06",
-          "startMs": 26286,
-          "endMs": 31898,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s06.m4a"
-        },
-        {
-          "index": 6,
-          "text": "Another effective technique involves batching errands that require similar tools or specific clothing items.",
-          "translationJa": "もう一つの効果的なテクニックは、似た道具や特定の服装を必要とする用事をまとめて行うことです。",
-          "id": "advanced-2026-12-15-s07",
-          "startMs": 32298,
-          "endMs": 38169,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s07.m4a"
-        },
-        {
-          "index": 7,
-          "text": "Preparing your shopping lists in advance significantly reduces the time spent wandering inside busy stores.",
-          "translationJa": "買い物リストを事前に準備しておけば、混雑した店内で迷う時間を大幅に削減できます。",
-          "id": "advanced-2026-12-15-s08",
-          "startMs": 38569,
-          "endMs": 44535,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s08.m4a"
-        },
-        {
-          "index": 8,
-          "text": "Do not forget to schedule short breaks to ensure you remain focused and avoid burnout.",
-          "translationJa": "集中力を維持し、燃え尽きないようにするために、短い休憩時間をスケジュールに入れることを忘れないでください。",
-          "id": "advanced-2026-12-15-s09",
-          "startMs": 44935,
-          "endMs": 49443,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s09.m4a"
-        },
-        {
-          "index": 9,
-          "text": "Maintaining a flexible mindset is equally important when unexpected delays occur during your busy day.",
-          "translationJa": "忙しい一日の間に予期せぬ遅延が発生したときは、柔軟な心構えを保つことも同様に重要です。",
-          "id": "advanced-2026-12-15-s10",
-          "startMs": 49843,
-          "endMs": 55455,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s10.m4a"
-        },
-        {
-          "index": 10,
-          "text": "With a well-structured plan, you can finish chores efficiently and enjoy a relaxing weekend evening.",
-          "translationJa": "よく構成された計画があれば、用事を効率的に終わらせて、リラックスした週末の夜を楽しめます。",
-          "id": "advanced-2026-12-15-s11",
-          "startMs": 55855,
-          "endMs": 61151,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s11.m4a"
-        },
-        {
-          "index": 11,
-          "text": "Consistency in your routine will eventually transform how you manage your limited personal leisure time.",
-          "translationJa": "日課に一貫性を持たせることで、限られた個人の余暇時間を管理する方法が最終的に変わるでしょう。",
-          "id": "advanced-2026-12-15-s12",
-          "startMs": 61551,
-          "endMs": 67193,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s12.m4a"
-        }
-      ],
-      "vocabulary": [
-        {
-          "word": "errands",
-          "meaningJa": "用事、使い走り",
-          "exampleEn": "I have a few errands to run before I head home.",
-          "exampleJa": "家に帰る前にいくつか用事を済ませなければなりません。"
-        },
-        {
-          "word": "reclaiming",
-          "meaningJa": "取り戻すこと",
-          "exampleEn": "She is reclaiming her time by simplifying her schedule.",
-          "exampleJa": "彼女はスケジュールを簡素化することで時間を取り戻しています。"
-        },
-        {
-          "word": "batching",
-          "meaningJa": "一括処理すること",
-          "exampleEn": "Batching emails helps me stay productive at work.",
-          "exampleJa": "メールを一括処理することは、仕事の生産性を高めるのに役立ちます。"
+          "word": "notifications",
+          "meaningJa": "通知",
+          "exampleEn": "Turn off your phone notifications.",
+          "exampleJa": "電話の通知をオフにしてください。"
         },
         {
           "word": "burnout",
-          "meaningJa": "燃え尽き、極度の疲労",
-          "exampleEn": "Taking regular breaks is essential to avoid burnout.",
-          "exampleJa": "燃え尽きを防ぐには、定期的な休憩が不可欠です。"
-        },
-        {
-          "word": "leisure",
-          "meaningJa": "余暇",
-          "exampleEn": "He enjoys reading during his leisure time.",
-          "exampleJa": "彼は余暇に読書を楽しんでいます。"
+          "meaningJa": "燃え尽き症候群",
+          "exampleEn": "Long hours can lead to burnout.",
+          "exampleJa": "長時間労働は燃え尽き症候群につながる可能性があります。"
         }
       ],
-      "id": "advanced-2026-12-15",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced.m4a",
-      "durationSeconds": 65
+      "id": "intermediate-2026-12-16",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/intermediate.m4a",
+      "durationSeconds": 54
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Optimizing Professional Workflow",
+      "cefrLevel": "B2",
+      "summaryJa": "プロフェッショナルな環境で生産性を維持するための、タスク管理と時間配分の戦略。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/prioritizing-tasks"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Maintaining high productivity requires a disciplined approach to managing your daily professional workload.",
+          "translationJa": "高い生産性を維持するには、日々の専門的な業務量を管理するための規律あるアプローチが必要です。",
+          "id": "advanced-2026-12-16-s01",
+          "startMs": 0,
+          "endMs": 5635,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "The most successful individuals often utilize the rule of three to organize their daily priorities.",
+          "translationJa": "最も成功している人々は、日々の優先事項を整理するために「3の法則」をよく活用します。",
+          "id": "advanced-2026-12-16-s02",
+          "startMs": 6035,
+          "endMs": 11341,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "This method forces you to identify the most impactful tasks before your day truly begins.",
+          "translationJa": "この方法は、一日が本格的に始まる前に、最も影響力のあるタスクを特定することを強制します。",
+          "id": "advanced-2026-12-16-s03",
+          "startMs": 11741,
+          "endMs": 16941,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Time blocking is another essential technique for protecting your most valuable hours for deep work.",
+          "translationJa": "タイムブロッキングは、深い仕事のために最も貴重な時間を保護するためのもう一つの不可欠なテクニックです。",
+          "id": "advanced-2026-12-16-s04",
+          "startMs": 17341,
+          "endMs": 22391,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "By allocating specific periods for complex projects, you minimize the negative impact of frequent interruptions.",
+          "translationJa": "複雑なプロジェクトのために特定の期間を割り当てることで、頻繁な中断による悪影響を最小限に抑えます。",
+          "id": "advanced-2026-12-16-s05",
+          "startMs": 22791,
+          "endMs": 29390,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "It is critical to distinguish between urgent tasks and those that truly move your objectives forward.",
+          "translationJa": "緊急のタスクと、目標を真に前進させるタスクを区別することが極めて重要です。",
+          "id": "advanced-2026-12-16-s06",
+          "startMs": 29790,
+          "endMs": 34930,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Many professionals mistakenly believe that staying busy is synonymous with being highly productive at work.",
+          "translationJa": "多くの専門家は、忙しくしていることが仕事で非常に生産的であることと同義であると誤解しています。",
+          "id": "advanced-2026-12-16-s07",
+          "startMs": 35330,
+          "endMs": 41093,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "True effectiveness comes from completing high-value assignments while delegating or deferring minor operational chores.",
+          "translationJa": "真の有効性は、価値の高い課題を完了し、小さな業務上の雑用を委任または延期することから生まれます。",
+          "id": "advanced-2026-12-16-s08",
+          "startMs": 41493,
+          "endMs": 47728,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Regularly auditing your schedule allows you to identify patterns that hinder your long-term creative output.",
+          "translationJa": "スケジュールを定期的に監査することで、長期的な創造的アウトプットを妨げるパターンを特定できます。",
+          "id": "advanced-2026-12-16-s09",
+          "startMs": 48128,
+          "endMs": 53778,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Establishing clear boundaries prevents mental fatigue and sustains your energy throughout the entire work week.",
+          "translationJa": "明確な境界線を設定することは、精神的な疲労を防ぎ、週を通してエネルギーを維持します。",
+          "id": "advanced-2026-12-16-s10",
+          "startMs": 54178,
+          "endMs": 59980,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Ultimately, mastering your time is the most significant investment you can make in your career.",
+          "translationJa": "結局のところ、時間をマスターすることは、キャリアにおいて行える最も重要な投資です。",
+          "id": "advanced-2026-12-16-s11",
+          "startMs": 60380,
+          "endMs": 65413,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/advanced-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "disciplined",
+          "meaningJa": "規律ある",
+          "exampleEn": "He is very disciplined with his time.",
+          "exampleJa": "彼は時間管理において非常に規律正しいです。"
+        },
+        {
+          "word": "impactful",
+          "meaningJa": "影響力のある",
+          "exampleEn": "Make an impactful presentation.",
+          "exampleJa": "影響力のあるプレゼンテーションを行いなさい。"
+        },
+        {
+          "word": "allocate",
+          "meaningJa": "割り当てる",
+          "exampleEn": "Allocate more time for research.",
+          "exampleJa": "調査により多くの時間を割り当てなさい。"
+        },
+        {
+          "word": "distinguish",
+          "meaningJa": "区別する",
+          "exampleEn": "It is hard to distinguish the two.",
+          "exampleJa": "その2つを区別するのは難しいです。"
+        },
+        {
+          "word": "synonymous",
+          "meaningJa": "同義の",
+          "exampleEn": "Success is not synonymous with wealth.",
+          "exampleJa": "成功は富と同義ではありません。"
+        }
+      ],
+      "id": "advanced-2026-12-16",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-16/advanced.m4a",
+      "durationSeconds": 63
     }
   ],
-  "topicCategory": "everyday_life"
+  "topicCategory": "work_productivity"
 }
