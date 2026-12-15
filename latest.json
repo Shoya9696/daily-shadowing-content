@@ -1,434 +1,434 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-13T15:01:14Z",
-  "lessonDate": "2026-12-14",
+  "generatedAtUtc": "2026-12-15T02:25:20Z",
+  "lessonDate": "2026-12-15",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "New Hospital Rules for Drinking Water",
+      "title": "Making Weekend Errands Easier",
       "cefrLevel": "A2",
-      "summaryJa": "NHSの新しいガイドラインにより、手術前の水分補給に関するルールが緩和されました。",
+      "summaryJa": "週末の用事を効率的に済ませるためのヒント。",
       "sourceUrls": [
-        "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/everyday_life/weekend-errands"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Hospitals in the UK are changing their rules for surgery patients today.",
-          "translationJa": "イギリスの病院は今日、手術を受ける患者のためのルールを変更しています。",
-          "id": "beginner-2026-12-14-s01",
+          "text": "Many people feel tired when they have many errands on the weekend.",
+          "translationJa": "週末に多くの用事があると、多くの人が疲れを感じます。",
+          "id": "beginner-2026-12-15-s01",
           "startMs": 0,
-          "endMs": 3990,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s01.m4a"
+          "endMs": 3371,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "In the past, people could not drink any water before their operation.",
-          "translationJa": "これまでは、手術前に水を飲むことはできませんでした。",
-          "id": "beginner-2026-12-14-s02",
-          "startMs": 4390,
-          "endMs": 8206,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s02.m4a"
+          "text": "You can save a lot of time by planning your route early.",
+          "translationJa": "ルートを早めに計画することで、多くの時間を節約できます。",
+          "id": "beginner-2026-12-15-s02",
+          "startMs": 3771,
+          "endMs": 6480,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Patients often felt very thirsty while waiting for their turn in hospital.",
-          "translationJa": "患者は病院で順番を待つ間、しばしば強い喉の渇きを感じていました。",
-          "id": "beginner-2026-12-14-s03",
-          "startMs": 8606,
-          "endMs": 12365,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s03.m4a"
+          "text": "First, write down all the things you need to do on Saturday.",
+          "translationJa": "まず、土曜日にやるべきことをすべて書き出しましょう。",
+          "id": "beginner-2026-12-15-s03",
+          "startMs": 6880,
+          "endMs": 10190,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Now, new medical guidelines say that this old rule is not necessary.",
-          "translationJa": "現在、新しい医療ガイドラインでは、この古いルールは必要ないとされています。",
-          "id": "beginner-2026-12-14-s04",
-          "startMs": 12765,
-          "endMs": 16766,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s04.m4a"
+          "text": "Try to group tasks that are located in the same local area.",
+          "translationJa": "同じ地域にある用事をまとめて行うようにしましょう。",
+          "id": "beginner-2026-12-15-s04",
+          "startMs": 10590,
+          "endMs": 13887,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Most patients can now drink small amounts of water before the surgery.",
-          "translationJa": "ほとんどの患者は、手術前に少量の水を飲むことができるようになりました。",
-          "id": "beginner-2026-12-14-s05",
-          "startMs": 17166,
-          "endMs": 20909,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s05.m4a"
+          "text": "This way you do not have to drive back and forth often.",
+          "translationJa": "そうすれば、何度もあちこちへ車で移動する必要がなくなります。",
+          "id": "beginner-2026-12-15-s05",
+          "startMs": 14287,
+          "endMs": 17095,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "You can sip water until it is time to go to surgery.",
-          "translationJa": "手術の時間になるまで水を少しずつ飲むことができます。",
-          "id": "beginner-2026-12-14-s06",
-          "startMs": 21309,
-          "endMs": 24146,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s06.m4a"
+          "text": "It is also helpful to go to the supermarket during quiet hours.",
+          "translationJa": "すいている時間帯にスーパーへ行くのも役立ちます。",
+          "id": "beginner-2026-12-15-s06",
+          "startMs": 17495,
+          "endMs": 21137,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "This change will make the whole experience much more comfortable for everyone.",
-          "translationJa": "この変更により、誰もがより快適に過ごせるようになるでしょう。",
-          "id": "beginner-2026-12-14-s07",
-          "startMs": 24546,
-          "endMs": 28375,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s07.m4a"
+          "text": "Checking your shopping list before you leave home is very important too.",
+          "translationJa": "家を出る前に買い物リストを確認することも非常に大切です。",
+          "id": "beginner-2026-12-15-s07",
+          "startMs": 21537,
+          "endMs": 25204,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Doctors believe that being hydrated helps patients recover better after the procedure.",
-          "translationJa": "医師たちは、水分補給が手術後の患者の回復を助けると信じています。",
-          "id": "beginner-2026-12-14-s08",
-          "startMs": 28775,
-          "endMs": 33449,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s08.m4a"
+          "text": "If you are organized, you will have more free time to relax.",
+          "translationJa": "計画的に行動すれば、リラックスする自由な時間が増えます。",
+          "id": "beginner-2026-12-15-s08",
+          "startMs": 25604,
+          "endMs": 28991,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "This is a very positive update for patients across the entire country.",
-          "translationJa": "これは国中の患者にとって非常に前向きなアップデートです。",
-          "id": "beginner-2026-12-14-s09",
-          "startMs": 33849,
-          "endMs": 37690,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner-s09.m4a"
+          "text": "Enjoy your weekend by finishing all your hard work on Saturday morning.",
+          "translationJa": "土曜日の午前中にすべての仕事を終えて、週末を楽しみましょう。",
+          "id": "beginner-2026-12-15-s09",
+          "startMs": 29391,
+          "endMs": 33056,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "surgery",
-          "meaningJa": "手術",
-          "exampleEn": "The surgery was successful.",
-          "exampleJa": "手術は成功しました。"
+          "word": "errands",
+          "meaningJa": "用事",
+          "exampleEn": "I have to run some errands this afternoon.",
+          "exampleJa": "今日の午後はいくつか用事を済ませなければなりません。"
         },
         {
-          "word": "guidelines",
-          "meaningJa": "指針、ガイドライン",
-          "exampleEn": "Follow the safety guidelines.",
-          "exampleJa": "安全ガイドラインに従ってください。"
+          "word": "route",
+          "meaningJa": "ルート、経路",
+          "exampleEn": "What is the best route to the store?",
+          "exampleJa": "店への一番いいルートは何ですか？"
         },
         {
-          "word": "thirsty",
-          "meaningJa": "喉が渇いた",
-          "exampleEn": "I am very thirsty.",
-          "exampleJa": "とても喉が渇いています。"
+          "word": "group",
+          "meaningJa": "まとめる",
+          "exampleEn": "Let's group these tasks by location.",
+          "exampleJa": "これらのタスクを場所ごとにまとめましょう。"
         },
         {
-          "word": "operation",
-          "meaningJa": "手術",
-          "exampleEn": "She needs an operation.",
-          "exampleJa": "彼女は手術が必要です。"
+          "word": "organized",
+          "meaningJa": "計画的な、整理された",
+          "exampleEn": "She is a very organized person.",
+          "exampleJa": "彼女はとても計画的な人です。"
         },
         {
-          "word": "hydrated",
-          "meaningJa": "水分が補給された",
-          "exampleEn": "Stay hydrated during exercise.",
-          "exampleJa": "運動中は水分を補給してください。"
+          "word": "relax",
+          "meaningJa": "リラックスする",
+          "exampleEn": "I want to relax this weekend.",
+          "exampleJa": "今週末はリラックスしたいです。"
         }
       ],
-      "id": "beginner-2026-12-14",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/beginner.m4a",
-      "durationSeconds": 36
+      "id": "beginner-2026-12-15",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/beginner.m4a",
+      "durationSeconds": 31
     },
     {
       "levelGroup": "intermediate",
-      "title": "NHS Updates Surgery Hydration Policy",
+      "title": "Mastering Your Weekend To-Do List",
       "cefrLevel": "B1",
-      "summaryJa": "NHSが手術前の絶飲食ルールを見直し、患者が直前まで水を飲めるように変更しました。",
+      "summaryJa": "週末の用事を効率よくこなすための計画術。",
       "sourceUrls": [
-        "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/everyday_life/weekend-errands"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "The National Health Service has officially updated its guidelines regarding fluid intake before surgery.",
-          "translationJa": "国民保健サービス（NHS）は、手術前の水分摂取に関するガイドラインを正式に更新しました。",
-          "id": "intermediate-2026-12-14-s01",
+          "text": "Most of us spend our precious weekends running many different errands around the town.",
+          "translationJa": "私たちのほとんどは、貴重な週末を街中で様々な用事を済ませることに費やしています。",
+          "id": "intermediate-2026-12-15-s01",
           "startMs": 0,
-          "endMs": 5422,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s01.m4a"
+          "endMs": 4149,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "For many years, patients were strictly told to stop drinking water hours before their procedures.",
-          "translationJa": "長年、患者は手術の数時間前から水を飲むことを厳しく制限されてきました。",
-          "id": "intermediate-2026-12-14-s02",
-          "startMs": 5822,
-          "endMs": 11257,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s02.m4a"
+          "text": "However, you can easily turn this stressful chore into a very efficient morning routine.",
+          "translationJa": "しかし、このストレスのたまる雑用を、とても効率的な朝のルーティンに簡単に変えることができます。",
+          "id": "intermediate-2026-12-15-s02",
+          "startMs": 4549,
+          "endMs": 9410,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "This long-standing rule was intended to reduce potential risks during the administration of anesthesia.",
-          "translationJa": "この長年のルールは、麻酔投与中の潜在的なリスクを減らすことを目的としていました。",
-          "id": "intermediate-2026-12-14-s03",
-          "startMs": 11657,
-          "endMs": 17008,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s03.m4a"
+          "text": "The secret to success is creating a logical plan before you leave your house.",
+          "translationJa": "成功の秘訣は、家を出る前に論理的な計画を立てることです。",
+          "id": "intermediate-2026-12-15-s03",
+          "startMs": 9810,
+          "endMs": 13886,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "However, medical experts now argue that this practice is outdated and causes unnecessary patient discomfort.",
-          "translationJa": "しかし、医療専門家は現在、この習慣は時代遅れであり、患者に不必要な不快感を与えていると主張しています。",
-          "id": "intermediate-2026-12-14-s04",
-          "startMs": 17408,
-          "endMs": 23848,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s04.m4a"
+          "text": "Start by listing every task you need to complete during your busy weekend trip.",
+          "translationJa": "忙しい週末の外出中に完了させる必要のあるすべてのタスクをリストアップすることから始めましょう。",
+          "id": "intermediate-2026-12-15-s04",
+          "startMs": 14286,
+          "endMs": 18398,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Under the new policy, most patients are encouraged to sip water right up to the surgery.",
-          "translationJa": "新しい方針の下では、ほとんどの患者が手術の直前まで水を飲むことが推奨されています。",
-          "id": "intermediate-2026-12-14-s05",
-          "startMs": 24248,
-          "endMs": 29004,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s05.m4a"
+          "text": "Next, categorize these items based on their physical location to minimize your total travel.",
+          "translationJa": "次に、移動距離を最小限にするために、物理的な場所に基づいてこれらの項目を分類します。",
+          "id": "intermediate-2026-12-15-s05",
+          "startMs": 18798,
+          "endMs": 24308,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Doctors believe that keeping patients hydrated can significantly improve their overall recovery process after surgery.",
-          "translationJa": "医師たちは、患者の水分を保つことが、手術後の全体的な回復過程を大幅に改善できると考えています。",
-          "id": "intermediate-2026-12-14-s06",
-          "startMs": 29404,
-          "endMs": 35959,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s06.m4a"
+          "text": "Try to visit the busiest stores first to avoid waiting in long lines later on.",
+          "translationJa": "後の長い行列を避けるために、最も混雑する店を先に訪れるようにしましょう。",
+          "id": "intermediate-2026-12-15-s06",
+          "startMs": 24708,
+          "endMs": 28992,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Staying hydrated helps the body handle the stress of operations much more effectively than before.",
-          "translationJa": "水分を補給しておくことは、体が手術のストレスに以前よりもずっと効果的に対処する助けとなります。",
-          "id": "intermediate-2026-12-14-s07",
-          "startMs": 36359,
-          "endMs": 41713,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s07.m4a"
+          "text": "If you combine errands like grocery shopping and picking up dry cleaning, you save time.",
+          "translationJa": "食料品の買い物やクリーニングの受け取りといった用事を組み合わせれば、時間を節約できます。",
+          "id": "intermediate-2026-12-15-s07",
+          "startMs": 29392,
+          "endMs": 34196,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "This change is expected to be implemented in hospitals across the United Kingdom very soon.",
-          "translationJa": "この変更は、イギリス中の病院でまもなく実施される予定です。",
-          "id": "intermediate-2026-12-14-s08",
-          "startMs": 42113,
-          "endMs": 47197,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s08.m4a"
+          "text": "Always keep a backup plan in case one of your favorite shops is surprisingly closed.",
+          "translationJa": "お気に入りの店が思いがけず閉まっている場合に備えて、常に予備の計画を持っていてください。",
+          "id": "intermediate-2026-12-15-s08",
+          "startMs": 34596,
+          "endMs": 39359,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "It represents a shift toward more patient-centered care within the national health system today.",
-          "translationJa": "これは、今日の国民保健システムにおいて、より患者中心のケアへと移行することを意味しています。",
-          "id": "intermediate-2026-12-14-s09",
-          "startMs": 47597,
-          "endMs": 52412,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s09.m4a"
+          "text": "Being flexible allows you to finish everything quickly without feeling any unnecessary mental pressure.",
+          "translationJa": "柔軟であることは、余計な精神的プレッシャーを感じることなくすべてを素早く終わらせる助けになります。",
+          "id": "intermediate-2026-12-15-s09",
+          "startMs": 39759,
+          "endMs": 45139,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Patients should always consult their surgical team for specific instructions before their scheduled hospital visit.",
-          "translationJa": "患者は病院に行く前に、必ず手術チームに具体的な指示を確認すべきです。",
-          "id": "intermediate-2026-12-14-s10",
-          "startMs": 52812,
-          "endMs": 58777,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s10.m4a"
+          "text": "Once your list is fully completed, you can finally enjoy the rest of the day.",
+          "translationJa": "リストがすべて完了すれば、ようやくその日の残りの時間を楽しむことができます。",
+          "id": "intermediate-2026-12-15-s10",
+          "startMs": 45539,
+          "endMs": 49744,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "These updates aim to balance patient safety with comfort during difficult medical experiences.",
-          "translationJa": "これらの更新は、困難な医療体験において、患者の安全性と快適さのバランスをとることを目的としています。",
-          "id": "intermediate-2026-12-14-s11",
-          "startMs": 59177,
-          "endMs": 64469,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate-s11.m4a"
+          "text": "Effective planning is truly the key to having a relaxing and productive weekend at home.",
+          "translationJa": "効果的な計画こそが、家でリラックスして生産的な週末を過ごすための鍵なのです。",
+          "id": "intermediate-2026-12-15-s11",
+          "startMs": 50144,
+          "endMs": 54645,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "officially",
-          "meaningJa": "公式に",
-          "exampleEn": "The news was officially announced.",
-          "exampleJa": "ニュースは公式に発表されました。"
+          "word": "precious",
+          "meaningJa": "貴重な",
+          "exampleEn": "Time is precious.",
+          "exampleJa": "時間は貴重です。"
         },
         {
-          "word": "anesthesia",
-          "meaningJa": "麻酔",
-          "exampleEn": "The patient was put under anesthesia.",
-          "exampleJa": "患者は麻酔をかけられました。"
+          "word": "chore",
+          "meaningJa": "雑用",
+          "exampleEn": "Doing the dishes is a daily chore.",
+          "exampleJa": "皿洗いは毎日の雑用です。"
         },
         {
-          "word": "outdated",
-          "meaningJa": "時代遅れの",
-          "exampleEn": "This information is outdated.",
-          "exampleJa": "この情報は時代遅れです。"
+          "word": "logical",
+          "meaningJa": "論理的な",
+          "exampleEn": "He gave a logical explanation.",
+          "exampleJa": "彼は論理的な説明をしました。"
         },
         {
-          "word": "implemented",
-          "meaningJa": "実行された、導入された",
-          "exampleEn": "The plan was implemented.",
-          "exampleJa": "計画が実行されました。"
+          "word": "categorize",
+          "meaningJa": "分類する",
+          "exampleEn": "Categorize these books by genre.",
+          "exampleJa": "これらの本をジャンルごとに分類してください。"
         },
         {
-          "word": "consult",
-          "meaningJa": "相談する、確認する",
-          "exampleEn": "Consult your doctor for advice.",
-          "exampleJa": "医師にアドバイスを求めてください。"
+          "word": "flexible",
+          "meaningJa": "柔軟な",
+          "exampleEn": "Please be flexible with your schedule.",
+          "exampleJa": "スケジュールには柔軟に対応してください。"
         }
       ],
-      "id": "intermediate-2026-12-14",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/intermediate.m4a",
-      "durationSeconds": 63
+      "id": "intermediate-2026-12-15",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/intermediate.m4a",
+      "durationSeconds": 53
     },
     {
       "levelGroup": "advanced",
-      "title": "New NHS Guidelines Update Surgery Hydration Rules",
+      "title": "Mastering the Art of Weekend Errands",
       "cefrLevel": "B2",
-      "summaryJa": "NHSは、手術前の水分摂取に関する古い制限を緩和し、患者が手術直前まで少量の水を飲めるようにする新しいガイドラインを発表しました。",
+      "summaryJa": "週末の用事を効率的にこなすための、タスクのグループ化やルート計画のコツについてのレッスンです。",
       "sourceUrls": [
-        "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/everyday_life/weekend-errands"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "The National Health Service has officially updated its long-standing guidelines regarding patient hydration before surgery.",
-          "translationJa": "国民保健サービス（NHS）は、手術前の患者の水分補給に関する長年のガイドラインを正式に更新しました。",
-          "id": "advanced-2026-12-14-s01",
+          "text": "Many people find that weekend errands consume far too much of their precious free time.",
+          "translationJa": "多くの人は、週末の用事が貴重な自由時間をあまりにも多く消費してしまうと感じています。",
+          "id": "advanced-2026-12-15-s01",
           "startMs": 0,
-          "endMs": 6444,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s01.m4a"
+          "endMs": 4706,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Previously, patients were strictly required to stop consuming all fluids at least two hours before operations.",
-          "translationJa": "以前は、患者は手術の少なくとも2時間前までにすべての水分の摂取を中止することが厳格に求められていました。",
-          "id": "advanced-2026-12-14-s02",
-          "startMs": 6844,
-          "endMs": 13262,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s02.m4a"
+          "text": "The secret to reclaiming your Saturday is to approach your to-do list with a strategy.",
+          "translationJa": "土曜日を取り戻すための秘訣は、やるべきことリストに対して戦略的に取り組むことです。",
+          "id": "advanced-2026-12-15-s02",
+          "startMs": 5106,
+          "endMs": 9391,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Medical experts now suggest that such rigid restrictions are often unnecessary for the majority of patients.",
-          "translationJa": "現在、医療専門家は、そのような厳しい制限は大多数の患者にとって不必要である場合が多いと示唆しています。",
-          "id": "advanced-2026-12-14-s03",
-          "startMs": 13662,
-          "endMs": 19796,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s03.m4a"
+          "text": "Start by grouping similar tasks together based on their physical locations around your local neighborhood.",
+          "translationJa": "まずは、近所の物理的な場所に基づいて、似たようなタスクをグループ化することから始めましょう。",
+          "id": "advanced-2026-12-15-s03",
+          "startMs": 9791,
+          "endMs": 15424,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Under the new protocol, individuals can safely drink clear water until they are called for surgery.",
-          "translationJa": "新しい手順の下では、個人は手術に呼ばれるまで安全に透明な水を飲むことができます。",
-          "id": "advanced-2026-12-14-s04",
-          "startMs": 20196,
-          "endMs": 25614,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s04.m4a"
+          "text": "This simple method prevents you from driving back and forth unnecessarily across the entire city.",
+          "translationJa": "この単純な方法は、街中を不必要に行ったり来たりすることを防いでくれます。",
+          "id": "advanced-2026-12-15-s04",
+          "startMs": 15824,
+          "endMs": 21082,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "This significant shift aims to improve overall patient comfort and reduce anxiety during the pre-operative period.",
-          "translationJa": "この大きな転換は、手術前の期間における患者の全体的な快適さを向上させ、不安を軽減することを目的としています。",
-          "id": "advanced-2026-12-14-s05",
-          "startMs": 26014,
-          "endMs": 32259,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s05.m4a"
+          "text": "You should also aim to complete your most demanding chores early on a Saturday morning.",
+          "translationJa": "また、最も大変な雑用は土曜日の早い時間に終わらせることを目指すべきです。",
+          "id": "advanced-2026-12-15-s05",
+          "startMs": 21482,
+          "endMs": 25886,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Dehydration can often leave patients feeling unwell and may even complicate their recovery process after anesthesia.",
-          "translationJa": "脱水症状は患者の体調を崩しやすく、麻酔後の回復過程を複雑にする可能性さえあります。",
-          "id": "advanced-2026-12-14-s06",
-          "startMs": 32659,
-          "endMs": 39050,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s06.m4a"
+          "text": "By tackling the hardest items first, you maintain higher energy levels throughout the entire afternoon.",
+          "translationJa": "一番大変な項目から先に取り組むことで、午後中ずっと高いエネルギーレベルを維持できます。",
+          "id": "advanced-2026-12-15-s06",
+          "startMs": 26286,
+          "endMs": 31898,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Hospital staff believe that allowing sips of water will make the surgical experience much more manageable.",
-          "translationJa": "病院スタッフは、少量の水分摂取を許可することで、手術の体験がより管理しやすくなると考えています。",
-          "id": "advanced-2026-12-14-s07",
-          "startMs": 39450,
-          "endMs": 44868,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s07.m4a"
+          "text": "Another effective technique involves batching errands that require similar tools or specific clothing items.",
+          "translationJa": "もう一つの効果的なテクニックは、似た道具や特定の服装を必要とする用事をまとめて行うことです。",
+          "id": "advanced-2026-12-15-s07",
+          "startMs": 32298,
+          "endMs": 38169,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "These updated rules are based on extensive clinical research regarding the safety of clear fluid intake.",
-          "translationJa": "これらの更新された規則は、透明な水分の摂取の安全性に関する広範な臨床研究に基づいています。",
-          "id": "advanced-2026-12-14-s08",
-          "startMs": 45268,
-          "endMs": 50885,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s08.m4a"
+          "text": "Preparing your shopping lists in advance significantly reduces the time spent wandering inside busy stores.",
+          "translationJa": "買い物リストを事前に準備しておけば、混雑した店内で迷う時間を大幅に削減できます。",
+          "id": "advanced-2026-12-15-s08",
+          "startMs": 38569,
+          "endMs": 44535,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "However, patients should still consult with their surgical team to ensure they follow specific individual requirements.",
-          "translationJa": "しかし、患者は特定の個別の要件に従っていることを確認するために、依然として手術チームに相談する必要があります。",
-          "id": "advanced-2026-12-14-s09",
-          "startMs": 51285,
-          "endMs": 57818,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s09.m4a"
+          "text": "Do not forget to schedule short breaks to ensure you remain focused and avoid burnout.",
+          "translationJa": "集中力を維持し、燃え尽きないようにするために、短い休憩時間をスケジュールに入れることを忘れないでください。",
+          "id": "advanced-2026-12-15-s09",
+          "startMs": 44935,
+          "endMs": 49443,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "The healthcare community welcomes this sensible modernization of standard practices to enhance daily clinical surgical care.",
-          "translationJa": "医療コミュニティは、日常的な外科診療を向上させるための、標準的な慣行のこの賢明な近代化を歓迎しています。",
-          "id": "advanced-2026-12-14-s10",
-          "startMs": 58218,
-          "endMs": 65057,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s10.m4a"
+          "text": "Maintaining a flexible mindset is equally important when unexpected delays occur during your busy day.",
+          "translationJa": "忙しい一日の間に予期せぬ遅延が発生したときは、柔軟な心構えを保つことも同様に重要です。",
+          "id": "advanced-2026-12-15-s10",
+          "startMs": 49843,
+          "endMs": 55455,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Implementing these changes across hospitals will take time but promises better outcomes for future surgical patients.",
-          "translationJa": "病院全体でこれらの変更を実施するには時間がかかりますが、将来の手術患者にとってより良い結果が約束されます。",
-          "id": "advanced-2026-12-14-s11",
-          "startMs": 65457,
-          "endMs": 71909,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s11.m4a"
+          "text": "With a well-structured plan, you can finish chores efficiently and enjoy a relaxing weekend evening.",
+          "translationJa": "よく構成された計画があれば、用事を効率的に終わらせて、リラックスした週末の夜を楽しめます。",
+          "id": "advanced-2026-12-15-s11",
+          "startMs": 55855,
+          "endMs": 61151,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s11.m4a"
         },
         {
           "index": 11,
-          "text": "Clear communication between doctors and patients remains vital for successfully adopting these new medical safety standards.",
-          "translationJa": "医師と患者間の明確なコミュニケーションは、これらの新しい医療安全基準を導入するために不可欠なままです。",
-          "id": "advanced-2026-12-14-s12",
-          "startMs": 72309,
-          "endMs": 79099,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced-s12.m4a"
+          "text": "Consistency in your routine will eventually transform how you manage your limited personal leisure time.",
+          "translationJa": "日課に一貫性を持たせることで、限られた個人の余暇時間を管理する方法が最終的に変わるでしょう。",
+          "id": "advanced-2026-12-15-s12",
+          "startMs": 61551,
+          "endMs": 67193,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "Hydration",
-          "meaningJa": "水分補給",
-          "exampleEn": "Proper hydration is essential for a quick recovery.",
-          "exampleJa": "早い回復には適切な水分補給が不可欠です。"
+          "word": "errands",
+          "meaningJa": "用事、使い走り",
+          "exampleEn": "I have a few errands to run before I head home.",
+          "exampleJa": "家に帰る前にいくつか用事を済ませなければなりません。"
         },
         {
-          "word": "Protocol",
-          "meaningJa": "手順、議定書",
-          "exampleEn": "The hospital changed its protocol for patient care.",
-          "exampleJa": "病院は患者ケアの手順を変更しました。"
+          "word": "reclaiming",
+          "meaningJa": "取り戻すこと",
+          "exampleEn": "She is reclaiming her time by simplifying her schedule.",
+          "exampleJa": "彼女はスケジュールを簡素化することで時間を取り戻しています。"
         },
         {
-          "word": "Pre-operative",
-          "meaningJa": "手術前の",
-          "exampleEn": "Patients receive pre-operative instructions from their doctors.",
-          "exampleJa": "患者は医師から手術前の指示を受け取ります。"
+          "word": "batching",
+          "meaningJa": "一括処理すること",
+          "exampleEn": "Batching emails helps me stay productive at work.",
+          "exampleJa": "メールを一括処理することは、仕事の生産性を高めるのに役立ちます。"
         },
         {
-          "word": "Anesthesia",
-          "meaningJa": "麻酔",
-          "exampleEn": "The patient was put under general anesthesia.",
-          "exampleJa": "患者は全身麻酔をかけられました。"
+          "word": "burnout",
+          "meaningJa": "燃え尽き、極度の疲労",
+          "exampleEn": "Taking regular breaks is essential to avoid burnout.",
+          "exampleJa": "燃え尽きを防ぐには、定期的な休憩が不可欠です。"
         },
         {
-          "word": "Modernization",
-          "meaningJa": "現代化",
-          "exampleEn": "The city underwent a rapid modernization process.",
-          "exampleJa": "その都市は急速な現代化の過程を経ました。"
+          "word": "leisure",
+          "meaningJa": "余暇",
+          "exampleEn": "He enjoys reading during his leisure time.",
+          "exampleJa": "彼は余暇に読書を楽しんでいます。"
         }
       ],
-      "id": "advanced-2026-12-14",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-14/advanced.m4a",
-      "durationSeconds": 77
+      "id": "advanced-2026-12-15",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-15/advanced.m4a",
+      "durationSeconds": 65
     }
   ],
-  "topicCategory": "news"
+  "topicCategory": "everyday_life"
 }

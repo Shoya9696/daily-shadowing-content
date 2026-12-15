@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-13T15:01:14Z",
-  "latestLessonDate": "2026-12-14",
+  "generatedAtUtc": "2026-12-15T02:25:20Z",
+  "latestLessonDate": "2026-12-15",
   "days": [
+    {
+      "lessonDate": "2026-12-15",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-15.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Making Weekend Errands Easier",
+          "durationSeconds": 31,
+          "summaryJa": "週末の用事を効率的に済ませるためのヒント。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Mastering Your Weekend To-Do List",
+          "durationSeconds": 53,
+          "summaryJa": "週末の用事を効率よくこなすための計画術。"
+        },
+        {
+          "level": "advanced",
+          "title": "Mastering the Art of Weekend Errands",
+          "durationSeconds": 65,
+          "summaryJa": "週末の用事を効率的にこなすための、タスクのグループ化やルート計画のコツについてのレッスンです。"
+        }
+      ],
+      "topicCategory": "everyday_life"
+    },
     {
       "lessonDate": "2026-12-14",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-14.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -756,32 +782,6 @@
         }
       ],
       "topicCategory": "news"
-    },
-    {
-      "lessonDate": "2026-11-14",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-14.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Giving Friendly Feedback",
-          "durationSeconds": 32,
-          "summaryJa": "相手を尊重しながら、優しく建設的なアドバイスを伝える方法についてのレッスンです。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Giving Friendly Feedback",
-          "durationSeconds": 57,
-          "summaryJa": "相手との関係を大切にしながら、建設的なフィードバックを伝えるための実践的なテクニック。"
-        },
-        {
-          "level": "advanced",
-          "title": "The Art of Constructive Feedback",
-          "durationSeconds": 64,
-          "summaryJa": "建設的なフィードバックを優しく伝えるための実践的なテクニックと心構えについて学びます。"
-        }
-      ],
-      "topicCategory": "communication_relationships"
     }
   ]
 }
