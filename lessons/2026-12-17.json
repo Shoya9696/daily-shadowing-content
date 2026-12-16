@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2026-12-16T22:41:26Z",
+  "lessonDate": "2026-12-17",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Exploring a Local Market",
+      "cefrLevel": "A2",
+      "summaryJa": "地元の市場を訪れて、食べ物を見たり買い物をしたりする際の会話を学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/visiting-local-market"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Visiting a local market is a great way to see the city.",
+          "translationJa": "地元の市場を訪れることは、街を知るための素晴らしい方法です。",
+          "id": "beginner-2026-12-17-s01",
+          "startMs": 0,
+          "endMs": 2860,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "There are many colorful stalls selling fresh fruit and tasty snacks.",
+          "translationJa": "新鮮な果物や美味しい軽食を売る色とりどりの屋台がたくさんあります。",
+          "id": "beginner-2026-12-17-s02",
+          "startMs": 3260,
+          "endMs": 6974,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "I like to walk around and look at all the interesting items.",
+          "translationJa": "私は歩き回って、興味深い商品をすべて見るのが好きです。",
+          "id": "beginner-2026-12-17-s03",
+          "startMs": 7374,
+          "endMs": 10389,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "The vendors are very friendly and often offer free samples to try.",
+          "translationJa": "売り手はとてもフレンドリーで、よく無料の試食を勧めてくれます。",
+          "id": "beginner-2026-12-17-s04",
+          "startMs": 10789,
+          "endMs": 14365,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "I always ask them about the best food to buy today.",
+          "translationJa": "私はいつも今日買うべき一番のおすすめの食べ物について尋ねます。",
+          "id": "beginner-2026-12-17-s05",
+          "startMs": 14765,
+          "endMs": 17582,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Sometimes I compare the prices before I decide what to buy.",
+          "translationJa": "何を買うか決める前に、時々値段を比較します。",
+          "id": "beginner-2026-12-17-s06",
+          "startMs": 17982,
+          "endMs": 21526,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "It is fun to talk with the people who work at stalls.",
+          "translationJa": "屋台で働く人々と話すのはとても楽しいです。",
+          "id": "beginner-2026-12-17-s07",
+          "startMs": 21926,
+          "endMs": 24616,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "I usually bring a small bag to carry my fresh food home.",
+          "translationJa": "私はいつも新鮮な食べ物を家に持ち帰るために小さな袋を持って行きます。",
+          "id": "beginner-2026-12-17-s08",
+          "startMs": 25016,
+          "endMs": 28216,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Going to the market makes me feel like a real local person.",
+          "translationJa": "市場に行くと、まるで本当の地元住民になったような気分になります。",
+          "id": "beginner-2026-12-17-s09",
+          "startMs": 28616,
+          "endMs": 31778,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s09.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "stall",
+          "meaningJa": "屋台、露店",
+          "exampleEn": "The market has many food stalls.",
+          "exampleJa": "その市場には多くの屋台があります。"
+        },
+        {
+          "word": "vendor",
+          "meaningJa": "売り手、行商人",
+          "exampleEn": "The vendor was very kind to us.",
+          "exampleJa": "その売り手は私たちにとても親切でした。"
+        },
+        {
+          "word": "sample",
+          "meaningJa": "試供品、試食",
+          "exampleEn": "Would you like a small sample?",
+          "exampleJa": "少し試食してみますか？"
+        },
+        {
+          "word": "compare",
+          "meaningJa": "比較する",
+          "exampleEn": "Let us compare the prices here.",
+          "exampleJa": "ここの値段を比較してみましょう。"
+        },
+        {
+          "word": "local",
+          "meaningJa": "地元の",
+          "exampleEn": "I want to eat local food.",
+          "exampleJa": "地元の食べ物を食べたいです。"
+        }
+      ],
+      "id": "beginner-2026-12-17",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner.m4a",
+      "durationSeconds": 30
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "Enjoying the Market Experience",
+      "cefrLevel": "B1",
+      "summaryJa": "市場で新鮮な食材を選び、売り手とコミュニケーションを取るためのコツを紹介します。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/visiting-local-market"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Visiting a local market provides a unique look into the culture of a new city.",
+          "translationJa": "地元の市場を訪れると、新しい街の文化をユニークな視点で見ることができます。",
+          "id": "intermediate-2026-12-17-s01",
+          "startMs": 0,
+          "endMs": 4091,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "The atmosphere is always lively with people chatting and vendors calling out their daily deals.",
+          "translationJa": "人々が談笑し、売り手が日替わりのお得情報を呼びかける活気ある雰囲気がいつも漂っています。",
+          "id": "intermediate-2026-12-17-s02",
+          "startMs": 4491,
+          "endMs": 9203,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "You can find a wide variety of fresh vegetables and handmade crafts at these places.",
+          "translationJa": "こうした場所では、多種多様な新鮮な野菜や手作りの工芸品を見つけることができます。",
+          "id": "intermediate-2026-12-17-s03",
+          "startMs": 9603,
+          "endMs": 14193,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "It is a good idea to arrive early in the morning to get the freshest produce.",
+          "translationJa": "最も新鮮な農産物を手に入れるために、朝早く到着するのが良いでしょう。",
+          "id": "intermediate-2026-12-17-s04",
+          "startMs": 14593,
+          "endMs": 18479,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "When you see something you like, do not be afraid to ask about the ingredients.",
+          "translationJa": "気に入ったものを見つけたら、材料について気軽に質問してみてください。",
+          "id": "intermediate-2026-12-17-s05",
+          "startMs": 18879,
+          "endMs": 23235,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Most vendors are happy to share traditional recipes or suggest how to prepare their food.",
+          "translationJa": "多くの売り手は、伝統的なレシピを教えてくれたり、食べ物の調理法を提案したりしてくれます。",
+          "id": "intermediate-2026-12-17-s06",
+          "startMs": 23635,
+          "endMs": 28388,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "I often enjoy comparing prices at different stalls to find the best quality items.",
+          "translationJa": "私は最高品質の品物を見つけるために、さまざまな屋台の価格を比較することをよく楽しんでいます。",
+          "id": "intermediate-2026-12-17-s07",
+          "startMs": 28788,
+          "endMs": 33486,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Remember to carry some cash because many small stalls do not accept credit cards yet.",
+          "translationJa": "多くの小さな屋台はまだクレジットカードに対応していないため、現金を持っていくことを忘れないでください。",
+          "id": "intermediate-2026-12-17-s08",
+          "startMs": 33886,
+          "endMs": 38735,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Learning a few words in the local language can make your shopping experience much better.",
+          "translationJa": "現地の言葉をいくつか覚えると、買い物の体験がずっと良くなるはずです。",
+          "id": "intermediate-2026-12-17-s09",
+          "startMs": 39135,
+          "endMs": 43551,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "By the time I leave, my bag is usually full of delicious treats to enjoy.",
+          "translationJa": "帰る頃には、私のバッグはいつも美味しい戦利品でいっぱいになっています。",
+          "id": "intermediate-2026-12-17-s10",
+          "startMs": 43951,
+          "endMs": 48239,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Exploring these markets is truly one of the best parts of traveling abroad today.",
+          "translationJa": "こうした市場を探索することは、海外旅行の最も素晴らしい醍醐味の一つです。",
+          "id": "intermediate-2026-12-17-s11",
+          "startMs": 48639,
+          "endMs": 53024,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "atmosphere",
+          "meaningJa": "雰囲気",
+          "exampleEn": "The market has a friendly atmosphere.",
+          "exampleJa": "その市場は親しみやすい雰囲気です。"
+        },
+        {
+          "word": "produce",
+          "meaningJa": "農産物",
+          "exampleEn": "They sell fresh local produce.",
+          "exampleJa": "彼らは新鮮な地元の農産物を売っています。"
+        },
+        {
+          "word": "ingredient",
+          "meaningJa": "材料、成分",
+          "exampleEn": "The ingredients are very fresh.",
+          "exampleJa": "材料がとても新鮮です。"
+        },
+        {
+          "word": "recipe",
+          "meaningJa": "レシピ、調理法",
+          "exampleEn": "She shared her secret recipe.",
+          "exampleJa": "彼女は秘密のレシピを教えてくれました。"
+        },
+        {
+          "word": "treat",
+          "meaningJa": "ごちそう、楽しみ",
+          "exampleEn": "I bought some sweet treats.",
+          "exampleJa": "甘いごちそうをいくつか買いました。"
+        }
+      ],
+      "id": "intermediate-2026-12-17",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate.m4a",
+      "durationSeconds": 51
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "The Art of Navigating Local Markets",
+      "cefrLevel": "B2",
+      "summaryJa": "市場での買い物をより充実させるための、戦略的なアプローチと文化的な心構えについて解説します。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/visiting-local-market"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Navigating a vibrant local market is an essential experience for any curious international traveler.",
+          "translationJa": "活気ある地元の市場を歩き回ることは、好奇心旺盛な旅行者にとって不可欠な体験です。",
+          "id": "advanced-2026-12-17-s01",
+          "startMs": 0,
+          "endMs": 5545,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Beyond just buying groceries, these spaces serve as the heartbeat of the surrounding community.",
+          "translationJa": "単に食料品を買うだけでなく、こうした場所は周辺地域の鼓動としての役割を果たしています。",
+          "id": "advanced-2026-12-17-s02",
+          "startMs": 5945,
+          "endMs": 11034,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Visitors should observe the local shoppers to understand the proper etiquette for selecting items.",
+          "translationJa": "訪問者は、品物を選ぶ際の適切なエチケットを理解するために地元の買い物客を観察すべきです。",
+          "id": "advanced-2026-12-17-s03",
+          "startMs": 11434,
+          "endMs": 16303,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Engaging with vendors can turn a simple transaction into a memorable cultural exchange opportunity.",
+          "translationJa": "売り手と交流することで、単純な取引が思い出に残る文化交流の機会に変わります。",
+          "id": "advanced-2026-12-17-s04",
+          "startMs": 16703,
+          "endMs": 22261,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Many experienced travelers prefer to seek out seasonal goods that are unique to the region.",
+          "translationJa": "多くの経験豊富な旅行者は、その地域特有の季節の品物を探すことを好みます。",
+          "id": "advanced-2026-12-17-s05",
+          "startMs": 22661,
+          "endMs": 27460,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Asking about the origin of a product often reveals fascinating stories about local farming practices.",
+          "translationJa": "製品の産地について尋ねると、地元の農業慣行に関する興味深い話が聞けることがよくあります。",
+          "id": "advanced-2026-12-17-s06",
+          "startMs": 27860,
+          "endMs": 33615,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "It is also wise to remain flexible with your plans when exploring these busy environments.",
+          "translationJa": "こうした混雑した環境を探索する際は、計画を柔軟にしておくことも賢明なことです。",
+          "id": "advanced-2026-12-17-s07",
+          "startMs": 34015,
+          "endMs": 39051,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "You might discover hidden gems or rare spices that you cannot find anywhere else.",
+          "translationJa": "他では見つけられないような隠れた名品や珍しいスパイスを発見できるかもしれません。",
+          "id": "advanced-2026-12-17-s08",
+          "startMs": 39451,
+          "endMs": 43716,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Always keep a reusable bag handy to minimize waste while you enjoy your shopping trip.",
+          "translationJa": "買い物を楽しむ間、ゴミを最小限に抑えるために再利用可能なバッグを常に手元に置いておきましょう。",
+          "id": "advanced-2026-12-17-s09",
+          "startMs": 44116,
+          "endMs": 48797,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Ultimately, the goal is to appreciate the authentic lifestyle of the people living there.",
+          "translationJa": "結局のところ、目的はそこに住む人々の本物のライフスタイルを尊重することにあります。",
+          "id": "advanced-2026-12-17-s10",
+          "startMs": 49197,
+          "endMs": 54033,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Take your time to soak in the sights, smells, and sounds of the market.",
+          "translationJa": "市場の光景、香り、そして音をじっくりと楽しむ時間を取ってください。",
+          "id": "advanced-2026-12-17-s11",
+          "startMs": 54433,
+          "endMs": 58531,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "vibrant",
+          "meaningJa": "活気のある",
+          "exampleEn": "The market is vibrant and loud.",
+          "exampleJa": "市場は活気に満ちていて賑やかです。"
+        },
+        {
+          "word": "etiquette",
+          "meaningJa": "エチケット、作法",
+          "exampleEn": "Learn the market etiquette.",
+          "exampleJa": "市場での作法を学びましょう。"
+        },
+        {
+          "word": "transaction",
+          "meaningJa": "取引",
+          "exampleEn": "The transaction was quick.",
+          "exampleJa": "取引はすぐ終わりました。"
+        },
+        {
+          "word": "flexible",
+          "meaningJa": "柔軟な",
+          "exampleEn": "Try to be flexible with your time.",
+          "exampleJa": "時間には柔軟に対応するようにしてください。"
+        },
+        {
+          "word": "authentic",
+          "meaningJa": "本物の、本格的な",
+          "exampleEn": "This is authentic local food.",
+          "exampleJa": "これは本格的な地元の食べ物です。"
+        }
+      ],
+      "id": "advanced-2026-12-17",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced.m4a",
+      "durationSeconds": 57
+    }
+  ],
+  "topicCategory": "travel_culture"
+}
