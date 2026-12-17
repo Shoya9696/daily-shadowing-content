@@ -1,425 +1,434 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-16T22:41:26Z",
-  "lessonDate": "2026-12-17",
+  "generatedAtUtc": "2026-12-17T15:06:45Z",
+  "lessonDate": "2026-12-18",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Exploring a Local Market",
+      "title": "Organizing Your Digital Study Space",
       "cefrLevel": "A2",
-      "summaryJa": "地元の市場を訪れて、食べ物を見たり買い物をしたりする際の会話を学びます。",
+      "summaryJa": "デジタル学習ツールを活用して、日々の勉強を整理する方法について学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/visiting-local-market"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/online-learning-tools"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Visiting a local market is a great way to see the city.",
-          "translationJa": "地元の市場を訪れることは、街を知るための素晴らしい方法です。",
-          "id": "beginner-2026-12-17-s01",
+          "text": "Learning new things online is very popular for many students today.",
+          "translationJa": "今日、多くの学生にとってオンラインで新しいことを学ぶことはとても人気があります。",
+          "id": "beginner-2026-12-18-s01",
           "startMs": 0,
-          "endMs": 2860,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s01.m4a"
+          "endMs": 3743,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "There are many colorful stalls selling fresh fruit and tasty snacks.",
-          "translationJa": "新鮮な果物や美味しい軽食を売る色とりどりの屋台がたくさんあります。",
-          "id": "beginner-2026-12-17-s02",
-          "startMs": 3260,
-          "endMs": 6974,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s02.m4a"
+          "text": "You can use many different apps to keep your notes organized well.",
+          "translationJa": "ノートをうまく整理するために、たくさんの異なるアプリを使うことができます。",
+          "id": "beginner-2026-12-18-s02",
+          "startMs": 4143,
+          "endMs": 7479,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "I like to walk around and look at all the interesting items.",
-          "translationJa": "私は歩き回って、興味深い商品をすべて見るのが好きです。",
-          "id": "beginner-2026-12-17-s03",
-          "startMs": 7374,
-          "endMs": 10389,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s03.m4a"
+          "text": "First, you should choose one main app for all your daily tasks.",
+          "translationJa": "まず、毎日のすべてのタスクのためにメインのアプリを一つ選ぶべきです。",
+          "id": "beginner-2026-12-18-s03",
+          "startMs": 7879,
+          "endMs": 11468,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "The vendors are very friendly and often offer free samples to try.",
-          "translationJa": "売り手はとてもフレンドリーで、よく無料の試食を勧めてくれます。",
-          "id": "beginner-2026-12-17-s04",
-          "startMs": 10789,
-          "endMs": 14365,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s04.m4a"
+          "text": "It helps to set a small reminder for your study time every day.",
+          "translationJa": "毎日、勉強時間のために小さなリマインダーを設定すると役立ちます。",
+          "id": "beginner-2026-12-18-s04",
+          "startMs": 11868,
+          "endMs": 15232,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "I always ask them about the best food to buy today.",
-          "translationJa": "私はいつも今日買うべき一番のおすすめの食べ物について尋ねます。",
-          "id": "beginner-2026-12-17-s05",
-          "startMs": 14765,
-          "endMs": 17582,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s05.m4a"
+          "text": "Digital notes are great because you can search for them very quickly.",
+          "translationJa": "デジタルノートは素早く検索できるので素晴らしいです。",
+          "id": "beginner-2026-12-18-s05",
+          "startMs": 15632,
+          "endMs": 18970,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Sometimes I compare the prices before I decide what to buy.",
-          "translationJa": "何を買うか決める前に、時々値段を比較します。",
-          "id": "beginner-2026-12-17-s06",
-          "startMs": 17982,
-          "endMs": 21526,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s06.m4a"
+          "text": "Do not forget to clean your digital desktop at the end of weeks.",
+          "translationJa": "週末の終わりにデジタルデスクトップを整理することを忘れないでください。",
+          "id": "beginner-2026-12-18-s06",
+          "startMs": 19370,
+          "endMs": 22787,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "It is fun to talk with the people who work at stalls.",
-          "translationJa": "屋台で働く人々と話すのはとても楽しいです。",
-          "id": "beginner-2026-12-17-s07",
-          "startMs": 21926,
-          "endMs": 24616,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s07.m4a"
+          "text": "This simple habit makes your learning journey much easier and more fun.",
+          "translationJa": "この単純な習慣が、あなたの学習の旅をずっと簡単で楽しいものにします。",
+          "id": "beginner-2026-12-18-s07",
+          "startMs": 23187,
+          "endMs": 26703,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "I usually bring a small bag to carry my fresh food home.",
-          "translationJa": "私はいつも新鮮な食べ物を家に持ち帰るために小さな袋を持って行きます。",
-          "id": "beginner-2026-12-17-s08",
-          "startMs": 25016,
-          "endMs": 28216,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s08.m4a"
+          "text": "Try to find the best tools that work for your specific needs.",
+          "translationJa": "あなたの特定のニーズに合う最高のツールを見つけるようにしてください。",
+          "id": "beginner-2026-12-18-s08",
+          "startMs": 27103,
+          "endMs": 30342,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Going to the market makes me feel like a real local person.",
-          "translationJa": "市場に行くと、まるで本当の地元住民になったような気分になります。",
-          "id": "beginner-2026-12-17-s09",
-          "startMs": 28616,
-          "endMs": 31778,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner-s09.m4a"
+          "text": "You will surely see big improvements in your progress very soon now.",
+          "translationJa": "今すぐに、あなたの進歩に大きな改善が見られるはずです。",
+          "id": "beginner-2026-12-18-s09",
+          "startMs": 30742,
+          "endMs": 34299,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "stall",
-          "meaningJa": "屋台、露店",
-          "exampleEn": "The market has many food stalls.",
-          "exampleJa": "その市場には多くの屋台があります。"
+          "word": "organized",
+          "meaningJa": "整理された",
+          "exampleEn": "My desk is very organized.",
+          "exampleJa": "私の机はとても整理されています。"
         },
         {
-          "word": "vendor",
-          "meaningJa": "売り手、行商人",
-          "exampleEn": "The vendor was very kind to us.",
-          "exampleJa": "その売り手は私たちにとても親切でした。"
+          "word": "reminder",
+          "meaningJa": "リマインダー、思い出させるもの",
+          "exampleEn": "I set a reminder on my phone.",
+          "exampleJa": "スマホにリマインダーを設定しました。"
         },
         {
-          "word": "sample",
-          "meaningJa": "試供品、試食",
-          "exampleEn": "Would you like a small sample?",
-          "exampleJa": "少し試食してみますか？"
+          "word": "habit",
+          "meaningJa": "習慣",
+          "exampleEn": "Reading is a good habit.",
+          "exampleJa": "読書は良い習慣です。"
         },
         {
-          "word": "compare",
-          "meaningJa": "比較する",
-          "exampleEn": "Let us compare the prices here.",
-          "exampleJa": "ここの値段を比較してみましょう。"
+          "word": "progress",
+          "meaningJa": "進歩、向上",
+          "exampleEn": "I made good progress today.",
+          "exampleJa": "今日は良い進歩がありました。"
         },
         {
-          "word": "local",
-          "meaningJa": "地元の",
-          "exampleEn": "I want to eat local food.",
-          "exampleJa": "地元の食べ物を食べたいです。"
+          "word": "digital",
+          "meaningJa": "デジタルの",
+          "exampleEn": "I prefer digital books.",
+          "exampleJa": "私はデジタル書籍の方が好きです。"
         }
       ],
-      "id": "beginner-2026-12-17",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/beginner.m4a",
-      "durationSeconds": 30
+      "id": "beginner-2026-12-18",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner.m4a",
+      "durationSeconds": 33
     },
     {
       "levelGroup": "intermediate",
-      "title": "Enjoying the Market Experience",
+      "title": "Mastering Digital Learning Tools",
       "cefrLevel": "B1",
-      "summaryJa": "市場で新鮮な食材を選び、売り手とコミュニケーションを取るためのコツを紹介します。",
+      "summaryJa": "効果的な学習アプリの管理術と、デジタルツールを最大限に活用するコツを紹介します。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/visiting-local-market"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/online-learning-tools"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Visiting a local market provides a unique look into the culture of a new city.",
-          "translationJa": "地元の市場を訪れると、新しい街の文化をユニークな視点で見ることができます。",
-          "id": "intermediate-2026-12-17-s01",
+          "text": "In our modern world, using technology for learning has become an essential daily habit.",
+          "translationJa": "現代社会において、学習のためにテクノロジーを使うことは不可欠な毎日の習慣となりました。",
+          "id": "intermediate-2026-12-18-s01",
           "startMs": 0,
-          "endMs": 4091,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s01.m4a"
+          "endMs": 4826,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "The atmosphere is always lively with people chatting and vendors calling out their daily deals.",
-          "translationJa": "人々が談笑し、売り手が日替わりのお得情報を呼びかける活気ある雰囲気がいつも漂っています。",
-          "id": "intermediate-2026-12-17-s02",
-          "startMs": 4491,
-          "endMs": 9203,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s02.m4a"
+          "text": "Many people struggle to manage their various apps and digital notes effectively every day.",
+          "translationJa": "多くの人が、毎日さまざまなアプリやデジタルノートを効果的に管理することに苦労しています。",
+          "id": "intermediate-2026-12-18-s02",
+          "startMs": 5226,
+          "endMs": 9921,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "You can find a wide variety of fresh vegetables and handmade crafts at these places.",
-          "translationJa": "こうした場所では、多種多様な新鮮な野菜や手作りの工芸品を見つけることができます。",
-          "id": "intermediate-2026-12-17-s03",
-          "startMs": 9603,
-          "endMs": 14193,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s03.m4a"
+          "text": "The key to success is choosing a few reliable tools rather than using too many.",
+          "translationJa": "成功の鍵は、多すぎるツールを使うのではなく、少数の信頼できるツールを選ぶことです。",
+          "id": "intermediate-2026-12-18-s03",
+          "startMs": 10321,
+          "endMs": 14536,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "It is a good idea to arrive early in the morning to get the freshest produce.",
-          "translationJa": "最も新鮮な農産物を手に入れるために、朝早く到着するのが良いでしょう。",
-          "id": "intermediate-2026-12-17-s04",
-          "startMs": 14593,
-          "endMs": 18479,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s04.m4a"
+          "text": "You should consider syncing your calendar with your study apps to track your progress.",
+          "translationJa": "進捗を追跡するために、カレンダーを学習アプリと同期させることを検討すべきです。",
+          "id": "intermediate-2026-12-18-s04",
+          "startMs": 14936,
+          "endMs": 19236,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "When you see something you like, do not be afraid to ask about the ingredients.",
-          "translationJa": "気に入ったものを見つけたら、材料について気軽に質問してみてください。",
-          "id": "intermediate-2026-12-17-s05",
-          "startMs": 18879,
-          "endMs": 23235,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s05.m4a"
+          "text": "Setting automated reminders can help you stay consistent with your learning goals over time.",
+          "translationJa": "自動リマインダーを設定することは、時間をかけて学習目標を一貫して維持するのに役立ちます。",
+          "id": "intermediate-2026-12-18-s05",
+          "startMs": 19636,
+          "endMs": 24434,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Most vendors are happy to share traditional recipes or suggest how to prepare their food.",
-          "translationJa": "多くの売り手は、伝統的なレシピを教えてくれたり、食べ物の調理法を提案したりしてくれます。",
-          "id": "intermediate-2026-12-17-s06",
-          "startMs": 23635,
-          "endMs": 28388,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s06.m4a"
+          "text": "Digital note-taking apps allow you to categorize information with tags for easy future access.",
+          "translationJa": "デジタルノートアプリを使えば、タグ付けで情報を分類し、後で簡単にアクセスできます。",
+          "id": "intermediate-2026-12-18-s06",
+          "startMs": 24834,
+          "endMs": 30122,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "I often enjoy comparing prices at different stalls to find the best quality items.",
-          "translationJa": "私は最高品質の品物を見つけるために、さまざまな屋台の価格を比較することをよく楽しんでいます。",
-          "id": "intermediate-2026-12-17-s07",
-          "startMs": 28788,
-          "endMs": 33486,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s07.m4a"
+          "text": "It is also helpful to review your digital storage space at the end of months.",
+          "translationJa": "毎月の終わりにデジタルストレージを見直すことも役立ちます。",
+          "id": "intermediate-2026-12-18-s07",
+          "startMs": 30522,
+          "endMs": 34757,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Remember to carry some cash because many small stalls do not accept credit cards yet.",
-          "translationJa": "多くの小さな屋台はまだクレジットカードに対応していないため、現金を持っていくことを忘れないでください。",
-          "id": "intermediate-2026-12-17-s08",
-          "startMs": 33886,
-          "endMs": 38735,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s08.m4a"
+          "text": "By removing unnecessary files, you can keep your workspace focused and completely clutter free.",
+          "translationJa": "不要なファイルを削除することで、作業スペースを集中できる状態に保てます。",
+          "id": "intermediate-2026-12-18-s08",
+          "startMs": 35157,
+          "endMs": 40676,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Learning a few words in the local language can make your shopping experience much better.",
-          "translationJa": "現地の言葉をいくつか覚えると、買い物の体験がずっと良くなるはずです。",
-          "id": "intermediate-2026-12-17-s09",
-          "startMs": 39135,
-          "endMs": 43551,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s09.m4a"
+          "text": "Start by testing one new feature each week to avoid feeling overwhelmed by technology.",
+          "translationJa": "テクノロジーに圧倒されないよう、毎週一つの新しい機能を試すことから始めてください。",
+          "id": "intermediate-2026-12-18-s09",
+          "startMs": 41076,
+          "endMs": 45850,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "By the time I leave, my bag is usually full of delicious treats to enjoy.",
-          "translationJa": "帰る頃には、私のバッグはいつも美味しい戦利品でいっぱいになっています。",
-          "id": "intermediate-2026-12-17-s10",
-          "startMs": 43951,
-          "endMs": 48239,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s10.m4a"
+          "text": "Consistent practice with these tools will definitely boost your learning efficiency in the future.",
+          "translationJa": "これらのツールを使った継続的な練習は、将来的に学習効率を確実に高めます。",
+          "id": "intermediate-2026-12-18-s10",
+          "startMs": 46250,
+          "endMs": 50975,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Exploring these markets is truly one of the best parts of traveling abroad today.",
-          "translationJa": "こうした市場を探索することは、海外旅行の最も素晴らしい醍醐味の一つです。",
-          "id": "intermediate-2026-12-17-s11",
-          "startMs": 48639,
-          "endMs": 53024,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate-s11.m4a"
+          "text": "Find a workflow that suits your personal style and stick with it for results.",
+          "translationJa": "自分のスタイルに合ったワークフローを見つけ、結果を出すためにそれを続けてください。",
+          "id": "intermediate-2026-12-18-s11",
+          "startMs": 51375,
+          "endMs": 55370,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "atmosphere",
-          "meaningJa": "雰囲気",
-          "exampleEn": "The market has a friendly atmosphere.",
-          "exampleJa": "その市場は親しみやすい雰囲気です。"
+          "word": "essential",
+          "meaningJa": "不可欠な",
+          "exampleEn": "Water is essential for life.",
+          "exampleJa": "水は生命に不可欠です。"
         },
         {
-          "word": "produce",
-          "meaningJa": "農産物",
-          "exampleEn": "They sell fresh local produce.",
-          "exampleJa": "彼らは新鮮な地元の農産物を売っています。"
+          "word": "reliable",
+          "meaningJa": "信頼できる",
+          "exampleEn": "She is a reliable person.",
+          "exampleJa": "彼女は信頼できる人です。"
         },
         {
-          "word": "ingredient",
-          "meaningJa": "材料、成分",
-          "exampleEn": "The ingredients are very fresh.",
-          "exampleJa": "材料がとても新鮮です。"
+          "word": "consistent",
+          "meaningJa": "一貫した",
+          "exampleEn": "He is consistent in his work.",
+          "exampleJa": "彼は仕事において一貫しています。"
         },
         {
-          "word": "recipe",
-          "meaningJa": "レシピ、調理法",
-          "exampleEn": "She shared her secret recipe.",
-          "exampleJa": "彼女は秘密のレシピを教えてくれました。"
+          "word": "categorize",
+          "meaningJa": "分類する",
+          "exampleEn": "I categorize my books by color.",
+          "exampleJa": "本を色で分類しています。"
         },
         {
-          "word": "treat",
-          "meaningJa": "ごちそう、楽しみ",
-          "exampleEn": "I bought some sweet treats.",
-          "exampleJa": "甘いごちそうをいくつか買いました。"
+          "word": "efficiency",
+          "meaningJa": "効率",
+          "exampleEn": "This tool improves my efficiency.",
+          "exampleJa": "このツールは私の効率を上げます。"
         }
       ],
-      "id": "intermediate-2026-12-17",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/intermediate.m4a",
-      "durationSeconds": 51
+      "id": "intermediate-2026-12-18",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate.m4a",
+      "durationSeconds": 53
     },
     {
       "levelGroup": "advanced",
-      "title": "The Art of Navigating Local Markets",
+      "title": "Optimizing Your Digital Study Workflow",
       "cefrLevel": "B2",
-      "summaryJa": "市場での買い物をより充実させるための、戦略的なアプローチと文化的な心構えについて解説します。",
+      "summaryJa": "デジタル学習環境を最適化するための高度な整理術とワークフローの構築方法を解説します。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/visiting-local-market"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/online-learning-tools"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Navigating a vibrant local market is an essential experience for any curious international traveler.",
-          "translationJa": "活気ある地元の市場を歩き回ることは、好奇心旺盛な旅行者にとって不可欠な体験です。",
-          "id": "advanced-2026-12-17-s01",
+          "text": "Creating a seamless digital workflow is crucial for maintaining focus during your study sessions.",
+          "translationJa": "学習中に集中力を維持するには、シームレスなデジタルワークフローを構築することが不可欠です。",
+          "id": "advanced-2026-12-18-s01",
           "startMs": 0,
-          "endMs": 5545,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s01.m4a"
+          "endMs": 5339,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Beyond just buying groceries, these spaces serve as the heartbeat of the surrounding community.",
-          "translationJa": "単に食料品を買うだけでなく、こうした場所は周辺地域の鼓動としての役割を果たしています。",
-          "id": "advanced-2026-12-17-s02",
-          "startMs": 5945,
-          "endMs": 11034,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s02.m4a"
+          "text": "Many learners overlook the importance of organizing their digital environment to maximize learning outcomes.",
+          "translationJa": "多くの学習者は、学習成果を最大化するためのデジタル環境の整理の重要性を見落としています。",
+          "id": "advanced-2026-12-18-s02",
+          "startMs": 5739,
+          "endMs": 11618,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Visitors should observe the local shoppers to understand the proper etiquette for selecting items.",
-          "translationJa": "訪問者は、品物を選ぶ際の適切なエチケットを理解するために地元の買い物客を観察すべきです。",
-          "id": "advanced-2026-12-17-s03",
-          "startMs": 11434,
-          "endMs": 16303,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s03.m4a"
+          "text": "First, establish a centralized hub where you can store all your essential learning materials.",
+          "translationJa": "まず、すべての重要な学習資料を保存できる中央ハブを確立してください。",
+          "id": "advanced-2026-12-18-s03",
+          "startMs": 12018,
+          "endMs": 17325,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Engaging with vendors can turn a simple transaction into a memorable cultural exchange opportunity.",
-          "translationJa": "売り手と交流することで、単純な取引が思い出に残る文化交流の機会に変わります。",
-          "id": "advanced-2026-12-17-s04",
-          "startMs": 16703,
-          "endMs": 22261,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s04.m4a"
+          "text": "Utilize cloud-based storage solutions to ensure your notes are accessible across all your devices.",
+          "translationJa": "クラウドベースのストレージを活用して、すべてのデバイスからノートにアクセスできるようにしましょう。",
+          "id": "advanced-2026-12-18-s04",
+          "startMs": 17725,
+          "endMs": 23221,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Many experienced travelers prefer to seek out seasonal goods that are unique to the region.",
-          "translationJa": "多くの経験豊富な旅行者は、その地域特有の季節の品物を探すことを好みます。",
-          "id": "advanced-2026-12-17-s05",
-          "startMs": 22661,
-          "endMs": 27460,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s05.m4a"
+          "text": "Implementing a tagging system allows for rapid retrieval of information when you need it.",
+          "translationJa": "タグ付けシステムを導入することで、必要な時に情報を素早く検索できるようになります。",
+          "id": "advanced-2026-12-18-s05",
+          "startMs": 23621,
+          "endMs": 28146,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Asking about the origin of a product often reveals fascinating stories about local farming practices.",
-          "translationJa": "製品の産地について尋ねると、地元の農業慣行に関する興味深い話が聞けることがよくあります。",
-          "id": "advanced-2026-12-17-s06",
-          "startMs": 27860,
-          "endMs": 33615,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s06.m4a"
+          "text": "Smart reminders should be scheduled to prompt reviews of previously studied topics periodically.",
+          "translationJa": "以前学習したトピックの復習を促すために、スマートリマインダーを定期的にスケジュールすべきです。",
+          "id": "advanced-2026-12-18-s06",
+          "startMs": 28546,
+          "endMs": 33900,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "It is also wise to remain flexible with your plans when exploring these busy environments.",
-          "translationJa": "こうした混雑した環境を探索する際は、計画を柔軟にしておくことも賢明なことです。",
-          "id": "advanced-2026-12-17-s07",
-          "startMs": 34015,
-          "endMs": 39051,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s07.m4a"
+          "text": "By automating basic organizational tasks, you save valuable mental energy for deeper cognitive work.",
+          "translationJa": "基本的な整理作業を自動化することで、より深い思考作業のために貴重な精神的エネルギーを節約できます。",
+          "id": "advanced-2026-12-18-s07",
+          "startMs": 34300,
+          "endMs": 40388,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "You might discover hidden gems or rare spices that you cannot find anywhere else.",
-          "translationJa": "他では見つけられないような隠れた名品や珍しいスパイスを発見できるかもしれません。",
-          "id": "advanced-2026-12-17-s08",
-          "startMs": 39451,
-          "endMs": 43716,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s08.m4a"
+          "text": "Regularly auditing your digital files prevents the accumulation of unnecessary data and mental clutter.",
+          "translationJa": "デジタルファイルを定期的に監査することで、不要なデータや精神的な混乱の蓄積を防げます。",
+          "id": "advanced-2026-12-18-s08",
+          "startMs": 40788,
+          "endMs": 46426,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Always keep a reusable bag handy to minimize waste while you enjoy your shopping trip.",
-          "translationJa": "買い物を楽しむ間、ゴミを最小限に抑えるために再利用可能なバッグを常に手元に置いておきましょう。",
-          "id": "advanced-2026-12-17-s09",
-          "startMs": 44116,
-          "endMs": 48797,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s09.m4a"
+          "text": "Focus on integrating tools that communicate well with each other to reduce manual effort.",
+          "translationJa": "手作業を減らすために、互いに連携できるツールを統合することに注力してください。",
+          "id": "advanced-2026-12-18-s09",
+          "startMs": 46826,
+          "endMs": 51599,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Ultimately, the goal is to appreciate the authentic lifestyle of the people living there.",
-          "translationJa": "結局のところ、目的はそこに住む人々の本物のライフスタイルを尊重することにあります。",
-          "id": "advanced-2026-12-17-s10",
-          "startMs": 49197,
-          "endMs": 54033,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s10.m4a"
+          "text": "A well-structured digital space significantly lowers the barrier to starting your daily study routine.",
+          "translationJa": "適切に構築されたデジタル空間は、毎日の学習ルーチンを開始するハードルを大幅に下げます。",
+          "id": "advanced-2026-12-18-s10",
+          "startMs": 51999,
+          "endMs": 57336,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Take your time to soak in the sights, smells, and sounds of the market.",
-          "translationJa": "市場の光景、香り、そして音をじっくりと楽しむ時間を取ってください。",
-          "id": "advanced-2026-12-17-s11",
-          "startMs": 54433,
-          "endMs": 58531,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced-s11.m4a"
+          "text": "Mastering these organizational habits leads to sustainable growth in your long-term learning goals.",
+          "translationJa": "これらの整理習慣を習得することは、長期的な学習目標における持続可能な成長につながります。",
+          "id": "advanced-2026-12-18-s11",
+          "startMs": 57736,
+          "endMs": 62709,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Commit to refining your system until it feels like a natural part of your process.",
+          "translationJa": "自分のプロセスの一部として自然に感じられるようになるまで、システムを改善し続けてください。",
+          "id": "advanced-2026-12-18-s12",
+          "startMs": 63109,
+          "endMs": 67462,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "vibrant",
-          "meaningJa": "活気のある",
-          "exampleEn": "The market is vibrant and loud.",
-          "exampleJa": "市場は活気に満ちていて賑やかです。"
+          "word": "seamless",
+          "meaningJa": "シームレスな、途切れのない",
+          "exampleEn": "The transition was seamless.",
+          "exampleJa": "移行はシームレスでした。"
         },
         {
-          "word": "etiquette",
-          "meaningJa": "エチケット、作法",
-          "exampleEn": "Learn the market etiquette.",
-          "exampleJa": "市場での作法を学びましょう。"
+          "word": "centralized",
+          "meaningJa": "中央集権的な、集中管理された",
+          "exampleEn": "We have a centralized system.",
+          "exampleJa": "私たちは集中管理システムを持っています。"
         },
         {
-          "word": "transaction",
-          "meaningJa": "取引",
-          "exampleEn": "The transaction was quick.",
-          "exampleJa": "取引はすぐ終わりました。"
+          "word": "retrieval",
+          "meaningJa": "検索、回収",
+          "exampleEn": "Fast retrieval is important.",
+          "exampleJa": "素早い検索が重要です。"
         },
         {
-          "word": "flexible",
-          "meaningJa": "柔軟な",
-          "exampleEn": "Try to be flexible with your time.",
-          "exampleJa": "時間には柔軟に対応するようにしてください。"
+          "word": "cognitive",
+          "meaningJa": "認識の、認知の",
+          "exampleEn": "It requires cognitive effort.",
+          "exampleJa": "それは認知的な努力を要します。"
         },
         {
-          "word": "authentic",
-          "meaningJa": "本物の、本格的な",
-          "exampleEn": "This is authentic local food.",
-          "exampleJa": "これは本格的な地元の食べ物です。"
+          "word": "sustainable",
+          "meaningJa": "持続可能な",
+          "exampleEn": "We need sustainable solutions.",
+          "exampleJa": "私たちは持続可能な解決策が必要です。"
         }
       ],
-      "id": "advanced-2026-12-17",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-17/advanced.m4a",
-      "durationSeconds": 57
+      "id": "advanced-2026-12-18",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced.m4a",
+      "durationSeconds": 65
     }
   ],
-  "topicCategory": "travel_culture"
+  "topicCategory": "science_technology"
 }

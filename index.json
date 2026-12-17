@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-16T22:41:26Z",
-  "latestLessonDate": "2026-12-17",
+  "generatedAtUtc": "2026-12-17T15:06:45Z",
+  "latestLessonDate": "2026-12-18",
   "days": [
+    {
+      "lessonDate": "2026-12-18",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-18.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Organizing Your Digital Study Space",
+          "durationSeconds": 33,
+          "summaryJa": "デジタル学習ツールを活用して、日々の勉強を整理する方法について学びます。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Mastering Digital Learning Tools",
+          "durationSeconds": 53,
+          "summaryJa": "効果的な学習アプリの管理術と、デジタルツールを最大限に活用するコツを紹介します。"
+        },
+        {
+          "level": "advanced",
+          "title": "Optimizing Your Digital Study Workflow",
+          "durationSeconds": 65,
+          "summaryJa": "デジタル学習環境を最適化するための高度な整理術とワークフローの構築方法を解説します。"
+        }
+      ],
+      "topicCategory": "science_technology"
+    },
     {
       "lessonDate": "2026-12-17",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-17.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -756,32 +782,6 @@
         }
       ],
       "topicCategory": "travel_culture"
-    },
-    {
-      "lessonDate": "2026-11-17",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-17.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Asking for Feedback on a Draft",
-          "durationSeconds": 33,
-          "summaryJa": "ドラフトへのフィードバックを依頼し、改善するための実用的なアドバイス。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Effective Ways to Request Feedback",
-          "durationSeconds": 54,
-          "summaryJa": "同僚から質の高いフィードバックを得るための効果的な依頼方法とコミュニケーションのコツ。"
-        },
-        {
-          "level": "advanced",
-          "title": "Mastering the Art of Constructive Feedback",
-          "durationSeconds": 68,
-          "summaryJa": "建設的なフィードバックを依頼し、業務効率を最大化するためのプロフェッショナルなアプローチ。"
-        }
-      ],
-      "topicCategory": "work_productivity"
     }
   ]
 }
