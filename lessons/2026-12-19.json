@@ -1,0 +1,434 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2026-12-18T15:01:29Z",
+  "lessonDate": "2026-12-19",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Choosing Balanced Snacks",
+      "cefrLevel": "A2",
+      "summaryJa": "健康的でエネルギーを維持できる間食の選び方について学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/balanced-snacks"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Choosing the right snacks helps you stay healthy every single day.",
+          "translationJa": "適切な間食を選ぶことは、毎日健康を維持するのに役立ちます。",
+          "id": "beginner-2026-12-19-s01",
+          "startMs": 0,
+          "endMs": 3377,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Many people feel tired when they eat too much sugary food.",
+          "translationJa": "多くの人は砂糖の多い食べ物を食べすぎると疲れを感じます。",
+          "id": "beginner-2026-12-19-s02",
+          "startMs": 3777,
+          "endMs": 7044,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "It is better to pick snacks with protein and healthy fiber.",
+          "translationJa": "タンパク質や健康的な食物繊維を含む間食を選ぶほうが良いでしょう。",
+          "id": "beginner-2026-12-19-s03",
+          "startMs": 7444,
+          "endMs": 10390,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "A handful of almonds is a perfect choice for your lunch.",
+          "translationJa": "アーモンドを一掴み食べるのは、昼食に最適な選択です。",
+          "id": "beginner-2026-12-19-s04",
+          "startMs": 10790,
+          "endMs": 13643,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "You should also try eating fresh fruit like apples or bananas.",
+          "translationJa": "リンゴやバナナのような新鮮な果物を食べることも試してみてください。",
+          "id": "beginner-2026-12-19-s05",
+          "startMs": 14043,
+          "endMs": 17356,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Think about your portion size to keep your energy levels steady.",
+          "translationJa": "エネルギーレベルを安定させるために、食べる量について考えましょう。",
+          "id": "beginner-2026-12-19-s06",
+          "startMs": 17756,
+          "endMs": 21066,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Drinking plenty of water is important when you have a snack.",
+          "translationJa": "間食をするときは、水をたくさん飲むことも大切です。",
+          "id": "beginner-2026-12-19-s07",
+          "startMs": 21466,
+          "endMs": 24512,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Healthy habits make a big difference in how you feel today.",
+          "translationJa": "健康的な習慣は、今日の体調に大きな違いをもたらします。",
+          "id": "beginner-2026-12-19-s08",
+          "startMs": 24912,
+          "endMs": 28009,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Try these simple tips to improve your own daily eating habits.",
+          "translationJa": "日々の食生活を改善するために、これらの簡単なヒントを試してください。",
+          "id": "beginner-2026-12-19-s09",
+          "startMs": 28409,
+          "endMs": 31706,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s09.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "snack",
+          "meaningJa": "間食、軽食",
+          "exampleEn": "I usually have a healthy snack at three.",
+          "exampleJa": "普段3時に健康的な間食をとります。"
+        },
+        {
+          "word": "protein",
+          "meaningJa": "タンパク質",
+          "exampleEn": "Eggs are a good source of protein.",
+          "exampleJa": "卵は良いタンパク源です。"
+        },
+        {
+          "word": "fiber",
+          "meaningJa": "食物繊維",
+          "exampleEn": "Fiber is good for your digestion.",
+          "exampleJa": "食物繊維は消化に良いです。"
+        },
+        {
+          "word": "portion",
+          "meaningJa": "一人前、部分",
+          "exampleEn": "Control your portion size carefully.",
+          "exampleJa": "一人前の量を慎重に管理してください。"
+        },
+        {
+          "word": "steady",
+          "meaningJa": "安定した",
+          "exampleEn": "Keep your energy levels steady.",
+          "exampleJa": "エネルギーレベルを安定させてください。"
+        }
+      ],
+      "id": "beginner-2026-12-19",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner.m4a",
+      "durationSeconds": 30
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "Choosing Balanced Snacks",
+      "cefrLevel": "B1",
+      "summaryJa": "健康を維持し、エネルギーを安定させるためのバランスの良い間食の選び方。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/balanced-snacks"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Finding healthy snacks is a great way to maintain energy throughout your busy day.",
+          "translationJa": "健康的な間食を見つけることは、忙しい一日の間、エネルギーを維持する素晴らしい方法です。",
+          "id": "intermediate-2026-12-19-s01",
+          "startMs": 0,
+          "endMs": 4286,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Many people struggle with afternoon fatigue because they choose snacks that are high in sugar.",
+          "translationJa": "多くの人は、砂糖の多い間食を選ぶために午後の疲労に苦しんでいます。",
+          "id": "intermediate-2026-12-19-s02",
+          "startMs": 4686,
+          "endMs": 9299,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Instead of reaching for cookies, consider options that combine protein with healthy fats or fiber.",
+          "translationJa": "クッキーに手を伸ばす代わりに、タンパク質と健康的な脂質や食物繊維を組み合わせた選択肢を考えましょう。",
+          "id": "intermediate-2026-12-19-s03",
+          "startMs": 9699,
+          "endMs": 15164,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Greek yogurt topped with berries provides a satisfying crunch and keeps you full much longer.",
+          "translationJa": "ベリーをトッピングしたギリシャヨーグルトは、満足感のある歯ごたえを提供し、長時間満腹感を保ちます。",
+          "id": "intermediate-2026-12-19-s04",
+          "startMs": 15564,
+          "endMs": 20432,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "If you prefer something savory, raw vegetables with hummus are an excellent and crunchy choice.",
+          "translationJa": "もし塩味のものが好きなら、フムスを添えた生野菜は素晴らしく歯ごたえのある選択肢です。",
+          "id": "intermediate-2026-12-19-s05",
+          "startMs": 20832,
+          "endMs": 26030,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Portion control is equally important to ensure you do not consume too many extra calories.",
+          "translationJa": "余分なカロリーを摂取しすぎないように、食事量をコントロールすることも同様に重要です。",
+          "id": "intermediate-2026-12-19-s06",
+          "startMs": 26430,
+          "endMs": 31666,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Try preparing small portions in advance so that you are ready when hunger strikes you.",
+          "translationJa": "空腹に襲われたときにすぐ食べられるよう、少量を事前に準備しておきましょう。",
+          "id": "intermediate-2026-12-19-s07",
+          "startMs": 32066,
+          "endMs": 36629,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Drinking water alongside your snack can also help you feel more satisfied after eating it.",
+          "translationJa": "間食と一緒に水を飲むことも、食べた後により満足感を得る助けになります。",
+          "id": "intermediate-2026-12-19-s08",
+          "startMs": 37029,
+          "endMs": 41967,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "By making these small adjustments, you will notice an improvement in your overall daily focus.",
+          "translationJa": "これらの小さな調整を行うことで、日々の全体的な集中力の向上に気づくでしょう。",
+          "id": "intermediate-2026-12-19-s09",
+          "startMs": 42367,
+          "endMs": 47480,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Healthy snacking is all about planning ahead and listening to what your body really needs.",
+          "translationJa": "健康的な間食とは、前もって計画を立て、体が本当に必要としているものに耳を傾けることです。",
+          "id": "intermediate-2026-12-19-s10",
+          "startMs": 47880,
+          "endMs": 52277,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Start experimenting with different combinations today to find the snacks that work for you.",
+          "translationJa": "自分に合う間食を見つけるために、今日からさまざまな組み合わせを試してみましょう。",
+          "id": "intermediate-2026-12-19-s11",
+          "startMs": 52677,
+          "endMs": 57474,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "fatigue",
+          "meaningJa": "疲労",
+          "exampleEn": "He suffered from constant fatigue.",
+          "exampleJa": "彼は慢性的疲労に苦しんでいました。"
+        },
+        {
+          "word": "savory",
+          "meaningJa": "塩味の、風味の良い",
+          "exampleEn": "I prefer savory snacks over sweet ones.",
+          "exampleJa": "甘いものより塩味の軽食が好きです。"
+        },
+        {
+          "word": "hummus",
+          "meaningJa": "フムス（ひよこ豆のペースト）",
+          "exampleEn": "Hummus is very popular in the Middle East.",
+          "exampleJa": "フムスは中東でとても人気があります。"
+        },
+        {
+          "word": "consume",
+          "meaningJa": "消費する、摂取する",
+          "exampleEn": "We consume too much sugar daily.",
+          "exampleJa": "私たちは毎日砂糖を摂取しすぎています。"
+        },
+        {
+          "word": "adjustments",
+          "meaningJa": "調整、修正",
+          "exampleEn": "Small adjustments lead to big changes.",
+          "exampleJa": "小さな調整が大きな変化につながります。"
+        }
+      ],
+      "id": "intermediate-2026-12-19",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate.m4a",
+      "durationSeconds": 56
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Choosing Balanced Snacks",
+      "cefrLevel": "B2",
+      "summaryJa": "健康的な間食の選び方と、持続可能なエネルギー管理のための戦略。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/balanced-snacks"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Integrating balanced snacks into your daily routine is a key strategy for stabilizing blood sugar.",
+          "translationJa": "バランスの良い間食を日課に組み込むことは、血糖値を安定させるための重要な戦略です。",
+          "id": "advanced-2026-12-19-s01",
+          "startMs": 0,
+          "endMs": 5326,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Many individuals experience a mid-afternoon energy slump caused by relying on processed and sugary foods.",
+          "translationJa": "多くの人が、加工食品や砂糖の多い食品に頼ることで、午後のエネルギー低下を経験しています。",
+          "id": "advanced-2026-12-19-s02",
+          "startMs": 5726,
+          "endMs": 11640,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "To maintain cognitive function, focus on snacks that provide a steady release of slow-burning energy.",
+          "translationJa": "認知機能を維持するために、ゆっくりと燃焼するエネルギーを安定して供給する間食に注目しましょう。",
+          "id": "advanced-2026-12-19-s03",
+          "startMs": 12040,
+          "endMs": 17764,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Pairing complex carbohydrates with a source of protein helps prevent sudden spikes in your glucose.",
+          "translationJa": "複合炭水化物とタンパク質を組み合わせることは、血糖値の急上昇を防ぐのに役立ちます。",
+          "id": "advanced-2026-12-19-s04",
+          "startMs": 18164,
+          "endMs": 23629,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "For example, apple slices paired with almond butter offer both essential fiber and healthy fats.",
+          "translationJa": "例えば、アーモンドバターを添えたリンゴのスライスは、不可欠な食物繊維と健康的な脂質の両方を提供します。",
+          "id": "advanced-2026-12-19-s05",
+          "startMs": 24029,
+          "endMs": 29650,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Mindful eating is another essential component that helps you recognize genuine hunger versus emotional cravings.",
+          "translationJa": "マインドフル・イーティングは、本物の空腹と感情的な欲求を見分けるのに役立つもう一つの重要な要素です。",
+          "id": "advanced-2026-12-19-s06",
+          "startMs": 30050,
+          "endMs": 36080,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "It is advisable to avoid eating directly from large bags to prevent unintentional overconsumption of calories.",
+          "translationJa": "意図しないカロリーの過剰摂取を防ぐため、大きな袋から直接食べることは避けるのが賢明です。",
+          "id": "advanced-2026-12-19-s07",
+          "startMs": 36480,
+          "endMs": 42561,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Pre-portioning your snacks at the beginning of the week saves time and encourages smarter food choices.",
+          "translationJa": "週の初めに間食を小分けにしておくことは、時間を節約し、より賢明な食品選択を促します。",
+          "id": "advanced-2026-12-19-s08",
+          "startMs": 42961,
+          "endMs": 48056,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Hydration plays an often overlooked role in managing appetite and supporting your body's metabolic processes efficiently.",
+          "translationJa": "水分補給は、食欲を管理し、体の代謝プロセスを効率的にサポートする上で、見過ごされがちな役割を果たします。",
+          "id": "advanced-2026-12-19-s09",
+          "startMs": 48456,
+          "endMs": 54907,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Consistency in these habits eventually leads to improved stamina and better overall physical and mental health.",
+          "translationJa": "これらの習慣を継続することは、最終的にスタミナの向上と、より良い全体的な心身の健康につながります。",
+          "id": "advanced-2026-12-19-s10",
+          "startMs": 55307,
+          "endMs": 61216,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Ultimately, the goal is to create a sustainable lifestyle that supports your long-term wellness objectives.",
+          "translationJa": "最終的な目標は、長期的な健康目標をサポートする持続可能なライフスタイルを作り上げることです。",
+          "id": "advanced-2026-12-19-s11",
+          "startMs": 61616,
+          "endMs": 67427,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Take small steps today and observe how these simple nutritional changes positively impact your daily life.",
+          "translationJa": "今日から小さな一歩を踏み出し、これらの単純な栄養面の変化が日常生活にどのような好影響を与えるか観察してください。",
+          "id": "advanced-2026-12-19-s12",
+          "startMs": 67827,
+          "endMs": 73597,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s12.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "stabilizing",
+          "meaningJa": "安定させる",
+          "exampleEn": "Eating breakfast helps in stabilizing blood sugar.",
+          "exampleJa": "朝食をとることは血糖値を安定させるのに役立ちます。"
+        },
+        {
+          "word": "cognitive",
+          "meaningJa": "認知の",
+          "exampleEn": "Exercise is good for cognitive function.",
+          "exampleJa": "運動は認知機能に良いです。"
+        },
+        {
+          "word": "glucose",
+          "meaningJa": "ブドウ糖、血糖",
+          "exampleEn": "The body breaks down food into glucose.",
+          "exampleJa": "体は食べ物をブドウ糖に分解します。"
+        },
+        {
+          "word": "mindful",
+          "meaningJa": "意識的な、注意深い",
+          "exampleEn": "Be mindful of what you eat.",
+          "exampleJa": "何を食べるか意識してください。"
+        },
+        {
+          "word": "metabolic",
+          "meaningJa": "代謝の",
+          "exampleEn": "The drink helps boost your metabolic rate.",
+          "exampleJa": "その飲み物は代謝率を高めるのに役立ちます。"
+        }
+      ],
+      "id": "advanced-2026-12-19",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced.m4a",
+      "durationSeconds": 71
+    }
+  ],
+  "topicCategory": "health_wellness"
+}

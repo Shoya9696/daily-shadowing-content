@@ -1,434 +1,434 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-17T15:06:45Z",
-  "lessonDate": "2026-12-18",
+  "generatedAtUtc": "2026-12-18T15:01:29Z",
+  "lessonDate": "2026-12-19",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Organizing Your Digital Study Space",
+      "title": "Choosing Balanced Snacks",
       "cefrLevel": "A2",
-      "summaryJa": "デジタル学習ツールを活用して、日々の勉強を整理する方法について学びます。",
+      "summaryJa": "健康的でエネルギーを維持できる間食の選び方について学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/online-learning-tools"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/balanced-snacks"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Learning new things online is very popular for many students today.",
-          "translationJa": "今日、多くの学生にとってオンラインで新しいことを学ぶことはとても人気があります。",
-          "id": "beginner-2026-12-18-s01",
+          "text": "Choosing the right snacks helps you stay healthy every single day.",
+          "translationJa": "適切な間食を選ぶことは、毎日健康を維持するのに役立ちます。",
+          "id": "beginner-2026-12-19-s01",
           "startMs": 0,
-          "endMs": 3743,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s01.m4a"
+          "endMs": 3377,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "You can use many different apps to keep your notes organized well.",
-          "translationJa": "ノートをうまく整理するために、たくさんの異なるアプリを使うことができます。",
-          "id": "beginner-2026-12-18-s02",
-          "startMs": 4143,
-          "endMs": 7479,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s02.m4a"
+          "text": "Many people feel tired when they eat too much sugary food.",
+          "translationJa": "多くの人は砂糖の多い食べ物を食べすぎると疲れを感じます。",
+          "id": "beginner-2026-12-19-s02",
+          "startMs": 3777,
+          "endMs": 7044,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "First, you should choose one main app for all your daily tasks.",
-          "translationJa": "まず、毎日のすべてのタスクのためにメインのアプリを一つ選ぶべきです。",
-          "id": "beginner-2026-12-18-s03",
-          "startMs": 7879,
-          "endMs": 11468,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s03.m4a"
+          "text": "It is better to pick snacks with protein and healthy fiber.",
+          "translationJa": "タンパク質や健康的な食物繊維を含む間食を選ぶほうが良いでしょう。",
+          "id": "beginner-2026-12-19-s03",
+          "startMs": 7444,
+          "endMs": 10390,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "It helps to set a small reminder for your study time every day.",
-          "translationJa": "毎日、勉強時間のために小さなリマインダーを設定すると役立ちます。",
-          "id": "beginner-2026-12-18-s04",
-          "startMs": 11868,
-          "endMs": 15232,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s04.m4a"
+          "text": "A handful of almonds is a perfect choice for your lunch.",
+          "translationJa": "アーモンドを一掴み食べるのは、昼食に最適な選択です。",
+          "id": "beginner-2026-12-19-s04",
+          "startMs": 10790,
+          "endMs": 13643,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Digital notes are great because you can search for them very quickly.",
-          "translationJa": "デジタルノートは素早く検索できるので素晴らしいです。",
-          "id": "beginner-2026-12-18-s05",
-          "startMs": 15632,
-          "endMs": 18970,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s05.m4a"
+          "text": "You should also try eating fresh fruit like apples or bananas.",
+          "translationJa": "リンゴやバナナのような新鮮な果物を食べることも試してみてください。",
+          "id": "beginner-2026-12-19-s05",
+          "startMs": 14043,
+          "endMs": 17356,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Do not forget to clean your digital desktop at the end of weeks.",
-          "translationJa": "週末の終わりにデジタルデスクトップを整理することを忘れないでください。",
-          "id": "beginner-2026-12-18-s06",
-          "startMs": 19370,
-          "endMs": 22787,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s06.m4a"
+          "text": "Think about your portion size to keep your energy levels steady.",
+          "translationJa": "エネルギーレベルを安定させるために、食べる量について考えましょう。",
+          "id": "beginner-2026-12-19-s06",
+          "startMs": 17756,
+          "endMs": 21066,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "This simple habit makes your learning journey much easier and more fun.",
-          "translationJa": "この単純な習慣が、あなたの学習の旅をずっと簡単で楽しいものにします。",
-          "id": "beginner-2026-12-18-s07",
-          "startMs": 23187,
-          "endMs": 26703,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s07.m4a"
+          "text": "Drinking plenty of water is important when you have a snack.",
+          "translationJa": "間食をするときは、水をたくさん飲むことも大切です。",
+          "id": "beginner-2026-12-19-s07",
+          "startMs": 21466,
+          "endMs": 24512,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Try to find the best tools that work for your specific needs.",
-          "translationJa": "あなたの特定のニーズに合う最高のツールを見つけるようにしてください。",
-          "id": "beginner-2026-12-18-s08",
-          "startMs": 27103,
-          "endMs": 30342,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s08.m4a"
+          "text": "Healthy habits make a big difference in how you feel today.",
+          "translationJa": "健康的な習慣は、今日の体調に大きな違いをもたらします。",
+          "id": "beginner-2026-12-19-s08",
+          "startMs": 24912,
+          "endMs": 28009,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "You will surely see big improvements in your progress very soon now.",
-          "translationJa": "今すぐに、あなたの進歩に大きな改善が見られるはずです。",
-          "id": "beginner-2026-12-18-s09",
-          "startMs": 30742,
-          "endMs": 34299,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner-s09.m4a"
+          "text": "Try these simple tips to improve your own daily eating habits.",
+          "translationJa": "日々の食生活を改善するために、これらの簡単なヒントを試してください。",
+          "id": "beginner-2026-12-19-s09",
+          "startMs": 28409,
+          "endMs": 31706,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "organized",
-          "meaningJa": "整理された",
-          "exampleEn": "My desk is very organized.",
-          "exampleJa": "私の机はとても整理されています。"
+          "word": "snack",
+          "meaningJa": "間食、軽食",
+          "exampleEn": "I usually have a healthy snack at three.",
+          "exampleJa": "普段3時に健康的な間食をとります。"
         },
         {
-          "word": "reminder",
-          "meaningJa": "リマインダー、思い出させるもの",
-          "exampleEn": "I set a reminder on my phone.",
-          "exampleJa": "スマホにリマインダーを設定しました。"
+          "word": "protein",
+          "meaningJa": "タンパク質",
+          "exampleEn": "Eggs are a good source of protein.",
+          "exampleJa": "卵は良いタンパク源です。"
         },
         {
-          "word": "habit",
-          "meaningJa": "習慣",
-          "exampleEn": "Reading is a good habit.",
-          "exampleJa": "読書は良い習慣です。"
+          "word": "fiber",
+          "meaningJa": "食物繊維",
+          "exampleEn": "Fiber is good for your digestion.",
+          "exampleJa": "食物繊維は消化に良いです。"
         },
         {
-          "word": "progress",
-          "meaningJa": "進歩、向上",
-          "exampleEn": "I made good progress today.",
-          "exampleJa": "今日は良い進歩がありました。"
+          "word": "portion",
+          "meaningJa": "一人前、部分",
+          "exampleEn": "Control your portion size carefully.",
+          "exampleJa": "一人前の量を慎重に管理してください。"
         },
         {
-          "word": "digital",
-          "meaningJa": "デジタルの",
-          "exampleEn": "I prefer digital books.",
-          "exampleJa": "私はデジタル書籍の方が好きです。"
+          "word": "steady",
+          "meaningJa": "安定した",
+          "exampleEn": "Keep your energy levels steady.",
+          "exampleJa": "エネルギーレベルを安定させてください。"
         }
       ],
-      "id": "beginner-2026-12-18",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/beginner.m4a",
-      "durationSeconds": 33
+      "id": "beginner-2026-12-19",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner.m4a",
+      "durationSeconds": 30
     },
     {
       "levelGroup": "intermediate",
-      "title": "Mastering Digital Learning Tools",
+      "title": "Choosing Balanced Snacks",
       "cefrLevel": "B1",
-      "summaryJa": "効果的な学習アプリの管理術と、デジタルツールを最大限に活用するコツを紹介します。",
+      "summaryJa": "健康を維持し、エネルギーを安定させるためのバランスの良い間食の選び方。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/online-learning-tools"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/balanced-snacks"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "In our modern world, using technology for learning has become an essential daily habit.",
-          "translationJa": "現代社会において、学習のためにテクノロジーを使うことは不可欠な毎日の習慣となりました。",
-          "id": "intermediate-2026-12-18-s01",
+          "text": "Finding healthy snacks is a great way to maintain energy throughout your busy day.",
+          "translationJa": "健康的な間食を見つけることは、忙しい一日の間、エネルギーを維持する素晴らしい方法です。",
+          "id": "intermediate-2026-12-19-s01",
           "startMs": 0,
-          "endMs": 4826,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s01.m4a"
+          "endMs": 4286,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many people struggle to manage their various apps and digital notes effectively every day.",
-          "translationJa": "多くの人が、毎日さまざまなアプリやデジタルノートを効果的に管理することに苦労しています。",
-          "id": "intermediate-2026-12-18-s02",
-          "startMs": 5226,
-          "endMs": 9921,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s02.m4a"
+          "text": "Many people struggle with afternoon fatigue because they choose snacks that are high in sugar.",
+          "translationJa": "多くの人は、砂糖の多い間食を選ぶために午後の疲労に苦しんでいます。",
+          "id": "intermediate-2026-12-19-s02",
+          "startMs": 4686,
+          "endMs": 9299,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "The key to success is choosing a few reliable tools rather than using too many.",
-          "translationJa": "成功の鍵は、多すぎるツールを使うのではなく、少数の信頼できるツールを選ぶことです。",
-          "id": "intermediate-2026-12-18-s03",
-          "startMs": 10321,
-          "endMs": 14536,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s03.m4a"
+          "text": "Instead of reaching for cookies, consider options that combine protein with healthy fats or fiber.",
+          "translationJa": "クッキーに手を伸ばす代わりに、タンパク質と健康的な脂質や食物繊維を組み合わせた選択肢を考えましょう。",
+          "id": "intermediate-2026-12-19-s03",
+          "startMs": 9699,
+          "endMs": 15164,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "You should consider syncing your calendar with your study apps to track your progress.",
-          "translationJa": "進捗を追跡するために、カレンダーを学習アプリと同期させることを検討すべきです。",
-          "id": "intermediate-2026-12-18-s04",
-          "startMs": 14936,
-          "endMs": 19236,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s04.m4a"
+          "text": "Greek yogurt topped with berries provides a satisfying crunch and keeps you full much longer.",
+          "translationJa": "ベリーをトッピングしたギリシャヨーグルトは、満足感のある歯ごたえを提供し、長時間満腹感を保ちます。",
+          "id": "intermediate-2026-12-19-s04",
+          "startMs": 15564,
+          "endMs": 20432,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Setting automated reminders can help you stay consistent with your learning goals over time.",
-          "translationJa": "自動リマインダーを設定することは、時間をかけて学習目標を一貫して維持するのに役立ちます。",
-          "id": "intermediate-2026-12-18-s05",
-          "startMs": 19636,
-          "endMs": 24434,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s05.m4a"
+          "text": "If you prefer something savory, raw vegetables with hummus are an excellent and crunchy choice.",
+          "translationJa": "もし塩味のものが好きなら、フムスを添えた生野菜は素晴らしく歯ごたえのある選択肢です。",
+          "id": "intermediate-2026-12-19-s05",
+          "startMs": 20832,
+          "endMs": 26030,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Digital note-taking apps allow you to categorize information with tags for easy future access.",
-          "translationJa": "デジタルノートアプリを使えば、タグ付けで情報を分類し、後で簡単にアクセスできます。",
-          "id": "intermediate-2026-12-18-s06",
-          "startMs": 24834,
-          "endMs": 30122,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s06.m4a"
+          "text": "Portion control is equally important to ensure you do not consume too many extra calories.",
+          "translationJa": "余分なカロリーを摂取しすぎないように、食事量をコントロールすることも同様に重要です。",
+          "id": "intermediate-2026-12-19-s06",
+          "startMs": 26430,
+          "endMs": 31666,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "It is also helpful to review your digital storage space at the end of months.",
-          "translationJa": "毎月の終わりにデジタルストレージを見直すことも役立ちます。",
-          "id": "intermediate-2026-12-18-s07",
-          "startMs": 30522,
-          "endMs": 34757,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s07.m4a"
+          "text": "Try preparing small portions in advance so that you are ready when hunger strikes you.",
+          "translationJa": "空腹に襲われたときにすぐ食べられるよう、少量を事前に準備しておきましょう。",
+          "id": "intermediate-2026-12-19-s07",
+          "startMs": 32066,
+          "endMs": 36629,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "By removing unnecessary files, you can keep your workspace focused and completely clutter free.",
-          "translationJa": "不要なファイルを削除することで、作業スペースを集中できる状態に保てます。",
-          "id": "intermediate-2026-12-18-s08",
-          "startMs": 35157,
-          "endMs": 40676,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s08.m4a"
+          "text": "Drinking water alongside your snack can also help you feel more satisfied after eating it.",
+          "translationJa": "間食と一緒に水を飲むことも、食べた後により満足感を得る助けになります。",
+          "id": "intermediate-2026-12-19-s08",
+          "startMs": 37029,
+          "endMs": 41967,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Start by testing one new feature each week to avoid feeling overwhelmed by technology.",
-          "translationJa": "テクノロジーに圧倒されないよう、毎週一つの新しい機能を試すことから始めてください。",
-          "id": "intermediate-2026-12-18-s09",
-          "startMs": 41076,
-          "endMs": 45850,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s09.m4a"
+          "text": "By making these small adjustments, you will notice an improvement in your overall daily focus.",
+          "translationJa": "これらの小さな調整を行うことで、日々の全体的な集中力の向上に気づくでしょう。",
+          "id": "intermediate-2026-12-19-s09",
+          "startMs": 42367,
+          "endMs": 47480,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Consistent practice with these tools will definitely boost your learning efficiency in the future.",
-          "translationJa": "これらのツールを使った継続的な練習は、将来的に学習効率を確実に高めます。",
-          "id": "intermediate-2026-12-18-s10",
-          "startMs": 46250,
-          "endMs": 50975,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s10.m4a"
+          "text": "Healthy snacking is all about planning ahead and listening to what your body really needs.",
+          "translationJa": "健康的な間食とは、前もって計画を立て、体が本当に必要としているものに耳を傾けることです。",
+          "id": "intermediate-2026-12-19-s10",
+          "startMs": 47880,
+          "endMs": 52277,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Find a workflow that suits your personal style and stick with it for results.",
-          "translationJa": "自分のスタイルに合ったワークフローを見つけ、結果を出すためにそれを続けてください。",
-          "id": "intermediate-2026-12-18-s11",
-          "startMs": 51375,
-          "endMs": 55370,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate-s11.m4a"
+          "text": "Start experimenting with different combinations today to find the snacks that work for you.",
+          "translationJa": "自分に合う間食を見つけるために、今日からさまざまな組み合わせを試してみましょう。",
+          "id": "intermediate-2026-12-19-s11",
+          "startMs": 52677,
+          "endMs": 57474,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "essential",
-          "meaningJa": "不可欠な",
-          "exampleEn": "Water is essential for life.",
-          "exampleJa": "水は生命に不可欠です。"
+          "word": "fatigue",
+          "meaningJa": "疲労",
+          "exampleEn": "He suffered from constant fatigue.",
+          "exampleJa": "彼は慢性的疲労に苦しんでいました。"
         },
         {
-          "word": "reliable",
-          "meaningJa": "信頼できる",
-          "exampleEn": "She is a reliable person.",
-          "exampleJa": "彼女は信頼できる人です。"
+          "word": "savory",
+          "meaningJa": "塩味の、風味の良い",
+          "exampleEn": "I prefer savory snacks over sweet ones.",
+          "exampleJa": "甘いものより塩味の軽食が好きです。"
         },
         {
-          "word": "consistent",
-          "meaningJa": "一貫した",
-          "exampleEn": "He is consistent in his work.",
-          "exampleJa": "彼は仕事において一貫しています。"
+          "word": "hummus",
+          "meaningJa": "フムス（ひよこ豆のペースト）",
+          "exampleEn": "Hummus is very popular in the Middle East.",
+          "exampleJa": "フムスは中東でとても人気があります。"
         },
         {
-          "word": "categorize",
-          "meaningJa": "分類する",
-          "exampleEn": "I categorize my books by color.",
-          "exampleJa": "本を色で分類しています。"
+          "word": "consume",
+          "meaningJa": "消費する、摂取する",
+          "exampleEn": "We consume too much sugar daily.",
+          "exampleJa": "私たちは毎日砂糖を摂取しすぎています。"
         },
         {
-          "word": "efficiency",
-          "meaningJa": "効率",
-          "exampleEn": "This tool improves my efficiency.",
-          "exampleJa": "このツールは私の効率を上げます。"
+          "word": "adjustments",
+          "meaningJa": "調整、修正",
+          "exampleEn": "Small adjustments lead to big changes.",
+          "exampleJa": "小さな調整が大きな変化につながります。"
         }
       ],
-      "id": "intermediate-2026-12-18",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/intermediate.m4a",
-      "durationSeconds": 53
+      "id": "intermediate-2026-12-19",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate.m4a",
+      "durationSeconds": 56
     },
     {
       "levelGroup": "advanced",
-      "title": "Optimizing Your Digital Study Workflow",
+      "title": "Choosing Balanced Snacks",
       "cefrLevel": "B2",
-      "summaryJa": "デジタル学習環境を最適化するための高度な整理術とワークフローの構築方法を解説します。",
+      "summaryJa": "健康的な間食の選び方と、持続可能なエネルギー管理のための戦略。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/online-learning-tools"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/balanced-snacks"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Creating a seamless digital workflow is crucial for maintaining focus during your study sessions.",
-          "translationJa": "学習中に集中力を維持するには、シームレスなデジタルワークフローを構築することが不可欠です。",
-          "id": "advanced-2026-12-18-s01",
+          "text": "Integrating balanced snacks into your daily routine is a key strategy for stabilizing blood sugar.",
+          "translationJa": "バランスの良い間食を日課に組み込むことは、血糖値を安定させるための重要な戦略です。",
+          "id": "advanced-2026-12-19-s01",
           "startMs": 0,
-          "endMs": 5339,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s01.m4a"
+          "endMs": 5326,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many learners overlook the importance of organizing their digital environment to maximize learning outcomes.",
-          "translationJa": "多くの学習者は、学習成果を最大化するためのデジタル環境の整理の重要性を見落としています。",
-          "id": "advanced-2026-12-18-s02",
-          "startMs": 5739,
-          "endMs": 11618,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s02.m4a"
+          "text": "Many individuals experience a mid-afternoon energy slump caused by relying on processed and sugary foods.",
+          "translationJa": "多くの人が、加工食品や砂糖の多い食品に頼ることで、午後のエネルギー低下を経験しています。",
+          "id": "advanced-2026-12-19-s02",
+          "startMs": 5726,
+          "endMs": 11640,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "First, establish a centralized hub where you can store all your essential learning materials.",
-          "translationJa": "まず、すべての重要な学習資料を保存できる中央ハブを確立してください。",
-          "id": "advanced-2026-12-18-s03",
-          "startMs": 12018,
-          "endMs": 17325,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s03.m4a"
+          "text": "To maintain cognitive function, focus on snacks that provide a steady release of slow-burning energy.",
+          "translationJa": "認知機能を維持するために、ゆっくりと燃焼するエネルギーを安定して供給する間食に注目しましょう。",
+          "id": "advanced-2026-12-19-s03",
+          "startMs": 12040,
+          "endMs": 17764,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Utilize cloud-based storage solutions to ensure your notes are accessible across all your devices.",
-          "translationJa": "クラウドベースのストレージを活用して、すべてのデバイスからノートにアクセスできるようにしましょう。",
-          "id": "advanced-2026-12-18-s04",
-          "startMs": 17725,
-          "endMs": 23221,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s04.m4a"
+          "text": "Pairing complex carbohydrates with a source of protein helps prevent sudden spikes in your glucose.",
+          "translationJa": "複合炭水化物とタンパク質を組み合わせることは、血糖値の急上昇を防ぐのに役立ちます。",
+          "id": "advanced-2026-12-19-s04",
+          "startMs": 18164,
+          "endMs": 23629,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Implementing a tagging system allows for rapid retrieval of information when you need it.",
-          "translationJa": "タグ付けシステムを導入することで、必要な時に情報を素早く検索できるようになります。",
-          "id": "advanced-2026-12-18-s05",
-          "startMs": 23621,
-          "endMs": 28146,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s05.m4a"
+          "text": "For example, apple slices paired with almond butter offer both essential fiber and healthy fats.",
+          "translationJa": "例えば、アーモンドバターを添えたリンゴのスライスは、不可欠な食物繊維と健康的な脂質の両方を提供します。",
+          "id": "advanced-2026-12-19-s05",
+          "startMs": 24029,
+          "endMs": 29650,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Smart reminders should be scheduled to prompt reviews of previously studied topics periodically.",
-          "translationJa": "以前学習したトピックの復習を促すために、スマートリマインダーを定期的にスケジュールすべきです。",
-          "id": "advanced-2026-12-18-s06",
-          "startMs": 28546,
-          "endMs": 33900,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s06.m4a"
+          "text": "Mindful eating is another essential component that helps you recognize genuine hunger versus emotional cravings.",
+          "translationJa": "マインドフル・イーティングは、本物の空腹と感情的な欲求を見分けるのに役立つもう一つの重要な要素です。",
+          "id": "advanced-2026-12-19-s06",
+          "startMs": 30050,
+          "endMs": 36080,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "By automating basic organizational tasks, you save valuable mental energy for deeper cognitive work.",
-          "translationJa": "基本的な整理作業を自動化することで、より深い思考作業のために貴重な精神的エネルギーを節約できます。",
-          "id": "advanced-2026-12-18-s07",
-          "startMs": 34300,
-          "endMs": 40388,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s07.m4a"
+          "text": "It is advisable to avoid eating directly from large bags to prevent unintentional overconsumption of calories.",
+          "translationJa": "意図しないカロリーの過剰摂取を防ぐため、大きな袋から直接食べることは避けるのが賢明です。",
+          "id": "advanced-2026-12-19-s07",
+          "startMs": 36480,
+          "endMs": 42561,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Regularly auditing your digital files prevents the accumulation of unnecessary data and mental clutter.",
-          "translationJa": "デジタルファイルを定期的に監査することで、不要なデータや精神的な混乱の蓄積を防げます。",
-          "id": "advanced-2026-12-18-s08",
-          "startMs": 40788,
-          "endMs": 46426,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s08.m4a"
+          "text": "Pre-portioning your snacks at the beginning of the week saves time and encourages smarter food choices.",
+          "translationJa": "週の初めに間食を小分けにしておくことは、時間を節約し、より賢明な食品選択を促します。",
+          "id": "advanced-2026-12-19-s08",
+          "startMs": 42961,
+          "endMs": 48056,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Focus on integrating tools that communicate well with each other to reduce manual effort.",
-          "translationJa": "手作業を減らすために、互いに連携できるツールを統合することに注力してください。",
-          "id": "advanced-2026-12-18-s09",
-          "startMs": 46826,
-          "endMs": 51599,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s09.m4a"
+          "text": "Hydration plays an often overlooked role in managing appetite and supporting your body's metabolic processes efficiently.",
+          "translationJa": "水分補給は、食欲を管理し、体の代謝プロセスを効率的にサポートする上で、見過ごされがちな役割を果たします。",
+          "id": "advanced-2026-12-19-s09",
+          "startMs": 48456,
+          "endMs": 54907,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "A well-structured digital space significantly lowers the barrier to starting your daily study routine.",
-          "translationJa": "適切に構築されたデジタル空間は、毎日の学習ルーチンを開始するハードルを大幅に下げます。",
-          "id": "advanced-2026-12-18-s10",
-          "startMs": 51999,
-          "endMs": 57336,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s10.m4a"
+          "text": "Consistency in these habits eventually leads to improved stamina and better overall physical and mental health.",
+          "translationJa": "これらの習慣を継続することは、最終的にスタミナの向上と、より良い全体的な心身の健康につながります。",
+          "id": "advanced-2026-12-19-s10",
+          "startMs": 55307,
+          "endMs": 61216,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Mastering these organizational habits leads to sustainable growth in your long-term learning goals.",
-          "translationJa": "これらの整理習慣を習得することは、長期的な学習目標における持続可能な成長につながります。",
-          "id": "advanced-2026-12-18-s11",
-          "startMs": 57736,
-          "endMs": 62709,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s11.m4a"
+          "text": "Ultimately, the goal is to create a sustainable lifestyle that supports your long-term wellness objectives.",
+          "translationJa": "最終的な目標は、長期的な健康目標をサポートする持続可能なライフスタイルを作り上げることです。",
+          "id": "advanced-2026-12-19-s11",
+          "startMs": 61616,
+          "endMs": 67427,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s11.m4a"
         },
         {
           "index": 11,
-          "text": "Commit to refining your system until it feels like a natural part of your process.",
-          "translationJa": "自分のプロセスの一部として自然に感じられるようになるまで、システムを改善し続けてください。",
-          "id": "advanced-2026-12-18-s12",
-          "startMs": 63109,
-          "endMs": 67462,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced-s12.m4a"
+          "text": "Take small steps today and observe how these simple nutritional changes positively impact your daily life.",
+          "translationJa": "今日から小さな一歩を踏み出し、これらの単純な栄養面の変化が日常生活にどのような好影響を与えるか観察してください。",
+          "id": "advanced-2026-12-19-s12",
+          "startMs": 67827,
+          "endMs": 73597,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "seamless",
-          "meaningJa": "シームレスな、途切れのない",
-          "exampleEn": "The transition was seamless.",
-          "exampleJa": "移行はシームレスでした。"
-        },
-        {
-          "word": "centralized",
-          "meaningJa": "中央集権的な、集中管理された",
-          "exampleEn": "We have a centralized system.",
-          "exampleJa": "私たちは集中管理システムを持っています。"
-        },
-        {
-          "word": "retrieval",
-          "meaningJa": "検索、回収",
-          "exampleEn": "Fast retrieval is important.",
-          "exampleJa": "素早い検索が重要です。"
+          "word": "stabilizing",
+          "meaningJa": "安定させる",
+          "exampleEn": "Eating breakfast helps in stabilizing blood sugar.",
+          "exampleJa": "朝食をとることは血糖値を安定させるのに役立ちます。"
         },
         {
           "word": "cognitive",
-          "meaningJa": "認識の、認知の",
-          "exampleEn": "It requires cognitive effort.",
-          "exampleJa": "それは認知的な努力を要します。"
+          "meaningJa": "認知の",
+          "exampleEn": "Exercise is good for cognitive function.",
+          "exampleJa": "運動は認知機能に良いです。"
         },
         {
-          "word": "sustainable",
-          "meaningJa": "持続可能な",
-          "exampleEn": "We need sustainable solutions.",
-          "exampleJa": "私たちは持続可能な解決策が必要です。"
+          "word": "glucose",
+          "meaningJa": "ブドウ糖、血糖",
+          "exampleEn": "The body breaks down food into glucose.",
+          "exampleJa": "体は食べ物をブドウ糖に分解します。"
+        },
+        {
+          "word": "mindful",
+          "meaningJa": "意識的な、注意深い",
+          "exampleEn": "Be mindful of what you eat.",
+          "exampleJa": "何を食べるか意識してください。"
+        },
+        {
+          "word": "metabolic",
+          "meaningJa": "代謝の",
+          "exampleEn": "The drink helps boost your metabolic rate.",
+          "exampleJa": "その飲み物は代謝率を高めるのに役立ちます。"
         }
       ],
-      "id": "advanced-2026-12-18",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-18/advanced.m4a",
-      "durationSeconds": 65
+      "id": "advanced-2026-12-19",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced.m4a",
+      "durationSeconds": 71
     }
   ],
-  "topicCategory": "science_technology"
+  "topicCategory": "health_wellness"
 }
