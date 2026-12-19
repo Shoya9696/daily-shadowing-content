@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2026-12-19T15:01:27Z",
+  "lessonDate": "2026-12-20",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Smart Shopping Habits",
+      "cefrLevel": "A2",
+      "summaryJa": "賢い買い物の習慣について学び、衝動買いを避ける方法を紹介します。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/comparing-prices"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Do you like to go shopping for new items every single weekend?",
+          "translationJa": "あなたは毎週末、新しいアイテムを買いに行くのが好きですか？",
+          "id": "beginner-2026-12-20-s01",
+          "startMs": 0,
+          "endMs": 3370,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "It is very important to look at the prices before you buy.",
+          "translationJa": "買う前に価格を確認することは非常に重要です。",
+          "id": "beginner-2026-12-20-s02",
+          "startMs": 3770,
+          "endMs": 6936,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Many people buy things without thinking about the total cost today.",
+          "translationJa": "多くの人は、今日の合計金額を考えずに物を買います。",
+          "id": "beginner-2026-12-20-s03",
+          "startMs": 7336,
+          "endMs": 10951,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "You should compare the prices at different stores in your local area.",
+          "translationJa": "地元のさまざまな店で価格を比較すべきです。",
+          "id": "beginner-2026-12-20-s04",
+          "startMs": 11351,
+          "endMs": 14676,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Sometimes you can find the same product for a much lower price.",
+          "translationJa": "時には、同じ商品をずっと安い価格で見つけることができます。",
+          "id": "beginner-2026-12-20-s05",
+          "startMs": 15076,
+          "endMs": 18527,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Take your time and do not rush when you are at stores.",
+          "translationJa": "店にいるときは時間をかけて、急がないようにしてください。",
+          "id": "beginner-2026-12-20-s06",
+          "startMs": 18927,
+          "endMs": 21574,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "It is a good idea to make a list before you leave.",
+          "translationJa": "出かける前にリストを作るのは良い考えです。",
+          "id": "beginner-2026-12-20-s07",
+          "startMs": 21974,
+          "endMs": 24560,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "This simple habit will help you save a lot of your money.",
+          "translationJa": "この単純な習慣は、あなたがお金をたくさん節約するのに役立ちます。",
+          "id": "beginner-2026-12-20-s08",
+          "startMs": 24960,
+          "endMs": 27629,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Being a smart shopper makes your daily life much easier and better.",
+          "translationJa": "賢い買い物客になることは、あなたの日常生活をずっと楽で良いものにします。",
+          "id": "beginner-2026-12-20-s09",
+          "startMs": 28029,
+          "endMs": 31424,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s09.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "compare",
+          "meaningJa": "比較する",
+          "exampleEn": "Compare the prices of both items.",
+          "exampleJa": "両方の商品の価格を比較してください。"
+        },
+        {
+          "word": "product",
+          "meaningJa": "製品",
+          "exampleEn": "This store sells many new products.",
+          "exampleJa": "この店は多くの新製品を売っています。"
+        },
+        {
+          "word": "habit",
+          "meaningJa": "習慣",
+          "exampleEn": "Eating healthy is a good habit.",
+          "exampleJa": "健康的に食べることは良い習慣です。"
+        },
+        {
+          "word": "local",
+          "meaningJa": "地元の",
+          "exampleEn": "Support your local businesses.",
+          "exampleJa": "地元のビジネスを支援しましょう。"
+        },
+        {
+          "word": "total",
+          "meaningJa": "合計",
+          "exampleEn": "What is the total cost?",
+          "exampleJa": "合計金額はいくらですか？"
+        }
+      ],
+      "id": "beginner-2026-12-20",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner.m4a",
+      "durationSeconds": 30
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "How to Make Better Purchasing Decisions",
+      "cefrLevel": "B1",
+      "summaryJa": "賢い消費行動と、衝動買いを抑えて価値を見極めるためのヒント。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/comparing-prices"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Making smart purchasing decisions is a skill that everyone can learn over time.",
+          "translationJa": "賢い購買決定を下すことは、誰でも時間をかけて学べるスキルです。",
+          "id": "intermediate-2026-12-20-s01",
+          "startMs": 0,
+          "endMs": 4265,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Before you spend your hard-earned money, you should always check the market prices first.",
+          "translationJa": "苦労して稼いだお金を使う前に、まずは常に市場価格を確認すべきです。",
+          "id": "intermediate-2026-12-20-s02",
+          "startMs": 4665,
+          "endMs": 9174,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Many retailers offer different prices for the exact same item in their online shops.",
+          "translationJa": "多くの小売業者は、オンラインショップで全く同じ商品に対して異なる価格を提示しています。",
+          "id": "intermediate-2026-12-20-s03",
+          "startMs": 9574,
+          "endMs": 14245,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Do not let attractive advertisements force you into making a quick and unnecessary purchase.",
+          "translationJa": "魅力的な広告に惑わされて、早まった不必要な買い物をしないようにしましょう。",
+          "id": "intermediate-2026-12-20-s04",
+          "startMs": 14645,
+          "endMs": 19629,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "It is helpful to wait for a day before buying something expensive or new.",
+          "translationJa": "高価なものや新しいものを買う前に、一日待ってみるのが役に立ちます。",
+          "id": "intermediate-2026-12-20-s05",
+          "startMs": 20029,
+          "endMs": 23846,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "This cooling-off period helps you decide if you really need the item at all.",
+          "translationJa": "この冷却期間は、そのアイテムが本当に必要なのかどうかを判断する助けになります。",
+          "id": "intermediate-2026-12-20-s06",
+          "startMs": 24246,
+          "endMs": 28122,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "You can also read honest reviews from other customers to see the true value.",
+          "translationJa": "また、他の顧客からの正直なレビューを読んで、真の価値を確認することもできます。",
+          "id": "intermediate-2026-12-20-s07",
+          "startMs": 28522,
+          "endMs": 32532,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Sometimes paying a little bit more for quality is better than buying cheap items.",
+          "translationJa": "時には、安い物を買うよりも、品質のためにもう少し払うほうが良いこともあります。",
+          "id": "intermediate-2026-12-20-s08",
+          "startMs": 32932,
+          "endMs": 37138,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Always ask yourself if the item will provide long-term benefits to your daily life.",
+          "translationJa": "そのアイテムがあなたの日常生活に長期的な利益をもたらすかどうか、常に自問してください。",
+          "id": "intermediate-2026-12-20-s09",
+          "startMs": 37538,
+          "endMs": 41906,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "By following these simple steps, you will become a much more confident and careful shopper.",
+          "translationJa": "これらの簡単な手順に従うことで、あなたはもっと自信を持って慎重な買い物客になれるでしょう。",
+          "id": "intermediate-2026-12-20-s10",
+          "startMs": 42306,
+          "endMs": 47314,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Financial health starts with making one careful decision at a time in the store.",
+          "translationJa": "経済的な健全性は、店での一度に一つの慎重な決定から始まります。",
+          "id": "intermediate-2026-12-20-s11",
+          "startMs": 47714,
+          "endMs": 51895,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "purchasing",
+          "meaningJa": "購入",
+          "exampleEn": "Purchasing new equipment is necessary.",
+          "exampleJa": "新しい機材の購入が必要です。"
+        },
+        {
+          "word": "retailer",
+          "meaningJa": "小売業者",
+          "exampleEn": "The retailer has many locations.",
+          "exampleJa": "その小売業者は多くの店舗を持っています。"
+        },
+        {
+          "word": "unnecessary",
+          "meaningJa": "不必要な",
+          "exampleEn": "Avoid unnecessary expenses today.",
+          "exampleJa": "今日は不必要な出費を避けましょう。"
+        },
+        {
+          "word": "quality",
+          "meaningJa": "品質",
+          "exampleEn": "This brand is known for quality.",
+          "exampleJa": "このブランドは品質で知られています。"
+        },
+        {
+          "word": "confident",
+          "meaningJa": "自信のある",
+          "exampleEn": "She is confident in her choice.",
+          "exampleJa": "彼女は自分の選択に自信を持っています。"
+        }
+      ],
+      "id": "intermediate-2026-12-20",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate.m4a",
+      "durationSeconds": 50
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Mastering the Art of Value Comparison",
+      "cefrLevel": "B2",
+      "summaryJa": "価値ある買い物のための分析的なアプローチと、長期的な消費習慣の最適化。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/comparing-prices"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Developing a disciplined approach to spending is essential for maintaining long-term financial stability.",
+          "translationJa": "支出に対する規律あるアプローチを養うことは、長期的な経済的安定を維持するために不可欠です。",
+          "id": "advanced-2026-12-20-s01",
+          "startMs": 0,
+          "endMs": 5416,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Consumers often fall into the trap of impulse buying without performing any basic research.",
+          "translationJa": "消費者は、基本的な調査を行うことなく、衝動買いの罠に陥ることがよくあります。",
+          "id": "advanced-2026-12-20-s02",
+          "startMs": 5816,
+          "endMs": 10947,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Before finalizing a purchase, compare features and costs across several reputable online retail platforms.",
+          "translationJa": "購入を決定する前に、いくつかの評判の良いオンライン小売プラットフォームで機能とコストを比較してください。",
+          "id": "advanced-2026-12-20-s03",
+          "startMs": 11347,
+          "endMs": 17911,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Evaluate whether the item serves a functional purpose or if it is merely a luxury.",
+          "translationJa": "そのアイテムが機能的な目的を果たしているのか、それとも単なる贅沢品なのかを評価しましょう。",
+          "id": "advanced-2026-12-20-s04",
+          "startMs": 18311,
+          "endMs": 22638,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Consider the total cost of ownership rather than just the initial price tag shown.",
+          "translationJa": "表示されている初期価格だけでなく、所有にかかる総コストを考慮してください。",
+          "id": "advanced-2026-12-20-s05",
+          "startMs": 23038,
+          "endMs": 27415,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Many products require additional maintenance or supplies that can inflate your overall monthly expenses.",
+          "translationJa": "多くの製品は、追加のメンテナンスや消耗品を必要とし、月々の全体的な支出を膨らませる可能性があります。",
+          "id": "advanced-2026-12-20-s06",
+          "startMs": 27815,
+          "endMs": 33543,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Avoid letting limited-time offers create a false sense of urgency during your shopping experience.",
+          "translationJa": "期間限定のオファーによって、買い物の際に偽の緊急感を感じさせないようにしましょう。",
+          "id": "advanced-2026-12-20-s07",
+          "startMs": 33943,
+          "endMs": 39164,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Take a moment to reflect on your actual needs before reaching for your credit card.",
+          "translationJa": "クレジットカードに手を伸ばす前に、自分の実際のニーズを振り返る時間を少し持ちましょう。",
+          "id": "advanced-2026-12-20-s08",
+          "startMs": 39564,
+          "endMs": 43894,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Investing in durable goods often yields better value than frequently replacing cheaper, lower quality alternatives.",
+          "translationJa": "耐久消費財に投資することは、安い低品質な代替品を頻繁に買い替えるよりも良い価値を生むことが多いです。",
+          "id": "advanced-2026-12-20-s09",
+          "startMs": 44294,
+          "endMs": 50746,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Strategic planning ensures that every dollar spent aligns with your personal and household budget goals.",
+          "translationJa": "戦略的な計画は、使ったすべてのお金が個人の家計目標と一致することを保証します。",
+          "id": "advanced-2026-12-20-s10",
+          "startMs": 51146,
+          "endMs": 56558,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Mastering these habits allows you to enjoy your purchases while remaining financially responsible and prepared.",
+          "translationJa": "これらの習慣を習得することで、経済的な責任と準備を保ちながら、購入品を楽しむことができます。",
+          "id": "advanced-2026-12-20-s11",
+          "startMs": 56958,
+          "endMs": 62814,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "disciplined",
+          "meaningJa": "規律ある",
+          "exampleEn": "He maintains a disciplined schedule.",
+          "exampleJa": "彼は規律あるスケジュールを維持しています。"
+        },
+        {
+          "word": "reputable",
+          "meaningJa": "評判の良い",
+          "exampleEn": "Choose a reputable service provider.",
+          "exampleJa": "評判の良いサービスプロバイダーを選んでください。"
+        },
+        {
+          "word": "functional",
+          "meaningJa": "機能的な",
+          "exampleEn": "The design is simple and functional.",
+          "exampleJa": "そのデザインはシンプルで機能的です。"
+        },
+        {
+          "word": "durable",
+          "meaningJa": "耐久性のある",
+          "exampleEn": "These shoes are very durable.",
+          "exampleJa": "この靴はとても耐久性があります。"
+        },
+        {
+          "word": "strategic",
+          "meaningJa": "戦略的な",
+          "exampleEn": "We need a strategic plan now.",
+          "exampleJa": "今、戦略的な計画が必要です。"
+        }
+      ],
+      "id": "advanced-2026-12-20",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced.m4a",
+      "durationSeconds": 61
+    }
+  ],
+  "topicCategory": "business_money"
+}

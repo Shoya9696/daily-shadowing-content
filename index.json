@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-18T15:01:29Z",
-  "latestLessonDate": "2026-12-19",
+  "generatedAtUtc": "2026-12-19T15:01:27Z",
+  "latestLessonDate": "2026-12-20",
   "days": [
+    {
+      "lessonDate": "2026-12-20",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-20.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Smart Shopping Habits",
+          "durationSeconds": 30,
+          "summaryJa": "賢い買い物の習慣について学び、衝動買いを避ける方法を紹介します。"
+        },
+        {
+          "level": "intermediate",
+          "title": "How to Make Better Purchasing Decisions",
+          "durationSeconds": 50,
+          "summaryJa": "賢い消費行動と、衝動買いを抑えて価値を見極めるためのヒント。"
+        },
+        {
+          "level": "advanced",
+          "title": "Mastering the Art of Value Comparison",
+          "durationSeconds": 61,
+          "summaryJa": "価値ある買い物のための分析的なアプローチと、長期的な消費習慣の最適化。"
+        }
+      ],
+      "topicCategory": "business_money"
+    },
     {
       "lessonDate": "2026-12-19",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-19.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",

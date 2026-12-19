@@ -1,434 +1,425 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-18T15:01:29Z",
-  "lessonDate": "2026-12-19",
+  "generatedAtUtc": "2026-12-19T15:01:27Z",
+  "lessonDate": "2026-12-20",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Choosing Balanced Snacks",
+      "title": "Smart Shopping Habits",
       "cefrLevel": "A2",
-      "summaryJa": "健康的でエネルギーを維持できる間食の選び方について学びます。",
+      "summaryJa": "賢い買い物の習慣について学び、衝動買いを避ける方法を紹介します。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/balanced-snacks"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/comparing-prices"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Choosing the right snacks helps you stay healthy every single day.",
-          "translationJa": "適切な間食を選ぶことは、毎日健康を維持するのに役立ちます。",
-          "id": "beginner-2026-12-19-s01",
+          "text": "Do you like to go shopping for new items every single weekend?",
+          "translationJa": "あなたは毎週末、新しいアイテムを買いに行くのが好きですか？",
+          "id": "beginner-2026-12-20-s01",
           "startMs": 0,
-          "endMs": 3377,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s01.m4a"
+          "endMs": 3370,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many people feel tired when they eat too much sugary food.",
-          "translationJa": "多くの人は砂糖の多い食べ物を食べすぎると疲れを感じます。",
-          "id": "beginner-2026-12-19-s02",
-          "startMs": 3777,
-          "endMs": 7044,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s02.m4a"
+          "text": "It is very important to look at the prices before you buy.",
+          "translationJa": "買う前に価格を確認することは非常に重要です。",
+          "id": "beginner-2026-12-20-s02",
+          "startMs": 3770,
+          "endMs": 6936,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "It is better to pick snacks with protein and healthy fiber.",
-          "translationJa": "タンパク質や健康的な食物繊維を含む間食を選ぶほうが良いでしょう。",
-          "id": "beginner-2026-12-19-s03",
-          "startMs": 7444,
-          "endMs": 10390,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s03.m4a"
+          "text": "Many people buy things without thinking about the total cost today.",
+          "translationJa": "多くの人は、今日の合計金額を考えずに物を買います。",
+          "id": "beginner-2026-12-20-s03",
+          "startMs": 7336,
+          "endMs": 10951,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "A handful of almonds is a perfect choice for your lunch.",
-          "translationJa": "アーモンドを一掴み食べるのは、昼食に最適な選択です。",
-          "id": "beginner-2026-12-19-s04",
-          "startMs": 10790,
-          "endMs": 13643,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s04.m4a"
+          "text": "You should compare the prices at different stores in your local area.",
+          "translationJa": "地元のさまざまな店で価格を比較すべきです。",
+          "id": "beginner-2026-12-20-s04",
+          "startMs": 11351,
+          "endMs": 14676,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "You should also try eating fresh fruit like apples or bananas.",
-          "translationJa": "リンゴやバナナのような新鮮な果物を食べることも試してみてください。",
-          "id": "beginner-2026-12-19-s05",
-          "startMs": 14043,
-          "endMs": 17356,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s05.m4a"
+          "text": "Sometimes you can find the same product for a much lower price.",
+          "translationJa": "時には、同じ商品をずっと安い価格で見つけることができます。",
+          "id": "beginner-2026-12-20-s05",
+          "startMs": 15076,
+          "endMs": 18527,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Think about your portion size to keep your energy levels steady.",
-          "translationJa": "エネルギーレベルを安定させるために、食べる量について考えましょう。",
-          "id": "beginner-2026-12-19-s06",
-          "startMs": 17756,
-          "endMs": 21066,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s06.m4a"
+          "text": "Take your time and do not rush when you are at stores.",
+          "translationJa": "店にいるときは時間をかけて、急がないようにしてください。",
+          "id": "beginner-2026-12-20-s06",
+          "startMs": 18927,
+          "endMs": 21574,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Drinking plenty of water is important when you have a snack.",
-          "translationJa": "間食をするときは、水をたくさん飲むことも大切です。",
-          "id": "beginner-2026-12-19-s07",
-          "startMs": 21466,
-          "endMs": 24512,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s07.m4a"
+          "text": "It is a good idea to make a list before you leave.",
+          "translationJa": "出かける前にリストを作るのは良い考えです。",
+          "id": "beginner-2026-12-20-s07",
+          "startMs": 21974,
+          "endMs": 24560,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Healthy habits make a big difference in how you feel today.",
-          "translationJa": "健康的な習慣は、今日の体調に大きな違いをもたらします。",
-          "id": "beginner-2026-12-19-s08",
-          "startMs": 24912,
-          "endMs": 28009,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s08.m4a"
+          "text": "This simple habit will help you save a lot of your money.",
+          "translationJa": "この単純な習慣は、あなたがお金をたくさん節約するのに役立ちます。",
+          "id": "beginner-2026-12-20-s08",
+          "startMs": 24960,
+          "endMs": 27629,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Try these simple tips to improve your own daily eating habits.",
-          "translationJa": "日々の食生活を改善するために、これらの簡単なヒントを試してください。",
-          "id": "beginner-2026-12-19-s09",
-          "startMs": 28409,
-          "endMs": 31706,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner-s09.m4a"
+          "text": "Being a smart shopper makes your daily life much easier and better.",
+          "translationJa": "賢い買い物客になることは、あなたの日常生活をずっと楽で良いものにします。",
+          "id": "beginner-2026-12-20-s09",
+          "startMs": 28029,
+          "endMs": 31424,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "snack",
-          "meaningJa": "間食、軽食",
-          "exampleEn": "I usually have a healthy snack at three.",
-          "exampleJa": "普段3時に健康的な間食をとります。"
+          "word": "compare",
+          "meaningJa": "比較する",
+          "exampleEn": "Compare the prices of both items.",
+          "exampleJa": "両方の商品の価格を比較してください。"
         },
         {
-          "word": "protein",
-          "meaningJa": "タンパク質",
-          "exampleEn": "Eggs are a good source of protein.",
-          "exampleJa": "卵は良いタンパク源です。"
+          "word": "product",
+          "meaningJa": "製品",
+          "exampleEn": "This store sells many new products.",
+          "exampleJa": "この店は多くの新製品を売っています。"
         },
         {
-          "word": "fiber",
-          "meaningJa": "食物繊維",
-          "exampleEn": "Fiber is good for your digestion.",
-          "exampleJa": "食物繊維は消化に良いです。"
+          "word": "habit",
+          "meaningJa": "習慣",
+          "exampleEn": "Eating healthy is a good habit.",
+          "exampleJa": "健康的に食べることは良い習慣です。"
         },
         {
-          "word": "portion",
-          "meaningJa": "一人前、部分",
-          "exampleEn": "Control your portion size carefully.",
-          "exampleJa": "一人前の量を慎重に管理してください。"
+          "word": "local",
+          "meaningJa": "地元の",
+          "exampleEn": "Support your local businesses.",
+          "exampleJa": "地元のビジネスを支援しましょう。"
         },
         {
-          "word": "steady",
-          "meaningJa": "安定した",
-          "exampleEn": "Keep your energy levels steady.",
-          "exampleJa": "エネルギーレベルを安定させてください。"
+          "word": "total",
+          "meaningJa": "合計",
+          "exampleEn": "What is the total cost?",
+          "exampleJa": "合計金額はいくらですか？"
         }
       ],
-      "id": "beginner-2026-12-19",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/beginner.m4a",
+      "id": "beginner-2026-12-20",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/beginner.m4a",
       "durationSeconds": 30
     },
     {
       "levelGroup": "intermediate",
-      "title": "Choosing Balanced Snacks",
+      "title": "How to Make Better Purchasing Decisions",
       "cefrLevel": "B1",
-      "summaryJa": "健康を維持し、エネルギーを安定させるためのバランスの良い間食の選び方。",
+      "summaryJa": "賢い消費行動と、衝動買いを抑えて価値を見極めるためのヒント。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/balanced-snacks"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/comparing-prices"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Finding healthy snacks is a great way to maintain energy throughout your busy day.",
-          "translationJa": "健康的な間食を見つけることは、忙しい一日の間、エネルギーを維持する素晴らしい方法です。",
-          "id": "intermediate-2026-12-19-s01",
+          "text": "Making smart purchasing decisions is a skill that everyone can learn over time.",
+          "translationJa": "賢い購買決定を下すことは、誰でも時間をかけて学べるスキルです。",
+          "id": "intermediate-2026-12-20-s01",
           "startMs": 0,
-          "endMs": 4286,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s01.m4a"
+          "endMs": 4265,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many people struggle with afternoon fatigue because they choose snacks that are high in sugar.",
-          "translationJa": "多くの人は、砂糖の多い間食を選ぶために午後の疲労に苦しんでいます。",
-          "id": "intermediate-2026-12-19-s02",
-          "startMs": 4686,
-          "endMs": 9299,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s02.m4a"
+          "text": "Before you spend your hard-earned money, you should always check the market prices first.",
+          "translationJa": "苦労して稼いだお金を使う前に、まずは常に市場価格を確認すべきです。",
+          "id": "intermediate-2026-12-20-s02",
+          "startMs": 4665,
+          "endMs": 9174,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Instead of reaching for cookies, consider options that combine protein with healthy fats or fiber.",
-          "translationJa": "クッキーに手を伸ばす代わりに、タンパク質と健康的な脂質や食物繊維を組み合わせた選択肢を考えましょう。",
-          "id": "intermediate-2026-12-19-s03",
-          "startMs": 9699,
-          "endMs": 15164,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s03.m4a"
+          "text": "Many retailers offer different prices for the exact same item in their online shops.",
+          "translationJa": "多くの小売業者は、オンラインショップで全く同じ商品に対して異なる価格を提示しています。",
+          "id": "intermediate-2026-12-20-s03",
+          "startMs": 9574,
+          "endMs": 14245,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Greek yogurt topped with berries provides a satisfying crunch and keeps you full much longer.",
-          "translationJa": "ベリーをトッピングしたギリシャヨーグルトは、満足感のある歯ごたえを提供し、長時間満腹感を保ちます。",
-          "id": "intermediate-2026-12-19-s04",
-          "startMs": 15564,
-          "endMs": 20432,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s04.m4a"
+          "text": "Do not let attractive advertisements force you into making a quick and unnecessary purchase.",
+          "translationJa": "魅力的な広告に惑わされて、早まった不必要な買い物をしないようにしましょう。",
+          "id": "intermediate-2026-12-20-s04",
+          "startMs": 14645,
+          "endMs": 19629,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "If you prefer something savory, raw vegetables with hummus are an excellent and crunchy choice.",
-          "translationJa": "もし塩味のものが好きなら、フムスを添えた生野菜は素晴らしく歯ごたえのある選択肢です。",
-          "id": "intermediate-2026-12-19-s05",
-          "startMs": 20832,
-          "endMs": 26030,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s05.m4a"
+          "text": "It is helpful to wait for a day before buying something expensive or new.",
+          "translationJa": "高価なものや新しいものを買う前に、一日待ってみるのが役に立ちます。",
+          "id": "intermediate-2026-12-20-s05",
+          "startMs": 20029,
+          "endMs": 23846,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Portion control is equally important to ensure you do not consume too many extra calories.",
-          "translationJa": "余分なカロリーを摂取しすぎないように、食事量をコントロールすることも同様に重要です。",
-          "id": "intermediate-2026-12-19-s06",
-          "startMs": 26430,
-          "endMs": 31666,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s06.m4a"
+          "text": "This cooling-off period helps you decide if you really need the item at all.",
+          "translationJa": "この冷却期間は、そのアイテムが本当に必要なのかどうかを判断する助けになります。",
+          "id": "intermediate-2026-12-20-s06",
+          "startMs": 24246,
+          "endMs": 28122,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Try preparing small portions in advance so that you are ready when hunger strikes you.",
-          "translationJa": "空腹に襲われたときにすぐ食べられるよう、少量を事前に準備しておきましょう。",
-          "id": "intermediate-2026-12-19-s07",
-          "startMs": 32066,
-          "endMs": 36629,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s07.m4a"
+          "text": "You can also read honest reviews from other customers to see the true value.",
+          "translationJa": "また、他の顧客からの正直なレビューを読んで、真の価値を確認することもできます。",
+          "id": "intermediate-2026-12-20-s07",
+          "startMs": 28522,
+          "endMs": 32532,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Drinking water alongside your snack can also help you feel more satisfied after eating it.",
-          "translationJa": "間食と一緒に水を飲むことも、食べた後により満足感を得る助けになります。",
-          "id": "intermediate-2026-12-19-s08",
-          "startMs": 37029,
-          "endMs": 41967,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s08.m4a"
+          "text": "Sometimes paying a little bit more for quality is better than buying cheap items.",
+          "translationJa": "時には、安い物を買うよりも、品質のためにもう少し払うほうが良いこともあります。",
+          "id": "intermediate-2026-12-20-s08",
+          "startMs": 32932,
+          "endMs": 37138,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "By making these small adjustments, you will notice an improvement in your overall daily focus.",
-          "translationJa": "これらの小さな調整を行うことで、日々の全体的な集中力の向上に気づくでしょう。",
-          "id": "intermediate-2026-12-19-s09",
-          "startMs": 42367,
-          "endMs": 47480,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s09.m4a"
+          "text": "Always ask yourself if the item will provide long-term benefits to your daily life.",
+          "translationJa": "そのアイテムがあなたの日常生活に長期的な利益をもたらすかどうか、常に自問してください。",
+          "id": "intermediate-2026-12-20-s09",
+          "startMs": 37538,
+          "endMs": 41906,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Healthy snacking is all about planning ahead and listening to what your body really needs.",
-          "translationJa": "健康的な間食とは、前もって計画を立て、体が本当に必要としているものに耳を傾けることです。",
-          "id": "intermediate-2026-12-19-s10",
-          "startMs": 47880,
-          "endMs": 52277,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s10.m4a"
+          "text": "By following these simple steps, you will become a much more confident and careful shopper.",
+          "translationJa": "これらの簡単な手順に従うことで、あなたはもっと自信を持って慎重な買い物客になれるでしょう。",
+          "id": "intermediate-2026-12-20-s10",
+          "startMs": 42306,
+          "endMs": 47314,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Start experimenting with different combinations today to find the snacks that work for you.",
-          "translationJa": "自分に合う間食を見つけるために、今日からさまざまな組み合わせを試してみましょう。",
-          "id": "intermediate-2026-12-19-s11",
-          "startMs": 52677,
-          "endMs": 57474,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate-s11.m4a"
+          "text": "Financial health starts with making one careful decision at a time in the store.",
+          "translationJa": "経済的な健全性は、店での一度に一つの慎重な決定から始まります。",
+          "id": "intermediate-2026-12-20-s11",
+          "startMs": 47714,
+          "endMs": 51895,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "fatigue",
-          "meaningJa": "疲労",
-          "exampleEn": "He suffered from constant fatigue.",
-          "exampleJa": "彼は慢性的疲労に苦しんでいました。"
+          "word": "purchasing",
+          "meaningJa": "購入",
+          "exampleEn": "Purchasing new equipment is necessary.",
+          "exampleJa": "新しい機材の購入が必要です。"
         },
         {
-          "word": "savory",
-          "meaningJa": "塩味の、風味の良い",
-          "exampleEn": "I prefer savory snacks over sweet ones.",
-          "exampleJa": "甘いものより塩味の軽食が好きです。"
+          "word": "retailer",
+          "meaningJa": "小売業者",
+          "exampleEn": "The retailer has many locations.",
+          "exampleJa": "その小売業者は多くの店舗を持っています。"
         },
         {
-          "word": "hummus",
-          "meaningJa": "フムス（ひよこ豆のペースト）",
-          "exampleEn": "Hummus is very popular in the Middle East.",
-          "exampleJa": "フムスは中東でとても人気があります。"
+          "word": "unnecessary",
+          "meaningJa": "不必要な",
+          "exampleEn": "Avoid unnecessary expenses today.",
+          "exampleJa": "今日は不必要な出費を避けましょう。"
         },
         {
-          "word": "consume",
-          "meaningJa": "消費する、摂取する",
-          "exampleEn": "We consume too much sugar daily.",
-          "exampleJa": "私たちは毎日砂糖を摂取しすぎています。"
+          "word": "quality",
+          "meaningJa": "品質",
+          "exampleEn": "This brand is known for quality.",
+          "exampleJa": "このブランドは品質で知られています。"
         },
         {
-          "word": "adjustments",
-          "meaningJa": "調整、修正",
-          "exampleEn": "Small adjustments lead to big changes.",
-          "exampleJa": "小さな調整が大きな変化につながります。"
+          "word": "confident",
+          "meaningJa": "自信のある",
+          "exampleEn": "She is confident in her choice.",
+          "exampleJa": "彼女は自分の選択に自信を持っています。"
         }
       ],
-      "id": "intermediate-2026-12-19",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/intermediate.m4a",
-      "durationSeconds": 56
+      "id": "intermediate-2026-12-20",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/intermediate.m4a",
+      "durationSeconds": 50
     },
     {
       "levelGroup": "advanced",
-      "title": "Choosing Balanced Snacks",
+      "title": "Mastering the Art of Value Comparison",
       "cefrLevel": "B2",
-      "summaryJa": "健康的な間食の選び方と、持続可能なエネルギー管理のための戦略。",
+      "summaryJa": "価値ある買い物のための分析的なアプローチと、長期的な消費習慣の最適化。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/balanced-snacks"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/comparing-prices"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Integrating balanced snacks into your daily routine is a key strategy for stabilizing blood sugar.",
-          "translationJa": "バランスの良い間食を日課に組み込むことは、血糖値を安定させるための重要な戦略です。",
-          "id": "advanced-2026-12-19-s01",
+          "text": "Developing a disciplined approach to spending is essential for maintaining long-term financial stability.",
+          "translationJa": "支出に対する規律あるアプローチを養うことは、長期的な経済的安定を維持するために不可欠です。",
+          "id": "advanced-2026-12-20-s01",
           "startMs": 0,
-          "endMs": 5326,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s01.m4a"
+          "endMs": 5416,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many individuals experience a mid-afternoon energy slump caused by relying on processed and sugary foods.",
-          "translationJa": "多くの人が、加工食品や砂糖の多い食品に頼ることで、午後のエネルギー低下を経験しています。",
-          "id": "advanced-2026-12-19-s02",
-          "startMs": 5726,
-          "endMs": 11640,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s02.m4a"
+          "text": "Consumers often fall into the trap of impulse buying without performing any basic research.",
+          "translationJa": "消費者は、基本的な調査を行うことなく、衝動買いの罠に陥ることがよくあります。",
+          "id": "advanced-2026-12-20-s02",
+          "startMs": 5816,
+          "endMs": 10947,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "To maintain cognitive function, focus on snacks that provide a steady release of slow-burning energy.",
-          "translationJa": "認知機能を維持するために、ゆっくりと燃焼するエネルギーを安定して供給する間食に注目しましょう。",
-          "id": "advanced-2026-12-19-s03",
-          "startMs": 12040,
-          "endMs": 17764,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s03.m4a"
+          "text": "Before finalizing a purchase, compare features and costs across several reputable online retail platforms.",
+          "translationJa": "購入を決定する前に、いくつかの評判の良いオンライン小売プラットフォームで機能とコストを比較してください。",
+          "id": "advanced-2026-12-20-s03",
+          "startMs": 11347,
+          "endMs": 17911,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Pairing complex carbohydrates with a source of protein helps prevent sudden spikes in your glucose.",
-          "translationJa": "複合炭水化物とタンパク質を組み合わせることは、血糖値の急上昇を防ぐのに役立ちます。",
-          "id": "advanced-2026-12-19-s04",
-          "startMs": 18164,
-          "endMs": 23629,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s04.m4a"
+          "text": "Evaluate whether the item serves a functional purpose or if it is merely a luxury.",
+          "translationJa": "そのアイテムが機能的な目的を果たしているのか、それとも単なる贅沢品なのかを評価しましょう。",
+          "id": "advanced-2026-12-20-s04",
+          "startMs": 18311,
+          "endMs": 22638,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "For example, apple slices paired with almond butter offer both essential fiber and healthy fats.",
-          "translationJa": "例えば、アーモンドバターを添えたリンゴのスライスは、不可欠な食物繊維と健康的な脂質の両方を提供します。",
-          "id": "advanced-2026-12-19-s05",
-          "startMs": 24029,
-          "endMs": 29650,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s05.m4a"
+          "text": "Consider the total cost of ownership rather than just the initial price tag shown.",
+          "translationJa": "表示されている初期価格だけでなく、所有にかかる総コストを考慮してください。",
+          "id": "advanced-2026-12-20-s05",
+          "startMs": 23038,
+          "endMs": 27415,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Mindful eating is another essential component that helps you recognize genuine hunger versus emotional cravings.",
-          "translationJa": "マインドフル・イーティングは、本物の空腹と感情的な欲求を見分けるのに役立つもう一つの重要な要素です。",
-          "id": "advanced-2026-12-19-s06",
-          "startMs": 30050,
-          "endMs": 36080,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s06.m4a"
+          "text": "Many products require additional maintenance or supplies that can inflate your overall monthly expenses.",
+          "translationJa": "多くの製品は、追加のメンテナンスや消耗品を必要とし、月々の全体的な支出を膨らませる可能性があります。",
+          "id": "advanced-2026-12-20-s06",
+          "startMs": 27815,
+          "endMs": 33543,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "It is advisable to avoid eating directly from large bags to prevent unintentional overconsumption of calories.",
-          "translationJa": "意図しないカロリーの過剰摂取を防ぐため、大きな袋から直接食べることは避けるのが賢明です。",
-          "id": "advanced-2026-12-19-s07",
-          "startMs": 36480,
-          "endMs": 42561,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s07.m4a"
+          "text": "Avoid letting limited-time offers create a false sense of urgency during your shopping experience.",
+          "translationJa": "期間限定のオファーによって、買い物の際に偽の緊急感を感じさせないようにしましょう。",
+          "id": "advanced-2026-12-20-s07",
+          "startMs": 33943,
+          "endMs": 39164,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Pre-portioning your snacks at the beginning of the week saves time and encourages smarter food choices.",
-          "translationJa": "週の初めに間食を小分けにしておくことは、時間を節約し、より賢明な食品選択を促します。",
-          "id": "advanced-2026-12-19-s08",
-          "startMs": 42961,
-          "endMs": 48056,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s08.m4a"
+          "text": "Take a moment to reflect on your actual needs before reaching for your credit card.",
+          "translationJa": "クレジットカードに手を伸ばす前に、自分の実際のニーズを振り返る時間を少し持ちましょう。",
+          "id": "advanced-2026-12-20-s08",
+          "startMs": 39564,
+          "endMs": 43894,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Hydration plays an often overlooked role in managing appetite and supporting your body's metabolic processes efficiently.",
-          "translationJa": "水分補給は、食欲を管理し、体の代謝プロセスを効率的にサポートする上で、見過ごされがちな役割を果たします。",
-          "id": "advanced-2026-12-19-s09",
-          "startMs": 48456,
-          "endMs": 54907,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s09.m4a"
+          "text": "Investing in durable goods often yields better value than frequently replacing cheaper, lower quality alternatives.",
+          "translationJa": "耐久消費財に投資することは、安い低品質な代替品を頻繁に買い替えるよりも良い価値を生むことが多いです。",
+          "id": "advanced-2026-12-20-s09",
+          "startMs": 44294,
+          "endMs": 50746,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Consistency in these habits eventually leads to improved stamina and better overall physical and mental health.",
-          "translationJa": "これらの習慣を継続することは、最終的にスタミナの向上と、より良い全体的な心身の健康につながります。",
-          "id": "advanced-2026-12-19-s10",
-          "startMs": 55307,
-          "endMs": 61216,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s10.m4a"
+          "text": "Strategic planning ensures that every dollar spent aligns with your personal and household budget goals.",
+          "translationJa": "戦略的な計画は、使ったすべてのお金が個人の家計目標と一致することを保証します。",
+          "id": "advanced-2026-12-20-s10",
+          "startMs": 51146,
+          "endMs": 56558,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Ultimately, the goal is to create a sustainable lifestyle that supports your long-term wellness objectives.",
-          "translationJa": "最終的な目標は、長期的な健康目標をサポートする持続可能なライフスタイルを作り上げることです。",
-          "id": "advanced-2026-12-19-s11",
-          "startMs": 61616,
-          "endMs": 67427,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s11.m4a"
-        },
-        {
-          "index": 11,
-          "text": "Take small steps today and observe how these simple nutritional changes positively impact your daily life.",
-          "translationJa": "今日から小さな一歩を踏み出し、これらの単純な栄養面の変化が日常生活にどのような好影響を与えるか観察してください。",
-          "id": "advanced-2026-12-19-s12",
-          "startMs": 67827,
-          "endMs": 73597,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced-s12.m4a"
+          "text": "Mastering these habits allows you to enjoy your purchases while remaining financially responsible and prepared.",
+          "translationJa": "これらの習慣を習得することで、経済的な責任と準備を保ちながら、購入品を楽しむことができます。",
+          "id": "advanced-2026-12-20-s11",
+          "startMs": 56958,
+          "endMs": 62814,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "stabilizing",
-          "meaningJa": "安定させる",
-          "exampleEn": "Eating breakfast helps in stabilizing blood sugar.",
-          "exampleJa": "朝食をとることは血糖値を安定させるのに役立ちます。"
+          "word": "disciplined",
+          "meaningJa": "規律ある",
+          "exampleEn": "He maintains a disciplined schedule.",
+          "exampleJa": "彼は規律あるスケジュールを維持しています。"
         },
         {
-          "word": "cognitive",
-          "meaningJa": "認知の",
-          "exampleEn": "Exercise is good for cognitive function.",
-          "exampleJa": "運動は認知機能に良いです。"
+          "word": "reputable",
+          "meaningJa": "評判の良い",
+          "exampleEn": "Choose a reputable service provider.",
+          "exampleJa": "評判の良いサービスプロバイダーを選んでください。"
         },
         {
-          "word": "glucose",
-          "meaningJa": "ブドウ糖、血糖",
-          "exampleEn": "The body breaks down food into glucose.",
-          "exampleJa": "体は食べ物をブドウ糖に分解します。"
+          "word": "functional",
+          "meaningJa": "機能的な",
+          "exampleEn": "The design is simple and functional.",
+          "exampleJa": "そのデザインはシンプルで機能的です。"
         },
         {
-          "word": "mindful",
-          "meaningJa": "意識的な、注意深い",
-          "exampleEn": "Be mindful of what you eat.",
-          "exampleJa": "何を食べるか意識してください。"
+          "word": "durable",
+          "meaningJa": "耐久性のある",
+          "exampleEn": "These shoes are very durable.",
+          "exampleJa": "この靴はとても耐久性があります。"
         },
         {
-          "word": "metabolic",
-          "meaningJa": "代謝の",
-          "exampleEn": "The drink helps boost your metabolic rate.",
-          "exampleJa": "その飲み物は代謝率を高めるのに役立ちます。"
+          "word": "strategic",
+          "meaningJa": "戦略的な",
+          "exampleEn": "We need a strategic plan now.",
+          "exampleJa": "今、戦略的な計画が必要です。"
         }
       ],
-      "id": "advanced-2026-12-19",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-19/advanced.m4a",
-      "durationSeconds": 71
+      "id": "advanced-2026-12-20",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-20/advanced.m4a",
+      "durationSeconds": 61
     }
   ],
-  "topicCategory": "health_wellness"
+  "topicCategory": "business_money"
 }
