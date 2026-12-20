@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-19T15:01:27Z",
-  "latestLessonDate": "2026-12-20",
+  "generatedAtUtc": "2026-12-20T15:01:25Z",
+  "latestLessonDate": "2026-12-21",
   "days": [
+    {
+      "lessonDate": "2026-12-21",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-21.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Simple Ways to Save Energy",
+          "durationSeconds": 32,
+          "summaryJa": "家庭でできる簡単な省エネ習慣について学びます。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Practical Habits for Energy Efficiency",
+          "durationSeconds": 49,
+          "summaryJa": "日常生活で取り入れられる、効率的な省エネの工夫について紹介します。"
+        },
+        {
+          "level": "advanced",
+          "title": "The Impact of Conscious Energy Use",
+          "durationSeconds": 66,
+          "summaryJa": "意識的なエネルギー利用が、個人の生活と社会に与える影響を考察します。"
+        }
+      ],
+      "topicCategory": "environment_society"
+    },
     {
       "lessonDate": "2026-12-20",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-20.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -782,32 +808,6 @@
         }
       ],
       "topicCategory": "business_money"
-    },
-    {
-      "lessonDate": "2026-11-20",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-20.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Building a Daily Walking Habit",
-          "durationSeconds": 35,
-          "summaryJa": "忙しい日々の中でも、快適な靴を履いて少しずつ歩く習慣を身につけるための実践的なアドバイス。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Building a Daily Walking Habit",
-          "durationSeconds": 55,
-          "summaryJa": "忙しい毎日の中で、歩くことを習慣化し、健康を維持するための具体的な工夫と心構え。"
-        },
-        {
-          "level": "advanced",
-          "title": "Building a Daily Walking Habit",
-          "durationSeconds": 67,
-          "summaryJa": "歩く習慣を定着させるための戦略的アプローチと、ライフスタイルへの統合に関する考察。"
-        }
-      ],
-      "topicCategory": "health_wellness"
     }
   ]
 }
