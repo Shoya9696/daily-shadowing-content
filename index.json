@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-20T15:01:25Z",
-  "latestLessonDate": "2026-12-21",
+  "generatedAtUtc": "2026-12-21T15:02:32Z",
+  "latestLessonDate": "2026-12-22",
   "days": [
+    {
+      "lessonDate": "2026-12-22",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-22.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Giving Friendly Feedback",
+          "durationSeconds": 36,
+          "summaryJa": "相手を傷つけずに優しくアドバイスをするための実践的なヒント。"
+        },
+        {
+          "level": "intermediate",
+          "title": "The Art of Constructive Feedback",
+          "durationSeconds": 48,
+          "summaryJa": "相手の成長を促すための、建設的で思いやりのあるフィードバックの伝え方を学びます。"
+        },
+        {
+          "level": "advanced",
+          "title": "Mastering Gentle Suggestions",
+          "durationSeconds": 62,
+          "summaryJa": "人間関係を円滑にするための、洗練されたフィードバック技術と対話術について解説します。"
+        }
+      ],
+      "topicCategory": "communication_relationships"
+    },
     {
       "lessonDate": "2026-12-21",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-21.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -782,32 +808,6 @@
         }
       ],
       "topicCategory": "environment_society"
-    },
-    {
-      "lessonDate": "2026-11-21",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-21.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Starting Your Savings Journey",
-          "durationSeconds": 29,
-          "summaryJa": "貯蓄を始めるための第一歩として、目標設定と小さな習慣作りについて学びます。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Building a Sustainable Savings Plan",
-          "durationSeconds": 52,
-          "summaryJa": "無理のない貯蓄計画を立て、それを継続して達成するためのコツを紹介します。"
-        },
-        {
-          "level": "advanced",
-          "title": "Strategic Approaches to Personal Savings",
-          "durationSeconds": 60,
-          "summaryJa": "貯蓄を成功させるための戦略的なアプローチと、財務的なマインドセットについて解説します。"
-        }
-      ],
-      "topicCategory": "business_money"
     }
   ]
 }

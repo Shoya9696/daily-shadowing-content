@@ -1,0 +1,434 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2026-12-21T15:02:32Z",
+  "lessonDate": "2026-12-22",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Giving Friendly Feedback",
+      "cefrLevel": "A2",
+      "summaryJa": "相手を傷つけずに優しくアドバイスをするための実践的なヒント。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/friendly-feedback"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Giving feedback to a friend can sometimes feel like a difficult task.",
+          "translationJa": "友人にフィードバックを与えることは、時々難しい仕事のように感じることがあります。",
+          "id": "beginner-2026-12-22-s01",
+          "startMs": 0,
+          "endMs": 3800,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "However it is important to be honest while staying very kind today.",
+          "translationJa": "しかし、今日では非常に親切でありながら正直でいることが大切です。",
+          "id": "beginner-2026-12-22-s02",
+          "startMs": 4200,
+          "endMs": 7854,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "You should start your conversation by saying something positive about their work.",
+          "translationJa": "相手の仕事について何かポジティブなことを言って会話を始めると良いでしょう。",
+          "id": "beginner-2026-12-22-s03",
+          "startMs": 8254,
+          "endMs": 12345,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Focus on the specific behavior instead of judging their whole personality now.",
+          "translationJa": "相手の性格全体を判断するのではなく、具体的な行動に焦点を当ててください。",
+          "id": "beginner-2026-12-22-s04",
+          "startMs": 12745,
+          "endMs": 17077,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Try using phrases like I think or maybe we could try this.",
+          "translationJa": "「私はこう思う」や「もしかしたらこうできるかもしれない」といった表現を使ってみてください。",
+          "id": "beginner-2026-12-22-s05",
+          "startMs": 17477,
+          "endMs": 20658,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "These soft words help the other person feel much more comfortable inside.",
+          "translationJa": "こうした柔らかい言葉は、相手がより快適に感じる助けとなります。",
+          "id": "beginner-2026-12-22-s06",
+          "startMs": 21058,
+          "endMs": 24934,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Always listen to their side of the story with an open heart.",
+          "translationJa": "常にオープンな心で、相手側の言い分にも耳を傾けてください。",
+          "id": "beginner-2026-12-22-s07",
+          "startMs": 25334,
+          "endMs": 28274,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Good communication makes every single relationship much stronger and very healthy too.",
+          "translationJa": "良いコミュニケーションは、あらゆる人間関係をより強く、そしてとても健全なものにします。",
+          "id": "beginner-2026-12-22-s08",
+          "startMs": 28674,
+          "endMs": 33403,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Practice these simple steps to become a better friend to everyone today.",
+          "translationJa": "今日から誰にとってもより良い友人になるために、これらのシンプルなステップを練習しましょう。",
+          "id": "beginner-2026-12-22-s09",
+          "startMs": 33803,
+          "endMs": 37516,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s09.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "feedback",
+          "meaningJa": "フィードバック、意見",
+          "exampleEn": "Thank you for your helpful feedback.",
+          "exampleJa": "役立つ意見をくれてありがとう。"
+        },
+        {
+          "word": "honest",
+          "meaningJa": "正直な",
+          "exampleEn": "It is important to be honest with your friends.",
+          "exampleJa": "友達に対して正直でいることは大切です。"
+        },
+        {
+          "word": "positive",
+          "meaningJa": "前向きな、肯定的な",
+          "exampleEn": "Try to keep a positive attitude.",
+          "exampleJa": "前向きな姿勢を保つようにしてください。"
+        },
+        {
+          "word": "specific",
+          "meaningJa": "具体的な",
+          "exampleEn": "Can you give me a specific example?",
+          "exampleJa": "具体的な例を挙げてもらえますか？"
+        },
+        {
+          "word": "comfortable",
+          "meaningJa": "快適な、心地よい",
+          "exampleEn": "Make yourself comfortable here.",
+          "exampleJa": "ここでくつろいでください。"
+        }
+      ],
+      "id": "beginner-2026-12-22",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner.m4a",
+      "durationSeconds": 36
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "The Art of Constructive Feedback",
+      "cefrLevel": "B1",
+      "summaryJa": "相手の成長を促すための、建設的で思いやりのあるフィードバックの伝え方を学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/friendly-feedback"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Giving feedback is a vital skill for building healthy and lasting relationships.",
+          "translationJa": "フィードバックを伝えることは、健全で長続きする人間関係を築くための重要なスキルです。",
+          "id": "intermediate-2026-12-22-s01",
+          "startMs": 0,
+          "endMs": 4125,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "The key is to focus on the behavior rather than the person's character.",
+          "translationJa": "鍵となるのは、その人の性格ではなく行動に焦点を当てることです。",
+          "id": "intermediate-2026-12-22-s02",
+          "startMs": 4525,
+          "endMs": 8171,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "When you want to offer a suggestion, start with a supportive opening statement.",
+          "translationJa": "提案をしたいときは、まずは相手を支えるような言葉から始めましょう。",
+          "id": "intermediate-2026-12-22-s03",
+          "startMs": 8571,
+          "endMs": 12880,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Using phrases like I noticed can help reduce defensiveness in the other person.",
+          "translationJa": "「〜に気づいたのですが」といったフレーズを使うと、相手の防衛本能を減らすことができます。",
+          "id": "intermediate-2026-12-22-s04",
+          "startMs": 13280,
+          "endMs": 17591,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Timing is also very important when you need to address a sensitive issue.",
+          "translationJa": "デリケートな問題に対処する必要があるときは、タイミングも非常に重要です。",
+          "id": "intermediate-2026-12-22-s05",
+          "startMs": 17991,
+          "endMs": 21892,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Make sure you choose a private place where you can talk without distractions.",
+          "translationJa": "気が散ることなく話せるプライベートな場所を必ず選んでください。",
+          "id": "intermediate-2026-12-22-s06",
+          "startMs": 22292,
+          "endMs": 26220,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Listen carefully to their perspective before you decide to offer more advice.",
+          "translationJa": "さらにアドバイスをする前に、相手の視点に注意深く耳を傾けましょう。",
+          "id": "intermediate-2026-12-22-s07",
+          "startMs": 26620,
+          "endMs": 30723,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Constructive feedback should always aim to solve problems and improve the situation together.",
+          "translationJa": "建設的なフィードバックは、常に問題を解決し状況を改善することを目的とすべきです。",
+          "id": "intermediate-2026-12-22-s08",
+          "startMs": 31123,
+          "endMs": 35848,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "By being honest and kind, you show that you truly care about them.",
+          "translationJa": "誠実かつ親切であることで、あなたが本当に相手を大切に思っていることが伝わります。",
+          "id": "intermediate-2026-12-22-s09",
+          "startMs": 36248,
+          "endMs": 39991,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Effective communication creates an environment where everyone feels safe to share their ideas.",
+          "translationJa": "効果的なコミュニケーションは、誰もが安心して自分の意見を共有できる環境を作ります。",
+          "id": "intermediate-2026-12-22-s10",
+          "startMs": 40391,
+          "endMs": 45438,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Practicing these methods will help you become a much better communicator over time.",
+          "translationJa": "これらの方法を練習することで、時間をかけてより優れたコミュニケーターになれるでしょう。",
+          "id": "intermediate-2026-12-22-s11",
+          "startMs": 45838,
+          "endMs": 50109,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "vital",
+          "meaningJa": "不可欠な",
+          "exampleEn": "Communication is vital for teams.",
+          "exampleJa": "コミュニケーションはチームに不可欠です。"
+        },
+        {
+          "word": "character",
+          "meaningJa": "性格、人格",
+          "exampleEn": "He has a strong character.",
+          "exampleJa": "彼は強い性格をしています。"
+        },
+        {
+          "word": "defensiveness",
+          "meaningJa": "防衛的であること",
+          "exampleEn": "Avoid any hint of defensiveness.",
+          "exampleJa": "防衛的になる兆候は避けましょう。"
+        },
+        {
+          "word": "sensitive",
+          "meaningJa": "デリケートな、敏感な",
+          "exampleEn": "This is a sensitive topic.",
+          "exampleJa": "これはデリケートな話題です。"
+        },
+        {
+          "word": "perspective",
+          "meaningJa": "視点、考え方",
+          "exampleEn": "Try to see his perspective.",
+          "exampleJa": "彼の視点から見てみてください。"
+        }
+      ],
+      "id": "intermediate-2026-12-22",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate.m4a",
+      "durationSeconds": 48
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Mastering Gentle Suggestions",
+      "cefrLevel": "B2",
+      "summaryJa": "人間関係を円滑にするための、洗練されたフィードバック技術と対話術について解説します。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/friendly-feedback"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Providing feedback is an essential tool for maintaining strong professional and personal bonds.",
+          "translationJa": "フィードバックを提供することは、強力な仕事上および個人的な絆を維持するために不可欠なツールです。",
+          "id": "advanced-2026-12-22-s01",
+          "startMs": 0,
+          "endMs": 5025,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "The goal is to provide insight without triggering an emotional reaction from the listener.",
+          "translationJa": "目的は、聞き手から感情的な反応を引き起こすことなく、洞察を提供することにあります。",
+          "id": "advanced-2026-12-22-s02",
+          "startMs": 5425,
+          "endMs": 9744,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Focusing on observable actions allows you to remain objective throughout the entire conversation.",
+          "translationJa": "観察可能な行動に焦点を当てることで、会話全体を通じて客観性を保つことができます。",
+          "id": "advanced-2026-12-22-s03",
+          "startMs": 10144,
+          "endMs": 15300,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Avoid using absolute words like always or never when describing the current situation.",
+          "translationJa": "現状を説明する際には、「いつも」や「決して」のような絶対的な言葉は避けましょう。",
+          "id": "advanced-2026-12-22-s04",
+          "startMs": 15700,
+          "endMs": 20341,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Instead, use specific examples to clarify why your suggestion might be quite helpful.",
+          "translationJa": "その代わりに、なぜあなたの提案が非常に役立つ可能性があるのかを具体例で明らかにしましょう。",
+          "id": "advanced-2026-12-22-s05",
+          "startMs": 20741,
+          "endMs": 26067,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Engage the other person by asking open-ended questions about their own personal experience.",
+          "translationJa": "彼ら自身の経験についてオープンエンドの質問をすることで、相手を対話に引き込みましょう。",
+          "id": "advanced-2026-12-22-s06",
+          "startMs": 26467,
+          "endMs": 31409,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "This collaborative approach ensures that the feedback feels like a shared problem-solving exercise.",
+          "translationJa": "この協力的なアプローチは、フィードバックを共有された問題解決の練習のように感じさせます。",
+          "id": "advanced-2026-12-22-s07",
+          "startMs": 31809,
+          "endMs": 37194,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Remember that your tone of voice plays a significant role in how feedback lands.",
+          "translationJa": "声のトーンがフィードバックの伝わり方に大きな役割を果たすことを忘れないでください。",
+          "id": "advanced-2026-12-22-s08",
+          "startMs": 37594,
+          "endMs": 41734,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Maintaining a calm and warm demeanor helps create a safe space for open dialogue.",
+          "translationJa": "落ち着いた温かい態度を保つことは、開かれた対話のための安全な場所を作る助けになります。",
+          "id": "advanced-2026-12-22-s09",
+          "startMs": 42134,
+          "endMs": 46388,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Even when you disagree, validate their feelings before introducing your own alternative perspective.",
+          "translationJa": "たとえ意見が合わなくても、自分の代替的な視点を提示する前に、相手の感情を認めましょう。",
+          "id": "advanced-2026-12-22-s10",
+          "startMs": 46788,
+          "endMs": 52288,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Mastering these nuances will significantly improve your ability to influence others positively today.",
+          "translationJa": "これらのニュアンスを習得することは、今日、他者に前向きな影響を与えるあなたの能力を大幅に高めます。",
+          "id": "advanced-2026-12-22-s11",
+          "startMs": 52688,
+          "endMs": 58265,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Kindness and clarity together form the foundation of truly effective and sustainable communication.",
+          "translationJa": "優しさと明快さは、真に効果的で持続可能なコミュニケーションの基礎を形成します。",
+          "id": "advanced-2026-12-22-s12",
+          "startMs": 58665,
+          "endMs": 64062,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s12.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "essential",
+          "meaningJa": "必須の、極めて重要な",
+          "exampleEn": "Water is essential for life.",
+          "exampleJa": "水は生命に不可欠です。"
+        },
+        {
+          "word": "observable",
+          "meaningJa": "観察可能な",
+          "exampleEn": "We look for observable changes.",
+          "exampleJa": "私たちは観察可能な変化を探します。"
+        },
+        {
+          "word": "objective",
+          "meaningJa": "客観的な",
+          "exampleEn": "Please be objective in your report.",
+          "exampleJa": "レポートでは客観的になってください。"
+        },
+        {
+          "word": "collaborative",
+          "meaningJa": "協力的な",
+          "exampleEn": "It was a collaborative effort.",
+          "exampleJa": "それは協力的な努力でした。"
+        },
+        {
+          "word": "demeanor",
+          "meaningJa": "態度、振る舞い",
+          "exampleEn": "He has a professional demeanor.",
+          "exampleJa": "彼はプロフェッショナルな態度をしています。"
+        }
+      ],
+      "id": "advanced-2026-12-22",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced.m4a",
+      "durationSeconds": 62
+    }
+  ],
+  "topicCategory": "communication_relationships"
+}

@@ -1,425 +1,434 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-20T15:01:25Z",
-  "lessonDate": "2026-12-21",
+  "generatedAtUtc": "2026-12-21T15:02:32Z",
+  "lessonDate": "2026-12-22",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Simple Ways to Save Energy",
+      "title": "Giving Friendly Feedback",
       "cefrLevel": "A2",
-      "summaryJa": "家庭でできる簡単な省エネ習慣について学びます。",
+      "summaryJa": "相手を傷つけずに優しくアドバイスをするための実践的なヒント。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/energy-at-home"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/friendly-feedback"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Saving energy at home is very easy for everyone to do today.",
-          "translationJa": "家庭でエネルギーを節約することは、今日誰にでも簡単にできることです。",
-          "id": "beginner-2026-12-21-s01",
+          "text": "Giving feedback to a friend can sometimes feel like a difficult task.",
+          "translationJa": "友人にフィードバックを与えることは、時々難しい仕事のように感じることがあります。",
+          "id": "beginner-2026-12-22-s01",
           "startMs": 0,
-          "endMs": 3370,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/beginner-s01.m4a"
+          "endMs": 3800,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "First, you should turn off the lights when you leave a room.",
-          "translationJa": "まず、部屋を出るときは電気を消すようにしましょう。",
-          "id": "beginner-2026-12-21-s02",
-          "startMs": 3770,
-          "endMs": 6709,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/beginner-s02.m4a"
+          "text": "However it is important to be honest while staying very kind today.",
+          "translationJa": "しかし、今日では非常に親切でありながら正直でいることが大切です。",
+          "id": "beginner-2026-12-22-s02",
+          "startMs": 4200,
+          "endMs": 7854,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Natural light from the sun is good during the bright morning hours.",
-          "translationJa": "明るい午前中は、太陽の自然光を利用するのが良いですよ。",
-          "id": "beginner-2026-12-21-s03",
-          "startMs": 7109,
-          "endMs": 10297,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/beginner-s03.m4a"
+          "text": "You should start your conversation by saying something positive about their work.",
+          "translationJa": "相手の仕事について何かポジティブなことを言って会話を始めると良いでしょう。",
+          "id": "beginner-2026-12-22-s03",
+          "startMs": 8254,
+          "endMs": 12345,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "You can also wear warm clothes instead of turning on the heater.",
-          "translationJa": "ヒーターをつける代わりに、暖かい服を着ることもできます。",
-          "id": "beginner-2026-12-21-s04",
-          "startMs": 10697,
-          "endMs": 13824,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/beginner-s04.m4a"
+          "text": "Focus on the specific behavior instead of judging their whole personality now.",
+          "translationJa": "相手の性格全体を判断するのではなく、具体的な行動に焦点を当ててください。",
+          "id": "beginner-2026-12-22-s04",
+          "startMs": 12745,
+          "endMs": 17077,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "It is important to keep your windows closed during the cold winter.",
-          "translationJa": "寒い冬の間は窓を閉めておくことが大切です。",
-          "id": "beginner-2026-12-21-s05",
-          "startMs": 14224,
-          "endMs": 17576,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/beginner-s05.m4a"
+          "text": "Try using phrases like I think or maybe we could try this.",
+          "translationJa": "「私はこう思う」や「もしかしたらこうできるかもしれない」といった表現を使ってみてください。",
+          "id": "beginner-2026-12-22-s05",
+          "startMs": 17477,
+          "endMs": 20658,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Try to unplug your electronic devices when you are not using them.",
-          "translationJa": "使っていないときは、電子機器のプラグを抜くようにしましょう。",
-          "id": "beginner-2026-12-21-s06",
-          "startMs": 17976,
-          "endMs": 21680,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/beginner-s06.m4a"
+          "text": "These soft words help the other person feel much more comfortable inside.",
+          "translationJa": "こうした柔らかい言葉は、相手がより快適に感じる助けとなります。",
+          "id": "beginner-2026-12-22-s06",
+          "startMs": 21058,
+          "endMs": 24934,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Small habits like these help the environment and save you money too.",
-          "translationJa": "このような小さな習慣は、環境に役立ち、お金の節約にもなります。",
-          "id": "beginner-2026-12-21-s07",
-          "startMs": 22080,
-          "endMs": 25820,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/beginner-s07.m4a"
+          "text": "Always listen to their side of the story with an open heart.",
+          "translationJa": "常にオープンな心で、相手側の言い分にも耳を傾けてください。",
+          "id": "beginner-2026-12-22-s07",
+          "startMs": 25334,
+          "endMs": 28274,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Everyone in your family can work together to save more power daily.",
-          "translationJa": "家族みんなで協力すれば、毎日もっと節電できます。",
-          "id": "beginner-2026-12-21-s08",
-          "startMs": 26220,
-          "endMs": 29723,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/beginner-s08.m4a"
+          "text": "Good communication makes every single relationship much stronger and very healthy too.",
+          "translationJa": "良いコミュニケーションは、あらゆる人間関係をより強く、そしてとても健全なものにします。",
+          "id": "beginner-2026-12-22-s08",
+          "startMs": 28674,
+          "endMs": 33403,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Let us start making these positive changes in our homes right now.",
-          "translationJa": "今すぐ家でこれらの前向きな変化を起こし始めましょう。",
-          "id": "beginner-2026-12-21-s09",
-          "startMs": 30123,
-          "endMs": 33703,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/beginner-s09.m4a"
+          "text": "Practice these simple steps to become a better friend to everyone today.",
+          "translationJa": "今日から誰にとってもより良い友人になるために、これらのシンプルなステップを練習しましょう。",
+          "id": "beginner-2026-12-22-s09",
+          "startMs": 33803,
+          "endMs": 37516,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "energy",
-          "meaningJa": "エネルギー",
-          "exampleEn": "We should save energy.",
-          "exampleJa": "私たちはエネルギーを節約すべきです。"
+          "word": "feedback",
+          "meaningJa": "フィードバック、意見",
+          "exampleEn": "Thank you for your helpful feedback.",
+          "exampleJa": "役立つ意見をくれてありがとう。"
         },
         {
-          "word": "heater",
-          "meaningJa": "暖房器具",
-          "exampleEn": "Turn on the heater.",
-          "exampleJa": "暖房をつけてください。"
+          "word": "honest",
+          "meaningJa": "正直な",
+          "exampleEn": "It is important to be honest with your friends.",
+          "exampleJa": "友達に対して正直でいることは大切です。"
         },
         {
-          "word": "unplug",
-          "meaningJa": "プラグを抜く",
-          "exampleEn": "Please unplug the TV.",
-          "exampleJa": "テレビのプラグを抜いてください。"
+          "word": "positive",
+          "meaningJa": "前向きな、肯定的な",
+          "exampleEn": "Try to keep a positive attitude.",
+          "exampleJa": "前向きな姿勢を保つようにしてください。"
         },
         {
-          "word": "environment",
-          "meaningJa": "環境",
-          "exampleEn": "Protect the environment.",
-          "exampleJa": "環境を守ろう。"
+          "word": "specific",
+          "meaningJa": "具体的な",
+          "exampleEn": "Can you give me a specific example?",
+          "exampleJa": "具体的な例を挙げてもらえますか？"
         },
         {
-          "word": "habit",
-          "meaningJa": "習慣",
-          "exampleEn": "It is a good habit.",
-          "exampleJa": "それは良い習慣です。"
+          "word": "comfortable",
+          "meaningJa": "快適な、心地よい",
+          "exampleEn": "Make yourself comfortable here.",
+          "exampleJa": "ここでくつろいでください。"
         }
       ],
-      "id": "beginner-2026-12-21",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/beginner.m4a",
-      "durationSeconds": 32
+      "id": "beginner-2026-12-22",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner.m4a",
+      "durationSeconds": 36
     },
     {
       "levelGroup": "intermediate",
-      "title": "Practical Habits for Energy Efficiency",
+      "title": "The Art of Constructive Feedback",
       "cefrLevel": "B1",
-      "summaryJa": "日常生活で取り入れられる、効率的な省エネの工夫について紹介します。",
+      "summaryJa": "相手の成長を促すための、建設的で思いやりのあるフィードバックの伝え方を学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/energy-at-home"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/friendly-feedback"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Managing your home energy consumption is a great way to live more sustainably.",
-          "translationJa": "家庭のエネルギー消費を管理することは、より持続可能な生活を送るための素晴らしい方法です。",
-          "id": "intermediate-2026-12-21-s01",
+          "text": "Giving feedback is a vital skill for building healthy and lasting relationships.",
+          "translationJa": "フィードバックを伝えることは、健全で長続きする人間関係を築くための重要なスキルです。",
+          "id": "intermediate-2026-12-22-s01",
           "startMs": 0,
-          "endMs": 3986,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/intermediate-s01.m4a"
+          "endMs": 4125,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many people do not realize how much electricity they waste throughout the busy day.",
-          "translationJa": "多くの人は、忙しい一日の中でどれだけの電気を無駄にしているか気づいていません。",
-          "id": "intermediate-2026-12-21-s02",
-          "startMs": 4386,
-          "endMs": 8790,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/intermediate-s02.m4a"
+          "text": "The key is to focus on the behavior rather than the person's character.",
+          "translationJa": "鍵となるのは、その人の性格ではなく行動に焦点を当てることです。",
+          "id": "intermediate-2026-12-22-s02",
+          "startMs": 4525,
+          "endMs": 8171,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Starting with simple lighting changes can make a big difference in your monthly bill.",
-          "translationJa": "照明を変えるといった簡単なことから始めれば、毎月の請求額に大きな違いが生まれます。",
-          "id": "intermediate-2026-12-21-s03",
-          "startMs": 9190,
-          "endMs": 13221,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/intermediate-s03.m4a"
+          "text": "When you want to offer a suggestion, start with a supportive opening statement.",
+          "translationJa": "提案をしたいときは、まずは相手を支えるような言葉から始めましょう。",
+          "id": "intermediate-2026-12-22-s03",
+          "startMs": 8571,
+          "endMs": 12880,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Try replacing your old light bulbs with energy efficient LED lights in every room.",
-          "translationJa": "全ての部屋の古い電球を、エネルギー効率の良いLED電球に交換してみてください。",
-          "id": "intermediate-2026-12-21-s04",
-          "startMs": 13621,
-          "endMs": 18010,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/intermediate-s04.m4a"
+          "text": "Using phrases like I noticed can help reduce defensiveness in the other person.",
+          "translationJa": "「〜に気づいたのですが」といったフレーズを使うと、相手の防衛本能を減らすことができます。",
+          "id": "intermediate-2026-12-22-s04",
+          "startMs": 13280,
+          "endMs": 17591,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "During the winter months, using curtains helps to keep the cold air outside effectively.",
-          "translationJa": "冬の間は、カーテンを使うことで冷たい空気を効果的に外に遮断できます。",
-          "id": "intermediate-2026-12-21-s05",
-          "startMs": 18410,
-          "endMs": 23328,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/intermediate-s05.m4a"
+          "text": "Timing is also very important when you need to address a sensitive issue.",
+          "translationJa": "デリケートな問題に対処する必要があるときは、タイミングも非常に重要です。",
+          "id": "intermediate-2026-12-22-s05",
+          "startMs": 17991,
+          "endMs": 21892,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "In the summer, you can open windows to let the cool evening breeze inside.",
-          "translationJa": "夏には窓を開けて、涼しい夜の風を家の中に取り入れることができます。",
-          "id": "intermediate-2026-12-21-s06",
-          "startMs": 23728,
-          "endMs": 27614,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/intermediate-s06.m4a"
+          "text": "Make sure you choose a private place where you can talk without distractions.",
+          "translationJa": "気が散ることなく話せるプライベートな場所を必ず選んでください。",
+          "id": "intermediate-2026-12-22-s06",
+          "startMs": 22292,
+          "endMs": 26220,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Check your refrigerator settings to ensure they are not using more power than needed.",
-          "translationJa": "冷蔵庫の設定を確認して、必要以上に電力を使っていないかチェックしましょう。",
-          "id": "intermediate-2026-12-21-s07",
-          "startMs": 28014,
-          "endMs": 32250,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/intermediate-s07.m4a"
+          "text": "Listen carefully to their perspective before you decide to offer more advice.",
+          "translationJa": "さらにアドバイスをする前に、相手の視点に注意深く耳を傾けましょう。",
+          "id": "intermediate-2026-12-22-s07",
+          "startMs": 26620,
+          "endMs": 30723,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Doing laundry with a full load is another smart way to reduce your usage.",
-          "translationJa": "洗濯物をまとめて洗うことも、使用量を減らす賢い方法の一つです。",
-          "id": "intermediate-2026-12-21-s08",
-          "startMs": 32650,
-          "endMs": 36392,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/intermediate-s08.m4a"
+          "text": "Constructive feedback should always aim to solve problems and improve the situation together.",
+          "translationJa": "建設的なフィードバックは、常に問題を解決し状況を改善することを目的とすべきです。",
+          "id": "intermediate-2026-12-22-s08",
+          "startMs": 31123,
+          "endMs": 35848,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "You do not need to change everything at once to see positive results quickly.",
-          "translationJa": "すぐに良い結果を出すために、全てを一度に変える必要はありません。",
-          "id": "intermediate-2026-12-21-s09",
-          "startMs": 36792,
-          "endMs": 40778,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/intermediate-s09.m4a"
+          "text": "By being honest and kind, you show that you truly care about them.",
+          "translationJa": "誠実かつ親切であることで、あなたが本当に相手を大切に思っていることが伝わります。",
+          "id": "intermediate-2026-12-22-s09",
+          "startMs": 36248,
+          "endMs": 39991,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Small adjustments in your daily routine will lead to significant savings over the year.",
-          "translationJa": "日々の生活習慣を少し調整するだけで、年間を通じて大きな節約につながります。",
-          "id": "intermediate-2026-12-21-s10",
-          "startMs": 41178,
-          "endMs": 45627,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/intermediate-s10.m4a"
+          "text": "Effective communication creates an environment where everyone feels safe to share their ideas.",
+          "translationJa": "効果的なコミュニケーションは、誰もが安心して自分の意見を共有できる環境を作ります。",
+          "id": "intermediate-2026-12-22-s10",
+          "startMs": 40391,
+          "endMs": 45438,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Taking these small steps will benefit both your personal budget and the global environment.",
-          "translationJa": "これらの小さな一歩を踏み出すことは、家計と地球環境の両方に利益をもたらします。",
-          "id": "intermediate-2026-12-21-s11",
-          "startMs": 46027,
-          "endMs": 50648,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/intermediate-s11.m4a"
+          "text": "Practicing these methods will help you become a much better communicator over time.",
+          "translationJa": "これらの方法を練習することで、時間をかけてより優れたコミュニケーターになれるでしょう。",
+          "id": "intermediate-2026-12-22-s11",
+          "startMs": 45838,
+          "endMs": 50109,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "consumption",
-          "meaningJa": "消費",
-          "exampleEn": "Reduce energy consumption.",
-          "exampleJa": "エネルギー消費を減らす。"
+          "word": "vital",
+          "meaningJa": "不可欠な",
+          "exampleEn": "Communication is vital for teams.",
+          "exampleJa": "コミュニケーションはチームに不可欠です。"
         },
         {
-          "word": "sustainably",
-          "meaningJa": "持続可能に",
-          "exampleEn": "Live more sustainably.",
-          "exampleJa": "より持続可能な生活を送る。"
+          "word": "character",
+          "meaningJa": "性格、人格",
+          "exampleEn": "He has a strong character.",
+          "exampleJa": "彼は強い性格をしています。"
         },
         {
-          "word": "efficient",
-          "meaningJa": "効率的な",
-          "exampleEn": "An efficient way to work.",
-          "exampleJa": "効率的な仕事のやり方。"
+          "word": "defensiveness",
+          "meaningJa": "防衛的であること",
+          "exampleEn": "Avoid any hint of defensiveness.",
+          "exampleJa": "防衛的になる兆候は避けましょう。"
         },
         {
-          "word": "refrigerator",
-          "meaningJa": "冷蔵庫",
-          "exampleEn": "Put food in the refrigerator.",
-          "exampleJa": "食べ物を冷蔵庫に入れる。"
+          "word": "sensitive",
+          "meaningJa": "デリケートな、敏感な",
+          "exampleEn": "This is a sensitive topic.",
+          "exampleJa": "これはデリケートな話題です。"
         },
         {
-          "word": "significant",
-          "meaningJa": "かなりの、重要な",
-          "exampleEn": "A significant change.",
-          "exampleJa": "重要な変化。"
+          "word": "perspective",
+          "meaningJa": "視点、考え方",
+          "exampleEn": "Try to see his perspective.",
+          "exampleJa": "彼の視点から見てみてください。"
         }
       ],
-      "id": "intermediate-2026-12-21",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/intermediate.m4a",
-      "durationSeconds": 49
+      "id": "intermediate-2026-12-22",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate.m4a",
+      "durationSeconds": 48
     },
     {
       "levelGroup": "advanced",
-      "title": "The Impact of Conscious Energy Use",
+      "title": "Mastering Gentle Suggestions",
       "cefrLevel": "B2",
-      "summaryJa": "意識的なエネルギー利用が、個人の生活と社会に与える影響を考察します。",
+      "summaryJa": "人間関係を円滑にするための、洗練されたフィードバック技術と対話術について解説します。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/energy-at-home"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/friendly-feedback"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Adopting conscious energy habits is essential for modern households aiming to reduce their carbon footprint.",
-          "translationJa": "意識的なエネルギー習慣を取り入れることは、カーボンフットプリントを減らそうとする現代の家庭にとって不可欠です。",
-          "id": "advanced-2026-12-21-s01",
+          "text": "Providing feedback is an essential tool for maintaining strong professional and personal bonds.",
+          "translationJa": "フィードバックを提供することは、強力な仕事上および個人的な絆を維持するために不可欠なツールです。",
+          "id": "advanced-2026-12-22-s01",
           "startMs": 0,
-          "endMs": 5639,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/advanced-s01.m4a"
+          "endMs": 5025,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many homeowners often overlook the hidden energy costs associated with standby power in electronic devices.",
-          "translationJa": "多くの住宅所有者は、電子機器の待機電力が伴う隠れたエネルギーコストを見過ごしがちです。",
-          "id": "advanced-2026-12-21-s02",
-          "startMs": 6039,
-          "endMs": 12289,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/advanced-s02.m4a"
+          "text": "The goal is to provide insight without triggering an emotional reaction from the listener.",
+          "translationJa": "目的は、聞き手から感情的な反応を引き起こすことなく、洞察を提供することにあります。",
+          "id": "advanced-2026-12-22-s02",
+          "startMs": 5425,
+          "endMs": 9744,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "By utilizing power strips, you can easily disconnect multiple devices with just one simple switch.",
-          "translationJa": "電源タップを活用すれば、一つのスイッチで簡単に複数の機器の電源を切ることができます。",
-          "id": "advanced-2026-12-21-s03",
-          "startMs": 12689,
-          "endMs": 18742,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/advanced-s03.m4a"
+          "text": "Focusing on observable actions allows you to remain objective throughout the entire conversation.",
+          "translationJa": "観察可能な行動に焦点を当てることで、会話全体を通じて客観性を保つことができます。",
+          "id": "advanced-2026-12-22-s03",
+          "startMs": 10144,
+          "endMs": 15300,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Temperature control remains one of the largest energy expenses for most residential homes today.",
-          "translationJa": "温度調節は、今日のほとんどの住宅において最大のエネルギー支出の一つであり続けています。",
-          "id": "advanced-2026-12-21-s04",
-          "startMs": 19142,
-          "endMs": 24599,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/advanced-s04.m4a"
+          "text": "Avoid using absolute words like always or never when describing the current situation.",
+          "translationJa": "現状を説明する際には、「いつも」や「決して」のような絶対的な言葉は避けましょう。",
+          "id": "advanced-2026-12-22-s04",
+          "startMs": 15700,
+          "endMs": 20341,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Investing in proper home insulation can drastically improve your interior temperature stability throughout the year.",
-          "translationJa": "適切な断熱材に投資することは、年間を通じて室内の温度安定性を劇的に向上させます。",
-          "id": "advanced-2026-12-21-s05",
-          "startMs": 24999,
-          "endMs": 30917,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/advanced-s05.m4a"
+          "text": "Instead, use specific examples to clarify why your suggestion might be quite helpful.",
+          "translationJa": "その代わりに、なぜあなたの提案が非常に役立つ可能性があるのかを具体例で明らかにしましょう。",
+          "id": "advanced-2026-12-22-s05",
+          "startMs": 20741,
+          "endMs": 26067,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Smart thermostats allow residents to automate heating cycles based on their personal daily schedules.",
-          "translationJa": "スマートサーモスタットを使えば、居住者は個人の日々のスケジュールに基づいて暖房サイクルを自動化できます。",
-          "id": "advanced-2026-12-21-s06",
-          "startMs": 31317,
-          "endMs": 36753,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/advanced-s06.m4a"
+          "text": "Engage the other person by asking open-ended questions about their own personal experience.",
+          "translationJa": "彼ら自身の経験についてオープンエンドの質問をすることで、相手を対話に引き込みましょう。",
+          "id": "advanced-2026-12-22-s06",
+          "startMs": 26467,
+          "endMs": 31409,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "These technological solutions provide convenience while ensuring that power is only used when necessary.",
-          "translationJa": "これらの技術的な解決策は、必要な時にのみ電力が使われることを保証しつつ利便性を提供します。",
-          "id": "advanced-2026-12-21-s07",
-          "startMs": 37153,
-          "endMs": 42840,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/advanced-s07.m4a"
+          "text": "This collaborative approach ensures that the feedback feels like a shared problem-solving exercise.",
+          "translationJa": "この協力的なアプローチは、フィードバックを共有された問題解決の練習のように感じさせます。",
+          "id": "advanced-2026-12-22-s07",
+          "startMs": 31809,
+          "endMs": 37194,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Water heating is another area where minor adjustments can yield surprisingly large financial benefits.",
-          "translationJa": "給湯も、わずかな調整で驚くほど大きな経済的利益が得られる分野の一つです。",
-          "id": "advanced-2026-12-21-s08",
-          "startMs": 43240,
-          "endMs": 48850,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/advanced-s08.m4a"
+          "text": "Remember that your tone of voice plays a significant role in how feedback lands.",
+          "translationJa": "声のトーンがフィードバックの伝わり方に大きな役割を果たすことを忘れないでください。",
+          "id": "advanced-2026-12-22-s08",
+          "startMs": 37594,
+          "endMs": 41734,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Lowering your water heater temperature by a few degrees is usually unnoticeable for daily tasks.",
-          "translationJa": "給湯器の温度を数度下げることは、日常の作業では通常気づかないほどです。",
-          "id": "advanced-2026-12-21-s09",
-          "startMs": 49250,
-          "endMs": 54490,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/advanced-s09.m4a"
+          "text": "Maintaining a calm and warm demeanor helps create a safe space for open dialogue.",
+          "translationJa": "落ち着いた温かい態度を保つことは、開かれた対話のための安全な場所を作る助けになります。",
+          "id": "advanced-2026-12-22-s09",
+          "startMs": 42134,
+          "endMs": 46388,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Collective efforts to monitor energy usage contribute significantly to broader environmental conservation goals worldwide.",
-          "translationJa": "エネルギー使用量を監視する集団的な取り組みは、世界中のより広範な環境保護目標に大きく貢献します。",
-          "id": "advanced-2026-12-21-s10",
-          "startMs": 54890,
-          "endMs": 61751,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/advanced-s10.m4a"
+          "text": "Even when you disagree, validate their feelings before introducing your own alternative perspective.",
+          "translationJa": "たとえ意見が合わなくても、自分の代替的な視点を提示する前に、相手の感情を認めましょう。",
+          "id": "advanced-2026-12-22-s10",
+          "startMs": 46788,
+          "endMs": 52288,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Building a culture of mindfulness regarding energy consumption starts within our own private living spaces.",
-          "translationJa": "エネルギー消費に関する意識の文化を築くことは、私たち自身のプライベートな生活空間から始まります。",
-          "id": "advanced-2026-12-21-s11",
-          "startMs": 62151,
-          "endMs": 67856,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/advanced-s11.m4a"
+          "text": "Mastering these nuances will significantly improve your ability to influence others positively today.",
+          "translationJa": "これらのニュアンスを習得することは、今日、他者に前向きな影響を与えるあなたの能力を大幅に高めます。",
+          "id": "advanced-2026-12-22-s11",
+          "startMs": 52688,
+          "endMs": 58265,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Kindness and clarity together form the foundation of truly effective and sustainable communication.",
+          "translationJa": "優しさと明快さは、真に効果的で持続可能なコミュニケーションの基礎を形成します。",
+          "id": "advanced-2026-12-22-s12",
+          "startMs": 58665,
+          "endMs": 64062,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "household",
-          "meaningJa": "世帯、家庭",
-          "exampleEn": "Modern households save power.",
-          "exampleJa": "現代の家庭は節電する。"
+          "word": "essential",
+          "meaningJa": "必須の、極めて重要な",
+          "exampleEn": "Water is essential for life.",
+          "exampleJa": "水は生命に不可欠です。"
         },
         {
-          "word": "insulation",
-          "meaningJa": "断熱材",
-          "exampleEn": "The insulation is good.",
-          "exampleJa": "その断熱材は優れている。"
+          "word": "observable",
+          "meaningJa": "観察可能な",
+          "exampleEn": "We look for observable changes.",
+          "exampleJa": "私たちは観察可能な変化を探します。"
         },
         {
-          "word": "automate",
-          "meaningJa": "自動化する",
-          "exampleEn": "Automate your home tasks.",
-          "exampleJa": "家事を自動化する。"
+          "word": "objective",
+          "meaningJa": "客観的な",
+          "exampleEn": "Please be objective in your report.",
+          "exampleJa": "レポートでは客観的になってください。"
         },
         {
-          "word": "conservation",
-          "meaningJa": "保護、節約",
-          "exampleEn": "Energy conservation is vital.",
-          "exampleJa": "エネルギーの節約は不可欠だ。"
+          "word": "collaborative",
+          "meaningJa": "協力的な",
+          "exampleEn": "It was a collaborative effort.",
+          "exampleJa": "それは協力的な努力でした。"
         },
         {
-          "word": "mindfulness",
-          "meaningJa": "意識すること、心掛け",
-          "exampleEn": "Practice mindfulness daily.",
-          "exampleJa": "毎日意識して取り組む。"
+          "word": "demeanor",
+          "meaningJa": "態度、振る舞い",
+          "exampleEn": "He has a professional demeanor.",
+          "exampleJa": "彼はプロフェッショナルな態度をしています。"
         }
       ],
-      "id": "advanced-2026-12-21",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-21/advanced.m4a",
-      "durationSeconds": 66
+      "id": "advanced-2026-12-22",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced.m4a",
+      "durationSeconds": 62
     }
   ],
-  "topicCategory": "environment_society"
+  "topicCategory": "communication_relationships"
 }
