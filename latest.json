@@ -1,434 +1,434 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-21T15:02:32Z",
-  "lessonDate": "2026-12-22",
+  "generatedAtUtc": "2026-12-22T15:01:37Z",
+  "lessonDate": "2026-12-23",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Giving Friendly Feedback",
+      "title": "Keeping Our Babies Healthy",
       "cefrLevel": "A2",
-      "summaryJa": "相手を傷つけずに優しくアドバイスをするための実践的なヒント。",
+      "summaryJa": "イギリスの一部地域で、専門の保健師ではなく、資格の低いスタッフが赤ちゃんの健康診断を行っているという調査結果が出ました。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/friendly-feedback"
+        "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Giving feedback to a friend can sometimes feel like a difficult task.",
-          "translationJa": "友人にフィードバックを与えることは、時々難しい仕事のように感じることがあります。",
-          "id": "beginner-2026-12-22-s01",
+          "text": "Doctors and nurses often check on the health of young babies.",
+          "translationJa": "医師や看護師は、よく赤ちゃんの健康状態を確認します。",
+          "id": "beginner-2026-12-23-s01",
           "startMs": 0,
-          "endMs": 3800,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s01.m4a"
+          "endMs": 3119,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "However it is important to be honest while staying very kind today.",
-          "translationJa": "しかし、今日では非常に親切でありながら正直でいることが大切です。",
-          "id": "beginner-2026-12-22-s02",
-          "startMs": 4200,
-          "endMs": 7854,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s02.m4a"
+          "text": "These important visits help parents keep their small children very safe.",
+          "translationJa": "これらの重要な訪問は、親が小さな子供を安全に守る助けになります。",
+          "id": "beginner-2026-12-23-s02",
+          "startMs": 3519,
+          "endMs": 7476,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "You should start your conversation by saying something positive about their work.",
-          "translationJa": "相手の仕事について何かポジティブなことを言って会話を始めると良いでしょう。",
-          "id": "beginner-2026-12-22-s03",
-          "startMs": 8254,
-          "endMs": 12345,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s03.m4a"
+          "text": "However, some areas in England now use less qualified staff members.",
+          "translationJa": "しかし、イギリスの一部の地域では、今では資格の低いスタッフが対応しています。",
+          "id": "beginner-2026-12-23-s03",
+          "startMs": 7876,
+          "endMs": 12041,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Focus on the specific behavior instead of judging their whole personality now.",
-          "translationJa": "相手の性格全体を判断するのではなく、具体的な行動に焦点を当ててください。",
-          "id": "beginner-2026-12-22-s04",
-          "startMs": 12745,
-          "endMs": 17077,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s04.m4a"
+          "text": "This means that expert health visitors do not see every family.",
+          "translationJa": "これは、専門の保健師がすべての家族を診ているわけではないことを意味します。",
+          "id": "beginner-2026-12-23-s04",
+          "startMs": 12441,
+          "endMs": 15853,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Try using phrases like I think or maybe we could try this.",
-          "translationJa": "「私はこう思う」や「もしかしたらこうできるかもしれない」といった表現を使ってみてください。",
-          "id": "beginner-2026-12-22-s05",
-          "startMs": 17477,
-          "endMs": 20658,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s05.m4a"
+          "text": "Many people are worried about the quality of these medical checks.",
+          "translationJa": "多くの人々が、これらの健康診断の質について心配しています。",
+          "id": "beginner-2026-12-23-s05",
+          "startMs": 16253,
+          "endMs": 19636,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "These soft words help the other person feel much more comfortable inside.",
-          "translationJa": "こうした柔らかい言葉は、相手がより快適に感じる助けとなります。",
-          "id": "beginner-2026-12-22-s06",
-          "startMs": 21058,
-          "endMs": 24934,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s06.m4a"
+          "text": "Parents want the best care for their babies during early years.",
+          "translationJa": "親たちは幼少期の間、自分の赤ちゃんに最高のケアを望んでいます。",
+          "id": "beginner-2026-12-23-s06",
+          "startMs": 20036,
+          "endMs": 23194,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Always listen to their side of the story with an open heart.",
-          "translationJa": "常にオープンな心で、相手側の言い分にも耳を傾けてください。",
-          "id": "beginner-2026-12-22-s07",
-          "startMs": 25334,
-          "endMs": 28274,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s07.m4a"
+          "text": "Local leaders are now looking at ways to improve this system.",
+          "translationJa": "地域のリーダーたちは現在、このシステムを改善する方法を検討しています。",
+          "id": "beginner-2026-12-23-s07",
+          "startMs": 23594,
+          "endMs": 26663,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Good communication makes every single relationship much stronger and very healthy too.",
-          "translationJa": "良いコミュニケーションは、あらゆる人間関係をより強く、そしてとても健全なものにします。",
-          "id": "beginner-2026-12-22-s08",
-          "startMs": 28674,
-          "endMs": 33403,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s08.m4a"
+          "text": "Everyone wants to make sure that babies grow up very healthy.",
+          "translationJa": "誰もが赤ちゃんが非常に健康に育つことを確実にしたいと願っています。",
+          "id": "beginner-2026-12-23-s08",
+          "startMs": 27063,
+          "endMs": 30334,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Practice these simple steps to become a better friend to everyone today.",
-          "translationJa": "今日から誰にとってもより良い友人になるために、これらのシンプルなステップを練習しましょう。",
-          "id": "beginner-2026-12-22-s09",
-          "startMs": 33803,
-          "endMs": 37516,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner-s09.m4a"
+          "text": "Good support is essential for all new parents in the country.",
+          "translationJa": "国中のすべての新米親にとって、良いサポートが不可欠です。",
+          "id": "beginner-2026-12-23-s09",
+          "startMs": 30734,
+          "endMs": 33710,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "feedback",
-          "meaningJa": "フィードバック、意見",
-          "exampleEn": "Thank you for your helpful feedback.",
-          "exampleJa": "役立つ意見をくれてありがとう。"
+          "word": "qualified",
+          "meaningJa": "資格のある",
+          "exampleEn": "She is a qualified teacher.",
+          "exampleJa": "彼女は資格のある教師です。"
         },
         {
-          "word": "honest",
-          "meaningJa": "正直な",
-          "exampleEn": "It is important to be honest with your friends.",
-          "exampleJa": "友達に対して正直でいることは大切です。"
+          "word": "expert",
+          "meaningJa": "専門家",
+          "exampleEn": "He is an expert in health.",
+          "exampleJa": "彼は健康の専門家です。"
         },
         {
-          "word": "positive",
-          "meaningJa": "前向きな、肯定的な",
-          "exampleEn": "Try to keep a positive attitude.",
-          "exampleJa": "前向きな姿勢を保つようにしてください。"
+          "word": "essential",
+          "meaningJa": "不可欠な",
+          "exampleEn": "Water is essential for life.",
+          "exampleJa": "水は生命に不可欠です。"
         },
         {
-          "word": "specific",
-          "meaningJa": "具体的な",
-          "exampleEn": "Can you give me a specific example?",
-          "exampleJa": "具体的な例を挙げてもらえますか？"
+          "word": "support",
+          "meaningJa": "支援",
+          "exampleEn": "They need your support.",
+          "exampleJa": "彼らはあなたの支援を必要としています。"
         },
         {
-          "word": "comfortable",
-          "meaningJa": "快適な、心地よい",
-          "exampleEn": "Make yourself comfortable here.",
-          "exampleJa": "ここでくつろいでください。"
+          "word": "system",
+          "meaningJa": "システム、制度",
+          "exampleEn": "The system is working well.",
+          "exampleJa": "そのシステムはうまく機能しています。"
         }
       ],
-      "id": "beginner-2026-12-22",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/beginner.m4a",
-      "durationSeconds": 36
+      "id": "beginner-2026-12-23",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner.m4a",
+      "durationSeconds": 32
     },
     {
       "levelGroup": "intermediate",
-      "title": "The Art of Constructive Feedback",
+      "title": "Concerns over baby development checks in England",
       "cefrLevel": "B1",
-      "summaryJa": "相手の成長を促すための、建設的で思いやりのあるフィードバックの伝え方を学びます。",
+      "summaryJa": "イギリスの一部地域で、乳幼児の健康診断を資格のないスタッフが担当している現状について解説します。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/friendly-feedback"
+        "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Giving feedback is a vital skill for building healthy and lasting relationships.",
-          "translationJa": "フィードバックを伝えることは、健全で長続きする人間関係を築くための重要なスキルです。",
-          "id": "intermediate-2026-12-22-s01",
+          "text": "Recent reports show that many essential baby development checks are changing across several English regions.",
+          "translationJa": "最近の報告によると、イギリスのいくつかの地域で、乳幼児の重要な発達診断が変化していることが明らかになりました。",
+          "id": "intermediate-2026-12-23-s01",
           "startMs": 0,
-          "endMs": 4125,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s01.m4a"
+          "endMs": 5777,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "The key is to focus on the behavior rather than the person's character.",
-          "translationJa": "鍵となるのは、その人の性格ではなく行動に焦点を当てることです。",
-          "id": "intermediate-2026-12-22-s02",
-          "startMs": 4525,
-          "endMs": 8171,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s02.m4a"
+          "text": "Health officials have discovered that these vital assessments are often conducted by less qualified staff members.",
+          "translationJa": "保健当局は、これらの重要な診断がしばしば資格の不十分なスタッフによって行われていることを発見しました。",
+          "id": "intermediate-2026-12-23-s02",
+          "startMs": 6177,
+          "endMs": 12153,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "When you want to offer a suggestion, start with a supportive opening statement.",
-          "translationJa": "提案をしたいときは、まずは相手を支えるような言葉から始めましょう。",
-          "id": "intermediate-2026-12-22-s03",
-          "startMs": 8571,
-          "endMs": 12880,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s03.m4a"
+          "text": "Traditionally, specially trained health visitors were responsible for monitoring the growth and wellbeing of infants.",
+          "translationJa": "伝統的に、専門的な訓練を受けた保健師が乳幼児の成長と健康状態を監視する役割を担っていました。",
+          "id": "intermediate-2026-12-23-s03",
+          "startMs": 12553,
+          "endMs": 18521,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Using phrases like I noticed can help reduce defensiveness in the other person.",
-          "translationJa": "「〜に気づいたのですが」といったフレーズを使うと、相手の防衛本能を減らすことができます。",
-          "id": "intermediate-2026-12-22-s04",
-          "startMs": 13280,
-          "endMs": 17591,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s04.m4a"
+          "text": "However, budget cuts and staffing shortages have forced local authorities to adjust their current service models.",
+          "translationJa": "しかし、予算削減と人手不足により、地方自治体は現在のサービスモデルの調整を余儀なくされています。",
+          "id": "intermediate-2026-12-23-s04",
+          "startMs": 18921,
+          "endMs": 25048,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Timing is also very important when you need to address a sensitive issue.",
-          "translationJa": "デリケートな問題に対処する必要があるときは、タイミングも非常に重要です。",
-          "id": "intermediate-2026-12-22-s05",
-          "startMs": 17991,
-          "endMs": 21892,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s05.m4a"
+          "text": "Parents are now expressing deep concerns regarding the quality of care their young children might receive.",
+          "translationJa": "現在、親たちは幼い子供たちが受ける可能性のあるケアの質について深い懸念を表明しています。",
+          "id": "intermediate-2026-12-23-s05",
+          "startMs": 25448,
+          "endMs": 30672,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Make sure you choose a private place where you can talk without distractions.",
-          "translationJa": "気が散ることなく話せるプライベートな場所を必ず選んでください。",
-          "id": "intermediate-2026-12-22-s06",
-          "startMs": 22292,
-          "endMs": 26220,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s06.m4a"
+          "text": "Experts warn that missing early developmental issues can lead to significant long-term challenges for the children.",
+          "translationJa": "専門家は、発達上の問題を早期に見逃すことは、子供たちにとって重大な長期的課題につながる可能性があると警告しています。",
+          "id": "intermediate-2026-12-23-s06",
+          "startMs": 31072,
+          "endMs": 37071,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Listen carefully to their perspective before you decide to offer more advice.",
-          "translationJa": "さらにアドバイスをする前に、相手の視点に注意深く耳を傾けましょう。",
-          "id": "intermediate-2026-12-22-s07",
-          "startMs": 26620,
-          "endMs": 30723,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s07.m4a"
+          "text": "These developmental milestones are considered critical for ensuring every child gets the best possible healthy start.",
+          "translationJa": "これらの発達段階の確認は、すべての子供が可能な限り健康的なスタートを切れるようにするために不可欠だと考えられています。",
+          "id": "intermediate-2026-12-23-s07",
+          "startMs": 37471,
+          "endMs": 43715,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Constructive feedback should always aim to solve problems and improve the situation together.",
-          "translationJa": "建設的なフィードバックは、常に問題を解決し状況を改善することを目的とすべきです。",
-          "id": "intermediate-2026-12-22-s08",
-          "startMs": 31123,
-          "endMs": 35848,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s08.m4a"
+          "text": "The government is currently reviewing how these services are delivered to maintain consistent and high standards.",
+          "translationJa": "政府は現在、一貫した高い基準を維持するために、これらのサービスがどのように提供されるべきかを見直しています。",
+          "id": "intermediate-2026-12-23-s08",
+          "startMs": 44115,
+          "endMs": 49770,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "By being honest and kind, you show that you truly care about them.",
-          "translationJa": "誠実かつ親切であることで、あなたが本当に相手を大切に思っていることが伝わります。",
-          "id": "intermediate-2026-12-22-s09",
-          "startMs": 36248,
-          "endMs": 39991,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s09.m4a"
+          "text": "Local councils are facing intense pressure to recruit more qualified professionals to fill these important roles.",
+          "translationJa": "地方議会は、これらの重要な役割を埋めるため、より多くの有資格専門家を採用するように強い圧力を受けています。",
+          "id": "intermediate-2026-12-23-s09",
+          "startMs": 50170,
+          "endMs": 56421,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Effective communication creates an environment where everyone feels safe to share their ideas.",
-          "translationJa": "効果的なコミュニケーションは、誰もが安心して自分の意見を共有できる環境を作ります。",
-          "id": "intermediate-2026-12-22-s10",
-          "startMs": 40391,
-          "endMs": 45438,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s10.m4a"
+          "text": "Ensuring that families have access to expert guidance remains a top priority for public health planners.",
+          "translationJa": "家族が専門的な指導を受けられるようにすることは、公衆衛生計画担当者にとっての最優先事項であり続けています。",
+          "id": "intermediate-2026-12-23-s10",
+          "startMs": 56821,
+          "endMs": 62716,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Practicing these methods will help you become a much better communicator over time.",
-          "translationJa": "これらの方法を練習することで、時間をかけてより優れたコミュニケーターになれるでしょう。",
-          "id": "intermediate-2026-12-22-s11",
-          "startMs": 45838,
-          "endMs": 50109,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate-s11.m4a"
-        }
-      ],
-      "vocabulary": [
-        {
-          "word": "vital",
-          "meaningJa": "不可欠な",
-          "exampleEn": "Communication is vital for teams.",
-          "exampleJa": "コミュニケーションはチームに不可欠です。"
-        },
-        {
-          "word": "character",
-          "meaningJa": "性格、人格",
-          "exampleEn": "He has a strong character.",
-          "exampleJa": "彼は強い性格をしています。"
-        },
-        {
-          "word": "defensiveness",
-          "meaningJa": "防衛的であること",
-          "exampleEn": "Avoid any hint of defensiveness.",
-          "exampleJa": "防衛的になる兆候は避けましょう。"
-        },
-        {
-          "word": "sensitive",
-          "meaningJa": "デリケートな、敏感な",
-          "exampleEn": "This is a sensitive topic.",
-          "exampleJa": "これはデリケートな話題です。"
-        },
-        {
-          "word": "perspective",
-          "meaningJa": "視点、考え方",
-          "exampleEn": "Try to see his perspective.",
-          "exampleJa": "彼の視点から見てみてください。"
-        }
-      ],
-      "id": "intermediate-2026-12-22",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/intermediate.m4a",
-      "durationSeconds": 48
-    },
-    {
-      "levelGroup": "advanced",
-      "title": "Mastering Gentle Suggestions",
-      "cefrLevel": "B2",
-      "summaryJa": "人間関係を円滑にするための、洗練されたフィードバック技術と対話術について解説します。",
-      "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/friendly-feedback"
-      ],
-      "sentences": [
-        {
-          "index": 0,
-          "text": "Providing feedback is an essential tool for maintaining strong professional and personal bonds.",
-          "translationJa": "フィードバックを提供することは、強力な仕事上および個人的な絆を維持するために不可欠なツールです。",
-          "id": "advanced-2026-12-22-s01",
-          "startMs": 0,
-          "endMs": 5025,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s01.m4a"
-        },
-        {
-          "index": 1,
-          "text": "The goal is to provide insight without triggering an emotional reaction from the listener.",
-          "translationJa": "目的は、聞き手から感情的な反応を引き起こすことなく、洞察を提供することにあります。",
-          "id": "advanced-2026-12-22-s02",
-          "startMs": 5425,
-          "endMs": 9744,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s02.m4a"
-        },
-        {
-          "index": 2,
-          "text": "Focusing on observable actions allows you to remain objective throughout the entire conversation.",
-          "translationJa": "観察可能な行動に焦点を当てることで、会話全体を通じて客観性を保つことができます。",
-          "id": "advanced-2026-12-22-s03",
-          "startMs": 10144,
-          "endMs": 15300,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s03.m4a"
-        },
-        {
-          "index": 3,
-          "text": "Avoid using absolute words like always or never when describing the current situation.",
-          "translationJa": "現状を説明する際には、「いつも」や「決して」のような絶対的な言葉は避けましょう。",
-          "id": "advanced-2026-12-22-s04",
-          "startMs": 15700,
-          "endMs": 20341,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s04.m4a"
-        },
-        {
-          "index": 4,
-          "text": "Instead, use specific examples to clarify why your suggestion might be quite helpful.",
-          "translationJa": "その代わりに、なぜあなたの提案が非常に役立つ可能性があるのかを具体例で明らかにしましょう。",
-          "id": "advanced-2026-12-22-s05",
-          "startMs": 20741,
-          "endMs": 26067,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s05.m4a"
-        },
-        {
-          "index": 5,
-          "text": "Engage the other person by asking open-ended questions about their own personal experience.",
-          "translationJa": "彼ら自身の経験についてオープンエンドの質問をすることで、相手を対話に引き込みましょう。",
-          "id": "advanced-2026-12-22-s06",
-          "startMs": 26467,
-          "endMs": 31409,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s06.m4a"
-        },
-        {
-          "index": 6,
-          "text": "This collaborative approach ensures that the feedback feels like a shared problem-solving exercise.",
-          "translationJa": "この協力的なアプローチは、フィードバックを共有された問題解決の練習のように感じさせます。",
-          "id": "advanced-2026-12-22-s07",
-          "startMs": 31809,
-          "endMs": 37194,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s07.m4a"
-        },
-        {
-          "index": 7,
-          "text": "Remember that your tone of voice plays a significant role in how feedback lands.",
-          "translationJa": "声のトーンがフィードバックの伝わり方に大きな役割を果たすことを忘れないでください。",
-          "id": "advanced-2026-12-22-s08",
-          "startMs": 37594,
-          "endMs": 41734,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s08.m4a"
-        },
-        {
-          "index": 8,
-          "text": "Maintaining a calm and warm demeanor helps create a safe space for open dialogue.",
-          "translationJa": "落ち着いた温かい態度を保つことは、開かれた対話のための安全な場所を作る助けになります。",
-          "id": "advanced-2026-12-22-s09",
-          "startMs": 42134,
-          "endMs": 46388,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s09.m4a"
-        },
-        {
-          "index": 9,
-          "text": "Even when you disagree, validate their feelings before introducing your own alternative perspective.",
-          "translationJa": "たとえ意見が合わなくても、自分の代替的な視点を提示する前に、相手の感情を認めましょう。",
-          "id": "advanced-2026-12-22-s10",
-          "startMs": 46788,
-          "endMs": 52288,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s10.m4a"
-        },
-        {
-          "index": 10,
-          "text": "Mastering these nuances will significantly improve your ability to influence others positively today.",
-          "translationJa": "これらのニュアンスを習得することは、今日、他者に前向きな影響を与えるあなたの能力を大幅に高めます。",
-          "id": "advanced-2026-12-22-s11",
-          "startMs": 52688,
-          "endMs": 58265,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s11.m4a"
-        },
-        {
-          "index": 11,
-          "text": "Kindness and clarity together form the foundation of truly effective and sustainable communication.",
-          "translationJa": "優しさと明快さは、真に効果的で持続可能なコミュニケーションの基礎を形成します。",
-          "id": "advanced-2026-12-22-s12",
-          "startMs": 58665,
-          "endMs": 64062,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced-s12.m4a"
+          "text": "Clear communication between authorities and parents will be necessary to rebuild trust in the screening system.",
+          "translationJa": "スクリーニングシステムへの信頼を取り戻すためには、当局と親の間での明確なコミュニケーションが必要になるでしょう。",
+          "id": "intermediate-2026-12-23-s11",
+          "startMs": 63116,
+          "endMs": 68815,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
           "word": "essential",
-          "meaningJa": "必須の、極めて重要な",
-          "exampleEn": "Water is essential for life.",
-          "exampleJa": "水は生命に不可欠です。"
+          "meaningJa": "不可欠な",
+          "exampleEn": "Good nutrition is essential for a growing child.",
+          "exampleJa": "成長期の子供には適切な栄養が不可欠です。"
         },
         {
-          "word": "observable",
-          "meaningJa": "観察可能な",
-          "exampleEn": "We look for observable changes.",
-          "exampleJa": "私たちは観察可能な変化を探します。"
+          "word": "conducted",
+          "meaningJa": "実施された",
+          "exampleEn": "The survey was conducted over two weeks.",
+          "exampleJa": "その調査は2週間にわたって実施されました。"
         },
         {
-          "word": "objective",
-          "meaningJa": "客観的な",
-          "exampleEn": "Please be objective in your report.",
-          "exampleJa": "レポートでは客観的になってください。"
+          "word": "wellbeing",
+          "meaningJa": "健康、幸福",
+          "exampleEn": "The school cares about the wellbeing of its students.",
+          "exampleJa": "その学校は生徒の健康と幸福を大切にしています。"
         },
         {
-          "word": "collaborative",
-          "meaningJa": "協力的な",
-          "exampleEn": "It was a collaborative effort.",
-          "exampleJa": "それは協力的な努力でした。"
+          "word": "authorities",
+          "meaningJa": "当局",
+          "exampleEn": "Local authorities are responsible for road maintenance.",
+          "exampleJa": "道路の維持管理は地方当局の責任です。"
         },
         {
-          "word": "demeanor",
-          "meaningJa": "態度、振る舞い",
-          "exampleEn": "He has a professional demeanor.",
-          "exampleJa": "彼はプロフェッショナルな態度をしています。"
+          "word": "milestones",
+          "meaningJa": "重要な段階",
+          "exampleEn": "Learning to walk is a major milestone for infants.",
+          "exampleJa": "歩き始めることは乳幼児にとって重要な発達段階です。"
         }
       ],
-      "id": "advanced-2026-12-22",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-22/advanced.m4a",
-      "durationSeconds": 62
+      "id": "intermediate-2026-12-23",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate.m4a",
+      "durationSeconds": 67
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "The Evolution of Early Childhood Health Services",
+      "cefrLevel": "B2",
+      "summaryJa": "イギリスにおける乳幼児健康診断の質の低下と、専門職の役割の変化に関する社会的な議論を考察します。",
+      "sourceUrls": [
+        "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "A recent analysis reveals a troubling trend regarding the provision of infant health assessments in England.",
+          "translationJa": "最近の分析により、イギリスにおける乳幼児健康診断の提供に関する憂慮すべき傾向が明らかになりました。",
+          "id": "advanced-2026-12-23-s01",
+          "startMs": 0,
+          "endMs": 5616,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Data indicates that local authorities are increasingly delegating these vital checks to staff lacking specialized clinical training.",
+          "translationJa": "データは、地方自治体がこれらの重要なチェックを専門的な臨床訓練を欠くスタッフにますます委任していることを示しています。",
+          "id": "advanced-2026-12-23-s02",
+          "startMs": 6016,
+          "endMs": 13105,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Traditionally, qualified health visitors have provided comprehensive support for both infants and their new parents.",
+          "translationJa": "伝統的に、資格のある保健師は乳幼児とその両親の両方に包括的なサポートを提供してきました。",
+          "id": "advanced-2026-12-23-s03",
+          "startMs": 13505,
+          "endMs": 19705,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "This shift towards less qualified personnel raises significant questions about the standard of pediatric preventative care.",
+          "translationJa": "資格の低い人材へのこの移行は、小児予防ケアの基準に関する重大な疑問を投げかけています。",
+          "id": "advanced-2026-12-23-s04",
+          "startMs": 20105,
+          "endMs": 26767,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Critics argue that substituting experts with junior staff could lead to missed diagnoses of developmental issues.",
+          "translationJa": "批判者は、専門家を若手スタッフに置き換えることは、発達問題の診断漏れにつながる可能性があると主張しています。",
+          "id": "advanced-2026-12-23-s05",
+          "startMs": 27167,
+          "endMs": 33342,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Early intervention is fundamental to ensuring that children reach their full potential during their formative years.",
+          "translationJa": "早期介入は、子供たちが形成期に最大限の可能性を発揮できるようにするために不可欠です。",
+          "id": "advanced-2026-12-23-s06",
+          "startMs": 33742,
+          "endMs": 39552,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Local governments defend these actions by citing severe funding shortages that limit their operational flexibility today.",
+          "translationJa": "地方自治体は、今日の運営の柔軟性を制限する深刻な資金不足を挙げて、これらの行動を擁護しています。",
+          "id": "advanced-2026-12-23-s07",
+          "startMs": 39952,
+          "endMs": 46609,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Parents have voiced widespread frustration over the lack of continuity in their child's health monitoring process.",
+          "translationJa": "親たちは、子供の健康モニタリングプロセスにおける継続性の欠如に対して広範な不満を表明しています。",
+          "id": "advanced-2026-12-23-s08",
+          "startMs": 47009,
+          "endMs": 52988,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Public health advocacy groups are now calling for a national review of these regional staffing policies.",
+          "translationJa": "公衆衛生擁護団体は現在、これらの地域の人事政策の国家的な見直しを求めています。",
+          "id": "advanced-2026-12-23-s09",
+          "startMs": 53388,
+          "endMs": 59053,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Ensuring that every child receives expert oversight is essential for maintaining a healthy and thriving society.",
+          "translationJa": "すべての子供が専門家の監視を受けることを確実にすることは、健全で繁栄する社会を維持するために不可欠です。",
+          "id": "advanced-2026-12-23-s10",
+          "startMs": 59453,
+          "endMs": 65510,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "The ongoing debate highlights the friction between fiscal austerity and the maintenance of essential public services.",
+          "translationJa": "進行中の議論は、財政緊縮策と不可欠な公共サービスの維持との間の摩擦を浮き彫りにしています。",
+          "id": "advanced-2026-12-23-s11",
+          "startMs": 65910,
+          "endMs": 71899,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Policymakers must prioritize finding sustainable solutions that do not compromise the welfare of the youngest citizens.",
+          "translationJa": "政策立案者は、最も若い市民の福祉を損なわない持続可能な解決策を見つけることを優先しなければなりません。",
+          "id": "advanced-2026-12-23-s12",
+          "startMs": 72299,
+          "endMs": 79183,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s12.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "delegating",
+          "meaningJa": "委任する",
+          "exampleEn": "He is good at delegating tasks.",
+          "exampleJa": "彼はタスクを委任するのが得意です。"
+        },
+        {
+          "word": "comprehensive",
+          "meaningJa": "包括的な",
+          "exampleEn": "The report provides a comprehensive overview.",
+          "exampleJa": "その報告書は包括的な概要を提供しています。"
+        },
+        {
+          "word": "preventative",
+          "meaningJa": "予防の",
+          "exampleEn": "Preventative medicine is important.",
+          "exampleJa": "予防医学は重要です。"
+        },
+        {
+          "word": "formative",
+          "meaningJa": "形成期の",
+          "exampleEn": "These are his formative years.",
+          "exampleJa": "これらは彼の形成期です。"
+        },
+        {
+          "word": "austerity",
+          "meaningJa": "緊縮（財政）",
+          "exampleEn": "The country is facing austerity measures.",
+          "exampleJa": "その国は緊縮財政措置に直面しています。"
+        }
+      ],
+      "id": "advanced-2026-12-23",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced.m4a",
+      "durationSeconds": 77
     }
   ],
-  "topicCategory": "communication_relationships"
+  "topicCategory": "news"
 }

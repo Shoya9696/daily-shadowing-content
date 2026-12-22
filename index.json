@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-21T15:02:32Z",
-  "latestLessonDate": "2026-12-22",
+  "generatedAtUtc": "2026-12-22T15:01:37Z",
+  "latestLessonDate": "2026-12-23",
   "days": [
+    {
+      "lessonDate": "2026-12-23",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-23.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Keeping Our Babies Healthy",
+          "durationSeconds": 32,
+          "summaryJa": "イギリスの一部地域で、専門の保健師ではなく、資格の低いスタッフが赤ちゃんの健康診断を行っているという調査結果が出ました。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Concerns over baby development checks in England",
+          "durationSeconds": 67,
+          "summaryJa": "イギリスの一部地域で、乳幼児の健康診断を資格のないスタッフが担当している現状について解説します。"
+        },
+        {
+          "level": "advanced",
+          "title": "The Evolution of Early Childhood Health Services",
+          "durationSeconds": 77,
+          "summaryJa": "イギリスにおける乳幼児健康診断の質の低下と、専門職の役割の変化に関する社会的な議論を考察します。"
+        }
+      ],
+      "topicCategory": "news"
+    },
     {
       "lessonDate": "2026-12-22",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-22.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -782,32 +808,6 @@
         }
       ],
       "topicCategory": "communication_relationships"
-    },
-    {
-      "lessonDate": "2026-11-22",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-22.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Helping Our Neighborhood",
-          "durationSeconds": 36,
-          "summaryJa": "地元の清掃活動に参加することの重要性と、コミュニティでの協力について学びます。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Building a Better Neighborhood Together",
-          "durationSeconds": 54,
-          "summaryJa": "地域清掃活動を通じて、近隣住民との絆を深め、環境を維持する意義を考えます。"
-        },
-        {
-          "level": "advanced",
-          "title": "Cultivating Community Through Environmental Stewardship",
-          "durationSeconds": 74,
-          "summaryJa": "環境管理を通じたコミュニティ形成の重要性と、市民参加型活動が社会にもたらす影響について考察します。"
-        }
-      ],
-      "topicCategory": "environment_society"
     }
   ]
 }
