@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-22T15:01:37Z",
-  "latestLessonDate": "2026-12-23",
+  "generatedAtUtc": "2026-12-23T15:02:01Z",
+  "latestLessonDate": "2026-12-24",
   "days": [
+    {
+      "lessonDate": "2026-12-24",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-24.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Easy Meal Planning for Busy Days",
+          "durationSeconds": 28,
+          "summaryJa": "忙しい平日のために、簡単な食事を選び、買い物リストを作り、時間を節約するための実践的なヒント。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Smart Strategies for Weekly Meal Prep",
+          "durationSeconds": 49,
+          "summaryJa": "忙しい週を乗り切るために、効率的な食事の計画と準備を行うための賢い戦略。"
+        },
+        {
+          "level": "advanced",
+          "title": "Optimizing Your Kitchen for Efficient Meal Planning",
+          "durationSeconds": 61,
+          "summaryJa": "効率的な食事計画のためのキッチン環境の最適化と、時間管理のヒント。"
+        }
+      ],
+      "topicCategory": "everyday_life"
+    },
     {
       "lessonDate": "2026-12-23",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-23.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -782,32 +808,6 @@
         }
       ],
       "topicCategory": "news"
-    },
-    {
-      "lessonDate": "2026-11-23",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-23.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Checking on a Friend",
-          "durationSeconds": 38,
-          "summaryJa": "友人への思いやりのある声のかけ方と、相手の話を聞くことの大切さについて学びます。"
-        },
-        {
-          "level": "intermediate",
-          "title": "The Art of Listening",
-          "durationSeconds": 60,
-          "summaryJa": "友人関係において、相手の話に耳を傾け、共感を示すためのコミュニケーションスキルについて学びます。"
-        },
-        {
-          "level": "advanced",
-          "title": "Cultivating Deep Friendships",
-          "durationSeconds": 64,
-          "summaryJa": "深い友情を維持するために必要な、能動的なリスニングと感情的なサポートの重要性について考察します。"
-        }
-      ],
-      "topicCategory": "communication_relationships"
     }
   ]
 }

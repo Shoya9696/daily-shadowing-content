@@ -1,112 +1,399 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-22T15:01:37Z",
-  "lessonDate": "2026-12-23",
+  "generatedAtUtc": "2026-12-23T15:02:01Z",
+  "lessonDate": "2026-12-24",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Keeping Our Babies Healthy",
+      "title": "Easy Meal Planning for Busy Days",
       "cefrLevel": "A2",
-      "summaryJa": "イギリスの一部地域で、専門の保健師ではなく、資格の低いスタッフが赤ちゃんの健康診断を行っているという調査結果が出ました。",
+      "summaryJa": "忙しい平日のために、簡単な食事を選び、買い物リストを作り、時間を節約するための実践的なヒント。",
       "sourceUrls": [
-        "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/everyday_life/meal-planning"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Doctors and nurses often check on the health of young babies.",
-          "translationJa": "医師や看護師は、よく赤ちゃんの健康状態を確認します。",
-          "id": "beginner-2026-12-23-s01",
+          "text": "Planning your weekly meals is a great way to save time.",
+          "translationJa": "毎週の食事を計画することは、時間を節約するための素晴らしい方法です。",
+          "id": "beginner-2026-12-24-s01",
           "startMs": 0,
-          "endMs": 3119,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s01.m4a"
+          "endMs": 2877,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "These important visits help parents keep their small children very safe.",
-          "translationJa": "これらの重要な訪問は、親が小さな子供を安全に守る助けになります。",
-          "id": "beginner-2026-12-23-s02",
-          "startMs": 3519,
-          "endMs": 7476,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s02.m4a"
+          "text": "First, you should choose a few simple recipes you enjoy eating.",
+          "translationJa": "まず、自分が食べるのを楽しめるシンプルなレシピをいくつか選びましょう。",
+          "id": "beginner-2026-12-24-s02",
+          "startMs": 3277,
+          "endMs": 6889,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "However, some areas in England now use less qualified staff members.",
-          "translationJa": "しかし、イギリスの一部の地域では、今では資格の低いスタッフが対応しています。",
-          "id": "beginner-2026-12-23-s03",
-          "startMs": 7876,
-          "endMs": 12041,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s03.m4a"
+          "text": "It helps to write down all your meals for the week.",
+          "translationJa": "一週間の食事をすべて書き留めておくと役立ちます。",
+          "id": "beginner-2026-12-24-s03",
+          "startMs": 7289,
+          "endMs": 9712,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "This means that expert health visitors do not see every family.",
-          "translationJa": "これは、専門の保健師がすべての家族を診ているわけではないことを意味します。",
-          "id": "beginner-2026-12-23-s04",
-          "startMs": 12441,
-          "endMs": 15853,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s04.m4a"
+          "text": "Next, look at your fridge to see what you already have.",
+          "translationJa": "次に、冷蔵庫を見て、すでに何があるか確認してください。",
+          "id": "beginner-2026-12-24-s04",
+          "startMs": 10112,
+          "endMs": 13219,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Many people are worried about the quality of these medical checks.",
-          "translationJa": "多くの人々が、これらの健康診断の質について心配しています。",
-          "id": "beginner-2026-12-23-s05",
-          "startMs": 16253,
-          "endMs": 19636,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s05.m4a"
+          "text": "Make a grocery list so you only buy what you need.",
+          "translationJa": "必要なものだけを買うために、買い物リストを作りましょう。",
+          "id": "beginner-2026-12-24-s05",
+          "startMs": 13619,
+          "endMs": 16328,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Parents want the best care for their babies during early years.",
-          "translationJa": "親たちは幼少期の間、自分の赤ちゃんに最高のケアを望んでいます。",
-          "id": "beginner-2026-12-23-s06",
-          "startMs": 20036,
-          "endMs": 23194,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s06.m4a"
+          "text": "Shopping once a week is much better than going every day.",
+          "translationJa": "毎日行くよりも、週に一度買い物をする方がずっと良いです。",
+          "id": "beginner-2026-12-24-s06",
+          "startMs": 16728,
+          "endMs": 19675,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Local leaders are now looking at ways to improve this system.",
-          "translationJa": "地域のリーダーたちは現在、このシステムを改善する方法を検討しています。",
-          "id": "beginner-2026-12-23-s07",
-          "startMs": 23594,
-          "endMs": 26663,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s07.m4a"
+          "text": "You can prepare some vegetables when you have extra free time.",
+          "translationJa": "時間があるときに野菜の下準備をしておくことができます。",
+          "id": "beginner-2026-12-24-s07",
+          "startMs": 20075,
+          "endMs": 23388,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Everyone wants to make sure that babies grow up very healthy.",
-          "translationJa": "誰もが赤ちゃんが非常に健康に育つことを確実にしたいと願っています。",
-          "id": "beginner-2026-12-23-s08",
-          "startMs": 27063,
-          "endMs": 30334,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s08.m4a"
+          "text": "Healthy eating becomes much easier when you have a good plan.",
+          "translationJa": "良い計画があれば、健康的な食生活がずっと簡単になります。",
+          "id": "beginner-2026-12-24-s08",
+          "startMs": 23788,
+          "endMs": 26954,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Good support is essential for all new parents in the country.",
-          "translationJa": "国中のすべての新米親にとって、良いサポートが不可欠です。",
-          "id": "beginner-2026-12-23-s09",
-          "startMs": 30734,
-          "endMs": 33710,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner-s09.m4a"
+          "text": "You will feel less stressed during your busy work week.",
+          "translationJa": "忙しい平日の間、ストレスを感じることが少なくなります。",
+          "id": "beginner-2026-12-24-s09",
+          "startMs": 27354,
+          "endMs": 29994,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "qualified",
-          "meaningJa": "資格のある",
-          "exampleEn": "She is a qualified teacher.",
-          "exampleJa": "彼女は資格のある教師です。"
+          "word": "recipe",
+          "meaningJa": "調理法、レシピ",
+          "exampleEn": "This recipe is very simple.",
+          "exampleJa": "このレシピはとてもシンプルです。"
         },
         {
-          "word": "expert",
-          "meaningJa": "専門家",
-          "exampleEn": "He is an expert in health.",
-          "exampleJa": "彼は健康の専門家です。"
+          "word": "grocery list",
+          "meaningJa": "買い物リスト",
+          "exampleEn": "I always write a grocery list.",
+          "exampleJa": "いつも買い物リストを書きます。"
         },
+        {
+          "word": "prepare",
+          "meaningJa": "準備する",
+          "exampleEn": "Please prepare for the meeting.",
+          "exampleJa": "会議の準備をしてください。"
+        },
+        {
+          "word": "stressed",
+          "meaningJa": "ストレスを感じた",
+          "exampleEn": "I feel stressed at work.",
+          "exampleJa": "仕事でストレスを感じます。"
+        },
+        {
+          "word": "weekly",
+          "meaningJa": "週に一度の",
+          "exampleEn": "It is a weekly habit.",
+          "exampleJa": "それは週に一度の習慣です。"
+        }
+      ],
+      "id": "beginner-2026-12-24",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner.m4a",
+      "durationSeconds": 28
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "Smart Strategies for Weekly Meal Prep",
+      "cefrLevel": "B1",
+      "summaryJa": "忙しい週を乗り切るために、効率的な食事の計画と準備を行うための賢い戦略。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/everyday_life/meal-planning"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Planning your meals in advance is a smart way to manage your busy schedule.",
+          "translationJa": "事前に食事を計画することは、忙しいスケジュールを管理するための賢い方法です。",
+          "id": "intermediate-2026-12-24-s01",
+          "startMs": 0,
+          "endMs": 3725,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Many people struggle to decide what to cook after a long day at work.",
+          "translationJa": "多くの人は、仕事で長い一日を終えた後に何を作るか決めるのに苦労します。",
+          "id": "intermediate-2026-12-24-s02",
+          "startMs": 4125,
+          "endMs": 7798,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "The best solution is to create a simple menu plan every single weekend morning.",
+          "translationJa": "最善の解決策は、毎週週末の朝にシンプルなメニュー計画を作ることです。",
+          "id": "intermediate-2026-12-24-s03",
+          "startMs": 8198,
+          "endMs": 12448,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Start by listing the dishes you want to eat throughout the coming work week.",
+          "translationJa": "来週の平日に食べたい料理をリストアップすることから始めましょう。",
+          "id": "intermediate-2026-12-24-s04",
+          "startMs": 12848,
+          "endMs": 16449,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Once you have a menu, check your pantry for basic ingredients like spices or grains.",
+          "translationJa": "メニューが決まったら、スパイスや穀物などの基本的な材料がパントリーにあるか確認します。",
+          "id": "intermediate-2026-12-24-s05",
+          "startMs": 16849,
+          "endMs": 21762,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Write a detailed grocery list to avoid buying unnecessary items at the local supermarket.",
+          "translationJa": "地元のスーパーで不必要なものを買わないように、詳細な買い物リストを作成します。",
+          "id": "intermediate-2026-12-24-s06",
+          "startMs": 22162,
+          "endMs": 27243,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Try to buy fresh produce in bulk to save both money and precious time.",
+          "translationJa": "お金と貴重な時間を節約するために、新鮮な農産物をまとめて買うようにしましょう。",
+          "id": "intermediate-2026-12-24-s07",
+          "startMs": 27643,
+          "endMs": 31440,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "You can wash and chop vegetables immediately after returning from the grocery store trip.",
+          "translationJa": "買い物から帰ったらすぐに、野菜を洗って切ることができます。",
+          "id": "intermediate-2026-12-24-s08",
+          "startMs": 31840,
+          "endMs": 36523,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Cooking large portions for dinner can provide you with easy lunches for the next day.",
+          "translationJa": "夕食に多めに作っておけば、翌日の簡単な昼食として利用できます。",
+          "id": "intermediate-2026-12-24-s09",
+          "startMs": 36923,
+          "endMs": 41159,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "This habit significantly reduces the time spent in the kitchen on weekday evenings.",
+          "translationJa": "この習慣は、平日の夜にキッチンで過ごす時間を大幅に減らしてくれます。",
+          "id": "intermediate-2026-12-24-s10",
+          "startMs": 41559,
+          "endMs": 46039,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "You will find that your evenings become much more relaxing and enjoyable every day.",
+          "translationJa": "毎日、夜がずっとリラックスできて楽しいものになることに気づくでしょう。",
+          "id": "intermediate-2026-12-24-s11",
+          "startMs": 46439,
+          "endMs": 50669,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "advance",
+          "meaningJa": "前もって",
+          "exampleEn": "I booked the tickets in advance.",
+          "exampleJa": "前もってチケットを予約しました。"
+        },
+        {
+          "word": "pantry",
+          "meaningJa": "食料貯蔵庫",
+          "exampleEn": "Check the pantry for flour.",
+          "exampleJa": "パントリーで小麦粉を確認して。"
+        },
+        {
+          "word": "ingredients",
+          "meaningJa": "材料",
+          "exampleEn": "These are fresh ingredients.",
+          "exampleJa": "これらは新鮮な材料です。"
+        },
+        {
+          "word": "bulk",
+          "meaningJa": "大量",
+          "exampleEn": "We buy milk in bulk.",
+          "exampleJa": "牛乳を大量に買います。"
+        },
+        {
+          "word": "significantly",
+          "meaningJa": "大幅に",
+          "exampleEn": "Prices dropped significantly.",
+          "exampleJa": "価格が大幅に下がりました。"
+        }
+      ],
+      "id": "intermediate-2026-12-24",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate.m4a",
+      "durationSeconds": 49
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Optimizing Your Kitchen for Efficient Meal Planning",
+      "cefrLevel": "B2",
+      "summaryJa": "効率的な食事計画のためのキッチン環境の最適化と、時間管理のヒント。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/everyday_life/meal-planning"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Effective meal planning is an essential skill for maintaining a balanced and healthy lifestyle.",
+          "translationJa": "効果的な食事計画は、バランスの取れた健康的な生活を維持するために不可欠なスキルです。",
+          "id": "advanced-2026-12-24-s01",
+          "startMs": 0,
+          "endMs": 4919,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Many professionals find that their energy levels fluctuate based on the quality of food.",
+          "translationJa": "多くのプロフェッショナルは、食事の質に基づいてエネルギーレベルが変動することに気づいています。",
+          "id": "advanced-2026-12-24-s02",
+          "startMs": 5319,
+          "endMs": 10014,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "By dedicating a small amount of time on Sundays, you can streamline your weekly routine.",
+          "translationJa": "日曜日に少しの時間を割くことで、毎日のルーチンを効率化することができます。",
+          "id": "advanced-2026-12-24-s03",
+          "startMs": 10414,
+          "endMs": 15608,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "First, evaluate your current kitchen inventory to prevent the accumulation of duplicate food items.",
+          "translationJa": "まず、現在のキッチンの在庫を評価し、食品の重複を防ぎましょう。",
+          "id": "advanced-2026-12-24-s04",
+          "startMs": 16008,
+          "endMs": 21803,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Drafting a cohesive menu allows you to reuse ingredients across several different dinner dishes.",
+          "translationJa": "一貫したメニューを考えることで、いくつかの異なる夕食料理で材料を使い回せます。",
+          "id": "advanced-2026-12-24-s05",
+          "startMs": 22203,
+          "endMs": 27257,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "A well-organized grocery list is your primary tool to minimize impulsive and unnecessary shopping.",
+          "translationJa": "整理された買い物リストは、衝動的で不要な買い物を最小限に抑えるための主要なツールです。",
+          "id": "advanced-2026-12-24-s06",
+          "startMs": 27657,
+          "endMs": 33122,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Consider preparing versatile components like roasted vegetables or grains at the start of the week.",
+          "translationJa": "週の初めに、ロースト野菜や穀物などの用途の広い食材を準備することを検討してください。",
+          "id": "advanced-2026-12-24-s07",
+          "startMs": 33522,
+          "endMs": 38630,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "These prepped items serve as a solid foundation for quick and nutritious weekday meals.",
+          "translationJa": "これらの下準備された食材は、平日の素早く栄養価の高い食事のためのしっかりした土台となります。",
+          "id": "advanced-2026-12-24-s08",
+          "startMs": 39030,
+          "endMs": 43568,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Storing meals in glass containers helps keep your food fresh for a longer period.",
+          "translationJa": "ガラス容器で食事を保存すると、食材をより長く新鮮に保つのに役立ちます。",
+          "id": "advanced-2026-12-24-s09",
+          "startMs": 43968,
+          "endMs": 48254,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "This proactive approach eliminates the stress of deciding what to cook during exhaustion.",
+          "translationJa": "この積極的なアプローチは、疲れ果てた時に何を作るか決めるストレスを排除します。",
+          "id": "advanced-2026-12-24-s10",
+          "startMs": 48654,
+          "endMs": 53285,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Consistency in your planning habits will lead to more free time and better health.",
+          "translationJa": "計画の習慣を一貫させることは、より多くの自由時間とより良い健康につながります。",
+          "id": "advanced-2026-12-24-s11",
+          "startMs": 53685,
+          "endMs": 57690,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Mastering this simple routine transforms your relationship with daily cooking and grocery shopping.",
+          "translationJa": "このシンプルなルーチンを習得することで、毎日の料理や買い物との向き合い方が変わります。",
+          "id": "advanced-2026-12-24-s12",
+          "startMs": 58090,
+          "endMs": 63249,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s12.m4a"
+        }
+      ],
+      "vocabulary": [
         {
           "word": "essential",
           "meaningJa": "不可欠な",
@@ -114,321 +401,34 @@
           "exampleJa": "水は生命に不可欠です。"
         },
         {
-          "word": "support",
-          "meaningJa": "支援",
-          "exampleEn": "They need your support.",
-          "exampleJa": "彼らはあなたの支援を必要としています。"
+          "word": "streamline",
+          "meaningJa": "効率化する",
+          "exampleEn": "We must streamline the process.",
+          "exampleJa": "プロセスを効率化しなければなりません。"
         },
         {
-          "word": "system",
-          "meaningJa": "システム、制度",
-          "exampleEn": "The system is working well.",
-          "exampleJa": "そのシステムはうまく機能しています。"
+          "word": "cohesive",
+          "meaningJa": "まとまりのある",
+          "exampleEn": "The team needs a cohesive plan.",
+          "exampleJa": "チームにはまとまりのある計画が必要です。"
+        },
+        {
+          "word": "versatile",
+          "meaningJa": "用途の広い、多才な",
+          "exampleEn": "This tool is very versatile.",
+          "exampleJa": "この道具はとても用途が広いです。"
+        },
+        {
+          "word": "proactive",
+          "meaningJa": "積極的な、先を見越した",
+          "exampleEn": "He took a proactive approach.",
+          "exampleJa": "彼は積極的なアプローチを取りました。"
         }
       ],
-      "id": "beginner-2026-12-23",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/beginner.m4a",
-      "durationSeconds": 32
-    },
-    {
-      "levelGroup": "intermediate",
-      "title": "Concerns over baby development checks in England",
-      "cefrLevel": "B1",
-      "summaryJa": "イギリスの一部地域で、乳幼児の健康診断を資格のないスタッフが担当している現状について解説します。",
-      "sourceUrls": [
-        "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss"
-      ],
-      "sentences": [
-        {
-          "index": 0,
-          "text": "Recent reports show that many essential baby development checks are changing across several English regions.",
-          "translationJa": "最近の報告によると、イギリスのいくつかの地域で、乳幼児の重要な発達診断が変化していることが明らかになりました。",
-          "id": "intermediate-2026-12-23-s01",
-          "startMs": 0,
-          "endMs": 5777,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s01.m4a"
-        },
-        {
-          "index": 1,
-          "text": "Health officials have discovered that these vital assessments are often conducted by less qualified staff members.",
-          "translationJa": "保健当局は、これらの重要な診断がしばしば資格の不十分なスタッフによって行われていることを発見しました。",
-          "id": "intermediate-2026-12-23-s02",
-          "startMs": 6177,
-          "endMs": 12153,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s02.m4a"
-        },
-        {
-          "index": 2,
-          "text": "Traditionally, specially trained health visitors were responsible for monitoring the growth and wellbeing of infants.",
-          "translationJa": "伝統的に、専門的な訓練を受けた保健師が乳幼児の成長と健康状態を監視する役割を担っていました。",
-          "id": "intermediate-2026-12-23-s03",
-          "startMs": 12553,
-          "endMs": 18521,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s03.m4a"
-        },
-        {
-          "index": 3,
-          "text": "However, budget cuts and staffing shortages have forced local authorities to adjust their current service models.",
-          "translationJa": "しかし、予算削減と人手不足により、地方自治体は現在のサービスモデルの調整を余儀なくされています。",
-          "id": "intermediate-2026-12-23-s04",
-          "startMs": 18921,
-          "endMs": 25048,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s04.m4a"
-        },
-        {
-          "index": 4,
-          "text": "Parents are now expressing deep concerns regarding the quality of care their young children might receive.",
-          "translationJa": "現在、親たちは幼い子供たちが受ける可能性のあるケアの質について深い懸念を表明しています。",
-          "id": "intermediate-2026-12-23-s05",
-          "startMs": 25448,
-          "endMs": 30672,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s05.m4a"
-        },
-        {
-          "index": 5,
-          "text": "Experts warn that missing early developmental issues can lead to significant long-term challenges for the children.",
-          "translationJa": "専門家は、発達上の問題を早期に見逃すことは、子供たちにとって重大な長期的課題につながる可能性があると警告しています。",
-          "id": "intermediate-2026-12-23-s06",
-          "startMs": 31072,
-          "endMs": 37071,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s06.m4a"
-        },
-        {
-          "index": 6,
-          "text": "These developmental milestones are considered critical for ensuring every child gets the best possible healthy start.",
-          "translationJa": "これらの発達段階の確認は、すべての子供が可能な限り健康的なスタートを切れるようにするために不可欠だと考えられています。",
-          "id": "intermediate-2026-12-23-s07",
-          "startMs": 37471,
-          "endMs": 43715,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s07.m4a"
-        },
-        {
-          "index": 7,
-          "text": "The government is currently reviewing how these services are delivered to maintain consistent and high standards.",
-          "translationJa": "政府は現在、一貫した高い基準を維持するために、これらのサービスがどのように提供されるべきかを見直しています。",
-          "id": "intermediate-2026-12-23-s08",
-          "startMs": 44115,
-          "endMs": 49770,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s08.m4a"
-        },
-        {
-          "index": 8,
-          "text": "Local councils are facing intense pressure to recruit more qualified professionals to fill these important roles.",
-          "translationJa": "地方議会は、これらの重要な役割を埋めるため、より多くの有資格専門家を採用するように強い圧力を受けています。",
-          "id": "intermediate-2026-12-23-s09",
-          "startMs": 50170,
-          "endMs": 56421,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s09.m4a"
-        },
-        {
-          "index": 9,
-          "text": "Ensuring that families have access to expert guidance remains a top priority for public health planners.",
-          "translationJa": "家族が専門的な指導を受けられるようにすることは、公衆衛生計画担当者にとっての最優先事項であり続けています。",
-          "id": "intermediate-2026-12-23-s10",
-          "startMs": 56821,
-          "endMs": 62716,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s10.m4a"
-        },
-        {
-          "index": 10,
-          "text": "Clear communication between authorities and parents will be necessary to rebuild trust in the screening system.",
-          "translationJa": "スクリーニングシステムへの信頼を取り戻すためには、当局と親の間での明確なコミュニケーションが必要になるでしょう。",
-          "id": "intermediate-2026-12-23-s11",
-          "startMs": 63116,
-          "endMs": 68815,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate-s11.m4a"
-        }
-      ],
-      "vocabulary": [
-        {
-          "word": "essential",
-          "meaningJa": "不可欠な",
-          "exampleEn": "Good nutrition is essential for a growing child.",
-          "exampleJa": "成長期の子供には適切な栄養が不可欠です。"
-        },
-        {
-          "word": "conducted",
-          "meaningJa": "実施された",
-          "exampleEn": "The survey was conducted over two weeks.",
-          "exampleJa": "その調査は2週間にわたって実施されました。"
-        },
-        {
-          "word": "wellbeing",
-          "meaningJa": "健康、幸福",
-          "exampleEn": "The school cares about the wellbeing of its students.",
-          "exampleJa": "その学校は生徒の健康と幸福を大切にしています。"
-        },
-        {
-          "word": "authorities",
-          "meaningJa": "当局",
-          "exampleEn": "Local authorities are responsible for road maintenance.",
-          "exampleJa": "道路の維持管理は地方当局の責任です。"
-        },
-        {
-          "word": "milestones",
-          "meaningJa": "重要な段階",
-          "exampleEn": "Learning to walk is a major milestone for infants.",
-          "exampleJa": "歩き始めることは乳幼児にとって重要な発達段階です。"
-        }
-      ],
-      "id": "intermediate-2026-12-23",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/intermediate.m4a",
-      "durationSeconds": 67
-    },
-    {
-      "levelGroup": "advanced",
-      "title": "The Evolution of Early Childhood Health Services",
-      "cefrLevel": "B2",
-      "summaryJa": "イギリスにおける乳幼児健康診断の質の低下と、専門職の役割の変化に関する社会的な議論を考察します。",
-      "sourceUrls": [
-        "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss"
-      ],
-      "sentences": [
-        {
-          "index": 0,
-          "text": "A recent analysis reveals a troubling trend regarding the provision of infant health assessments in England.",
-          "translationJa": "最近の分析により、イギリスにおける乳幼児健康診断の提供に関する憂慮すべき傾向が明らかになりました。",
-          "id": "advanced-2026-12-23-s01",
-          "startMs": 0,
-          "endMs": 5616,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s01.m4a"
-        },
-        {
-          "index": 1,
-          "text": "Data indicates that local authorities are increasingly delegating these vital checks to staff lacking specialized clinical training.",
-          "translationJa": "データは、地方自治体がこれらの重要なチェックを専門的な臨床訓練を欠くスタッフにますます委任していることを示しています。",
-          "id": "advanced-2026-12-23-s02",
-          "startMs": 6016,
-          "endMs": 13105,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s02.m4a"
-        },
-        {
-          "index": 2,
-          "text": "Traditionally, qualified health visitors have provided comprehensive support for both infants and their new parents.",
-          "translationJa": "伝統的に、資格のある保健師は乳幼児とその両親の両方に包括的なサポートを提供してきました。",
-          "id": "advanced-2026-12-23-s03",
-          "startMs": 13505,
-          "endMs": 19705,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s03.m4a"
-        },
-        {
-          "index": 3,
-          "text": "This shift towards less qualified personnel raises significant questions about the standard of pediatric preventative care.",
-          "translationJa": "資格の低い人材へのこの移行は、小児予防ケアの基準に関する重大な疑問を投げかけています。",
-          "id": "advanced-2026-12-23-s04",
-          "startMs": 20105,
-          "endMs": 26767,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s04.m4a"
-        },
-        {
-          "index": 4,
-          "text": "Critics argue that substituting experts with junior staff could lead to missed diagnoses of developmental issues.",
-          "translationJa": "批判者は、専門家を若手スタッフに置き換えることは、発達問題の診断漏れにつながる可能性があると主張しています。",
-          "id": "advanced-2026-12-23-s05",
-          "startMs": 27167,
-          "endMs": 33342,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s05.m4a"
-        },
-        {
-          "index": 5,
-          "text": "Early intervention is fundamental to ensuring that children reach their full potential during their formative years.",
-          "translationJa": "早期介入は、子供たちが形成期に最大限の可能性を発揮できるようにするために不可欠です。",
-          "id": "advanced-2026-12-23-s06",
-          "startMs": 33742,
-          "endMs": 39552,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s06.m4a"
-        },
-        {
-          "index": 6,
-          "text": "Local governments defend these actions by citing severe funding shortages that limit their operational flexibility today.",
-          "translationJa": "地方自治体は、今日の運営の柔軟性を制限する深刻な資金不足を挙げて、これらの行動を擁護しています。",
-          "id": "advanced-2026-12-23-s07",
-          "startMs": 39952,
-          "endMs": 46609,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s07.m4a"
-        },
-        {
-          "index": 7,
-          "text": "Parents have voiced widespread frustration over the lack of continuity in their child's health monitoring process.",
-          "translationJa": "親たちは、子供の健康モニタリングプロセスにおける継続性の欠如に対して広範な不満を表明しています。",
-          "id": "advanced-2026-12-23-s08",
-          "startMs": 47009,
-          "endMs": 52988,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s08.m4a"
-        },
-        {
-          "index": 8,
-          "text": "Public health advocacy groups are now calling for a national review of these regional staffing policies.",
-          "translationJa": "公衆衛生擁護団体は現在、これらの地域の人事政策の国家的な見直しを求めています。",
-          "id": "advanced-2026-12-23-s09",
-          "startMs": 53388,
-          "endMs": 59053,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s09.m4a"
-        },
-        {
-          "index": 9,
-          "text": "Ensuring that every child receives expert oversight is essential for maintaining a healthy and thriving society.",
-          "translationJa": "すべての子供が専門家の監視を受けることを確実にすることは、健全で繁栄する社会を維持するために不可欠です。",
-          "id": "advanced-2026-12-23-s10",
-          "startMs": 59453,
-          "endMs": 65510,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s10.m4a"
-        },
-        {
-          "index": 10,
-          "text": "The ongoing debate highlights the friction between fiscal austerity and the maintenance of essential public services.",
-          "translationJa": "進行中の議論は、財政緊縮策と不可欠な公共サービスの維持との間の摩擦を浮き彫りにしています。",
-          "id": "advanced-2026-12-23-s11",
-          "startMs": 65910,
-          "endMs": 71899,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s11.m4a"
-        },
-        {
-          "index": 11,
-          "text": "Policymakers must prioritize finding sustainable solutions that do not compromise the welfare of the youngest citizens.",
-          "translationJa": "政策立案者は、最も若い市民の福祉を損なわない持続可能な解決策を見つけることを優先しなければなりません。",
-          "id": "advanced-2026-12-23-s12",
-          "startMs": 72299,
-          "endMs": 79183,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced-s12.m4a"
-        }
-      ],
-      "vocabulary": [
-        {
-          "word": "delegating",
-          "meaningJa": "委任する",
-          "exampleEn": "He is good at delegating tasks.",
-          "exampleJa": "彼はタスクを委任するのが得意です。"
-        },
-        {
-          "word": "comprehensive",
-          "meaningJa": "包括的な",
-          "exampleEn": "The report provides a comprehensive overview.",
-          "exampleJa": "その報告書は包括的な概要を提供しています。"
-        },
-        {
-          "word": "preventative",
-          "meaningJa": "予防の",
-          "exampleEn": "Preventative medicine is important.",
-          "exampleJa": "予防医学は重要です。"
-        },
-        {
-          "word": "formative",
-          "meaningJa": "形成期の",
-          "exampleEn": "These are his formative years.",
-          "exampleJa": "これらは彼の形成期です。"
-        },
-        {
-          "word": "austerity",
-          "meaningJa": "緊縮（財政）",
-          "exampleEn": "The country is facing austerity measures.",
-          "exampleJa": "その国は緊縮財政措置に直面しています。"
-        }
-      ],
-      "id": "advanced-2026-12-23",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-23/advanced.m4a",
-      "durationSeconds": 77
+      "id": "advanced-2026-12-24",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced.m4a",
+      "durationSeconds": 61
     }
   ],
-  "topicCategory": "news"
+  "topicCategory": "everyday_life"
 }
