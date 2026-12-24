@@ -1,0 +1,435 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2026-12-24T15:01:40Z",
+  "lessonDate": "2026-12-25",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Asking for Feedback on a Draft",
+      "cefrLevel": "A2",
+      "summaryJa": "ドラフトへのフィードバックを求める際の、明確なコメントの依頼方法や文脈の説明について学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/asking-for-feedback"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "I have finished the first draft of our new project report today.",
+          "translationJa": "新しいプロジェクトレポートの初稿を今日書き終えました。",
+          "id": "beginner-2026-12-25-s01",
+          "startMs": 0,
+          "endMs": 3340,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Could you please take a look at it when you have time?",
+          "translationJa": "お時間がある時に目を通していただけますでしょうか。",
+          "id": "beginner-2026-12-25-s02",
+          "startMs": 3740,
+          "endMs": 6223,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "I want to make sure the main points are very clear now.",
+          "translationJa": "主要なポイントが明確であることを確認したいのです。",
+          "id": "beginner-2026-12-25-s03",
+          "startMs": 6623,
+          "endMs": 9498,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Please tell me if any parts are hard to understand for you.",
+          "translationJa": "どこか分かりにくい部分があれば教えてください。",
+          "id": "beginner-2026-12-25-s04",
+          "startMs": 9898,
+          "endMs": 12857,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Your honest feedback is very helpful for my work this week.",
+          "translationJa": "あなたの率直なフィードバックは今週の仕事にとても役立ちます。",
+          "id": "beginner-2026-12-25-s05",
+          "startMs": 13257,
+          "endMs": 16512,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "I would like to improve the document before the final meeting.",
+          "translationJa": "最終会議の前にドキュメントを改善したいと思っています。",
+          "id": "beginner-2026-12-25-s06",
+          "startMs": 16912,
+          "endMs": 19973,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Let me know if you need more context about the project.",
+          "translationJa": "プロジェクトについてさらに詳しい説明が必要なら教えてください。",
+          "id": "beginner-2026-12-25-s07",
+          "startMs": 20373,
+          "endMs": 23338,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "I appreciate your time and your support with this important task.",
+          "translationJa": "この重要なタスクにおけるあなたのお時間とご協力に感謝します。",
+          "id": "beginner-2026-12-25-s08",
+          "startMs": 23738,
+          "endMs": 27171,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Thank you very much for helping me reach my goals today.",
+          "translationJa": "今日、私の目標達成を助けてくれて本当にありがとうございます。",
+          "id": "beginner-2026-12-25-s09",
+          "startMs": 27571,
+          "endMs": 30626,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s09.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "draft",
+          "meaningJa": "草案、下書き",
+          "exampleEn": "This is just a first draft.",
+          "exampleJa": "これはただの初稿です。"
+        },
+        {
+          "word": "feedback",
+          "meaningJa": "意見、フィードバック",
+          "exampleEn": "I appreciate your feedback.",
+          "exampleJa": "ご意見をありがとうございます。"
+        },
+        {
+          "word": "clear",
+          "meaningJa": "明確な、分かりやすい",
+          "exampleEn": "The instructions were very clear.",
+          "exampleJa": "指示はとても明確でした。"
+        },
+        {
+          "word": "improve",
+          "meaningJa": "改善する",
+          "exampleEn": "I want to improve my skills.",
+          "exampleJa": "スキルを向上させたいです。"
+        },
+        {
+          "word": "context",
+          "meaningJa": "文脈、背景",
+          "exampleEn": "Please provide more context.",
+          "exampleJa": "もっと背景を説明してください。"
+        }
+      ],
+      "id": "beginner-2026-12-25",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner.m4a",
+      "durationSeconds": 29
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "Asking for Feedback on a Draft",
+      "cefrLevel": "B1",
+      "summaryJa": "ドラフトへのフィードバックを求める際の、明確なコメントの依頼方法や文脈の説明について学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/asking-for-feedback"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "I have just completed the latest draft for our upcoming marketing strategy presentation.",
+          "translationJa": "次回のマーケティング戦略プレゼンテーションに向けた最新の草案を書き終えたところです。",
+          "id": "intermediate-2026-12-25-s01",
+          "startMs": 0,
+          "endMs": 4803,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Would you mind reviewing the document and sharing your thoughts on the structure?",
+          "translationJa": "ドキュメントに目を通して、構成についてのご意見をいただけますでしょうか。",
+          "id": "intermediate-2026-12-25-s02",
+          "startMs": 5203,
+          "endMs": 8805,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "I am particularly interested in knowing if the core message remains consistent throughout.",
+          "translationJa": "特に、中心となるメッセージが全体を通して一貫しているかを知りたいのです。",
+          "id": "intermediate-2026-12-25-s03",
+          "startMs": 9205,
+          "endMs": 13729,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Please feel free to suggest any changes that could make the content more impactful.",
+          "translationJa": "コンテンツをより効果的にするための変更案があれば、遠慮なく教えてください。",
+          "id": "intermediate-2026-12-25-s04",
+          "startMs": 14129,
+          "endMs": 18527,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "If you feel something is missing, please let me know your specific concerns.",
+          "translationJa": "もし何かが欠けていると感じたら、具体的な懸念点を教えてください。",
+          "id": "intermediate-2026-12-25-s05",
+          "startMs": 18927,
+          "endMs": 23034,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "I want to ensure that the tone is professional yet easy for everyone to follow.",
+          "translationJa": "トーンが専門的でありながら、誰にとっても分かりやすいものにしたいと考えています。",
+          "id": "intermediate-2026-12-25-s06",
+          "startMs": 23434,
+          "endMs": 27552,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Your expertise would be incredibly valuable as I refine these final sections before Friday.",
+          "translationJa": "金曜日までに最終セクションを洗練させるにあたり、あなたの専門知識は非常に貴重です。",
+          "id": "intermediate-2026-12-25-s07",
+          "startMs": 27952,
+          "endMs": 33041,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "I have attached the file here so you can check it at your convenience.",
+          "translationJa": "ご都合の良い時に確認していただけるよう、ファイルを添付しました。",
+          "id": "intermediate-2026-12-25-s08",
+          "startMs": 33441,
+          "endMs": 37001,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Thank you for taking the time to assist me with this important project task.",
+          "translationJa": "この重要なプロジェクトの業務を手伝うために時間を割いてくれてありがとうございます。",
+          "id": "intermediate-2026-12-25-s09",
+          "startMs": 37401,
+          "endMs": 41454,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "I look forward to hearing your insights and making the necessary improvements soon.",
+          "translationJa": "あなたの洞察を聞き、すぐに必要な改善を行うことを楽しみにしています。",
+          "id": "intermediate-2026-12-25-s10",
+          "startMs": 41854,
+          "endMs": 46018,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Please reach out if you need any further information regarding the background data.",
+          "translationJa": "背景データに関してさらに情報が必要な場合はご連絡ください。",
+          "id": "intermediate-2026-12-25-s11",
+          "startMs": 46418,
+          "endMs": 50375,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "upcoming",
+          "meaningJa": "今度の、近づいてくる",
+          "exampleEn": "The upcoming event is important.",
+          "exampleJa": "今度のイベントは重要です。"
+        },
+        {
+          "word": "consistent",
+          "meaningJa": "一貫した",
+          "exampleEn": "The results were consistent.",
+          "exampleJa": "結果は一貫していました。"
+        },
+        {
+          "index": 11,
+          "word": "impactful",
+          "meaningJa": "影響力のある、効果的な",
+          "exampleEn": "That was an impactful speech.",
+          "exampleJa": "それは効果的なスピーチでした。"
+        },
+        {
+          "word": "expertise",
+          "meaningJa": "専門知識",
+          "exampleEn": "He has expertise in finance.",
+          "exampleJa": "彼は金融の専門知識を持っています。"
+        },
+        {
+          "word": "refine",
+          "meaningJa": "洗練させる、磨きをかける",
+          "exampleEn": "We need to refine our plan.",
+          "exampleJa": "計画を磨き上げる必要があります。"
+        }
+      ],
+      "id": "intermediate-2026-12-25",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate.m4a",
+      "durationSeconds": 48
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Asking for Feedback on a Draft",
+      "cefrLevel": "B2",
+      "summaryJa": "ドラフトへのフィードバックを求める際の、明確なコメントの依頼方法や文脈の説明について学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/asking-for-feedback"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "I have finalized the initial draft of the proposal for our new business initiative.",
+          "translationJa": "新しいビジネスイニシアチブに関する提案書の草案を仕上げました。",
+          "id": "advanced-2026-12-25-s01",
+          "startMs": 0,
+          "endMs": 4153,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Could you please review the document and provide your critical feedback on the logic?",
+          "translationJa": "ドキュメントを確認し、論理構成について批判的なフィードバックをいただけますか。",
+          "id": "advanced-2026-12-25-s02",
+          "startMs": 4553,
+          "endMs": 8696,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "I am specifically looking for your perspective on the market analysis and projected outcomes.",
+          "translationJa": "特に市場分析と予測される成果について、あなたの視点を知りたいのです。",
+          "id": "advanced-2026-12-25-s03",
+          "startMs": 9096,
+          "endMs": 14154,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "If you notice any gaps in the narrative, please highlight them for my revision.",
+          "translationJa": "説明に不足があれば、修正のために指摘してください。",
+          "id": "advanced-2026-12-25-s04",
+          "startMs": 14554,
+          "endMs": 18545,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Your deep understanding of this field is essential for refining the final delivery quality.",
+          "translationJa": "この分野に対するあなたの深い理解は、最終的な成果物の品質向上に不可欠です。",
+          "id": "advanced-2026-12-25-s05",
+          "startMs": 18945,
+          "endMs": 23698,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Please focus on whether the arguments are persuasive enough for our target audience today.",
+          "translationJa": "今日のターゲット層に対して議論が十分に説得力を持っているかどうかに注目してください。",
+          "id": "advanced-2026-12-25-s06",
+          "startMs": 24098,
+          "endMs": 28705,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "I want to ensure the document remains concise while covering all necessary technical aspects.",
+          "translationJa": "必要な技術的側面をすべて網羅しつつ、簡潔なドキュメントに保ちたいと考えています。",
+          "id": "advanced-2026-12-25-s07",
+          "startMs": 29105,
+          "endMs": 34569,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Feel free to add comments directly into the file if that is more convenient.",
+          "translationJa": "その方が都合が良ければ、ファイルに直接コメントを追加してください。",
+          "id": "advanced-2026-12-25-s08",
+          "startMs": 34969,
+          "endMs": 38952,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "I would appreciate your thoughts on whether the tone is appropriate for stakeholders.",
+          "translationJa": "ステークホルダーに対してトーンが適切かどうか、ご意見をいただければ幸いです。",
+          "id": "advanced-2026-12-25-s09",
+          "startMs": 39352,
+          "endMs": 43481,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Thank you for your time and for sharing your valuable expertise on this matter.",
+          "translationJa": "この件に関する貴重な専門知識と、お時間を割いていただき感謝します。",
+          "id": "advanced-2026-12-25-s10",
+          "startMs": 43881,
+          "endMs": 47737,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "I aim to incorporate your suggestions before the deadline at the end of week.",
+          "translationJa": "週の終わりの締め切り前に、あなたの提案を反映させるつもりです。",
+          "id": "advanced-2026-12-25-s11",
+          "startMs": 48137,
+          "endMs": 52173,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Please let me know if you require any additional context to facilitate your review.",
+          "translationJa": "レビューを円滑に進めるために追加の背景説明が必要であればお知らせください。",
+          "id": "advanced-2026-12-25-s12",
+          "startMs": 52573,
+          "endMs": 56971,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s12.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "initiative",
+          "meaningJa": "主導権、新計画",
+          "exampleEn": "The new green initiative is great.",
+          "exampleJa": "新しい環境保護計画は素晴らしいです。"
+        },
+        {
+          "word": "narrative",
+          "meaningJa": "語り、話の構成",
+          "exampleEn": "The narrative is very compelling.",
+          "exampleJa": "その話の構成はとても魅力的です。"
+        },
+        {
+          "word": "persuasive",
+          "meaningJa": "説得力のある",
+          "exampleEn": "He gave a persuasive argument.",
+          "exampleJa": "彼は説得力のある議論をしました。"
+        },
+        {
+          "word": "stakeholder",
+          "meaningJa": "利害関係者",
+          "exampleEn": "We must inform all stakeholders.",
+          "exampleJa": "すべての利害関係者に知らせる必要があります。"
+        },
+        {
+          "word": "facilitate",
+          "meaningJa": "促進する、円滑にする",
+          "exampleEn": "This tool will facilitate our work.",
+          "exampleJa": "このツールは私たちの仕事を円滑にします。"
+        }
+      ],
+      "id": "advanced-2026-12-25",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced.m4a",
+      "durationSeconds": 55
+    }
+  ],
+  "topicCategory": "work_productivity"
+}

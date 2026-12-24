@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-23T15:02:01Z",
-  "latestLessonDate": "2026-12-24",
+  "generatedAtUtc": "2026-12-24T15:01:40Z",
+  "latestLessonDate": "2026-12-25",
   "days": [
+    {
+      "lessonDate": "2026-12-25",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-25.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Asking for Feedback on a Draft",
+          "durationSeconds": 29,
+          "summaryJa": "ドラフトへのフィードバックを求める際の、明確なコメントの依頼方法や文脈の説明について学びます。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Asking for Feedback on a Draft",
+          "durationSeconds": 48,
+          "summaryJa": "ドラフトへのフィードバックを求める際の、明確なコメントの依頼方法や文脈の説明について学びます。"
+        },
+        {
+          "level": "advanced",
+          "title": "Asking for Feedback on a Draft",
+          "durationSeconds": 55,
+          "summaryJa": "ドラフトへのフィードバックを求める際の、明確なコメントの依頼方法や文脈の説明について学びます。"
+        }
+      ],
+      "topicCategory": "work_productivity"
+    },
     {
       "lessonDate": "2026-12-24",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-24.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -782,32 +808,6 @@
         }
       ],
       "topicCategory": "everyday_life"
-    },
-    {
-      "lessonDate": "2026-11-24",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-24.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "AI Technology in Healthcare",
-          "durationSeconds": 38,
-          "summaryJa": "NHSはAIを使って乳がん検診をより早く行うための新しい試験を開始しました。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Using AI for Faster Cancer Screening",
-          "durationSeconds": 65,
-          "summaryJa": "NHSがAI技術を用いた世界最大規模の乳がん検診試験を導入し、診断の効率化を図ります。"
-        },
-        {
-          "level": "advanced",
-          "title": "AI Technology in Cancer Screening",
-          "durationSeconds": 73,
-          "summaryJa": "NHSは乳がん検診におけるAI技術の有効性を検証する大規模な臨床試験を開始しました。"
-        }
-      ],
-      "topicCategory": "news"
     }
   ]
 }

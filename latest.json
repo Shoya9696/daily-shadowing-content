@@ -1,434 +1,435 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-23T15:02:01Z",
-  "lessonDate": "2026-12-24",
+  "generatedAtUtc": "2026-12-24T15:01:40Z",
+  "lessonDate": "2026-12-25",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Easy Meal Planning for Busy Days",
+      "title": "Asking for Feedback on a Draft",
       "cefrLevel": "A2",
-      "summaryJa": "忙しい平日のために、簡単な食事を選び、買い物リストを作り、時間を節約するための実践的なヒント。",
+      "summaryJa": "ドラフトへのフィードバックを求める際の、明確なコメントの依頼方法や文脈の説明について学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/everyday_life/meal-planning"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/asking-for-feedback"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Planning your weekly meals is a great way to save time.",
-          "translationJa": "毎週の食事を計画することは、時間を節約するための素晴らしい方法です。",
-          "id": "beginner-2026-12-24-s01",
+          "text": "I have finished the first draft of our new project report today.",
+          "translationJa": "新しいプロジェクトレポートの初稿を今日書き終えました。",
+          "id": "beginner-2026-12-25-s01",
           "startMs": 0,
-          "endMs": 2877,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s01.m4a"
+          "endMs": 3340,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "First, you should choose a few simple recipes you enjoy eating.",
-          "translationJa": "まず、自分が食べるのを楽しめるシンプルなレシピをいくつか選びましょう。",
-          "id": "beginner-2026-12-24-s02",
-          "startMs": 3277,
-          "endMs": 6889,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s02.m4a"
+          "text": "Could you please take a look at it when you have time?",
+          "translationJa": "お時間がある時に目を通していただけますでしょうか。",
+          "id": "beginner-2026-12-25-s02",
+          "startMs": 3740,
+          "endMs": 6223,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "It helps to write down all your meals for the week.",
-          "translationJa": "一週間の食事をすべて書き留めておくと役立ちます。",
-          "id": "beginner-2026-12-24-s03",
-          "startMs": 7289,
-          "endMs": 9712,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s03.m4a"
+          "text": "I want to make sure the main points are very clear now.",
+          "translationJa": "主要なポイントが明確であることを確認したいのです。",
+          "id": "beginner-2026-12-25-s03",
+          "startMs": 6623,
+          "endMs": 9498,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Next, look at your fridge to see what you already have.",
-          "translationJa": "次に、冷蔵庫を見て、すでに何があるか確認してください。",
-          "id": "beginner-2026-12-24-s04",
-          "startMs": 10112,
-          "endMs": 13219,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s04.m4a"
+          "text": "Please tell me if any parts are hard to understand for you.",
+          "translationJa": "どこか分かりにくい部分があれば教えてください。",
+          "id": "beginner-2026-12-25-s04",
+          "startMs": 9898,
+          "endMs": 12857,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Make a grocery list so you only buy what you need.",
-          "translationJa": "必要なものだけを買うために、買い物リストを作りましょう。",
-          "id": "beginner-2026-12-24-s05",
-          "startMs": 13619,
-          "endMs": 16328,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s05.m4a"
+          "text": "Your honest feedback is very helpful for my work this week.",
+          "translationJa": "あなたの率直なフィードバックは今週の仕事にとても役立ちます。",
+          "id": "beginner-2026-12-25-s05",
+          "startMs": 13257,
+          "endMs": 16512,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Shopping once a week is much better than going every day.",
-          "translationJa": "毎日行くよりも、週に一度買い物をする方がずっと良いです。",
-          "id": "beginner-2026-12-24-s06",
-          "startMs": 16728,
-          "endMs": 19675,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s06.m4a"
+          "text": "I would like to improve the document before the final meeting.",
+          "translationJa": "最終会議の前にドキュメントを改善したいと思っています。",
+          "id": "beginner-2026-12-25-s06",
+          "startMs": 16912,
+          "endMs": 19973,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "You can prepare some vegetables when you have extra free time.",
-          "translationJa": "時間があるときに野菜の下準備をしておくことができます。",
-          "id": "beginner-2026-12-24-s07",
-          "startMs": 20075,
-          "endMs": 23388,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s07.m4a"
+          "text": "Let me know if you need more context about the project.",
+          "translationJa": "プロジェクトについてさらに詳しい説明が必要なら教えてください。",
+          "id": "beginner-2026-12-25-s07",
+          "startMs": 20373,
+          "endMs": 23338,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Healthy eating becomes much easier when you have a good plan.",
-          "translationJa": "良い計画があれば、健康的な食生活がずっと簡単になります。",
-          "id": "beginner-2026-12-24-s08",
-          "startMs": 23788,
-          "endMs": 26954,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s08.m4a"
+          "text": "I appreciate your time and your support with this important task.",
+          "translationJa": "この重要なタスクにおけるあなたのお時間とご協力に感謝します。",
+          "id": "beginner-2026-12-25-s08",
+          "startMs": 23738,
+          "endMs": 27171,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "You will feel less stressed during your busy work week.",
-          "translationJa": "忙しい平日の間、ストレスを感じることが少なくなります。",
-          "id": "beginner-2026-12-24-s09",
-          "startMs": 27354,
-          "endMs": 29994,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner-s09.m4a"
+          "text": "Thank you very much for helping me reach my goals today.",
+          "translationJa": "今日、私の目標達成を助けてくれて本当にありがとうございます。",
+          "id": "beginner-2026-12-25-s09",
+          "startMs": 27571,
+          "endMs": 30626,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "recipe",
-          "meaningJa": "調理法、レシピ",
-          "exampleEn": "This recipe is very simple.",
-          "exampleJa": "このレシピはとてもシンプルです。"
+          "word": "draft",
+          "meaningJa": "草案、下書き",
+          "exampleEn": "This is just a first draft.",
+          "exampleJa": "これはただの初稿です。"
         },
         {
-          "word": "grocery list",
-          "meaningJa": "買い物リスト",
-          "exampleEn": "I always write a grocery list.",
-          "exampleJa": "いつも買い物リストを書きます。"
+          "word": "feedback",
+          "meaningJa": "意見、フィードバック",
+          "exampleEn": "I appreciate your feedback.",
+          "exampleJa": "ご意見をありがとうございます。"
         },
         {
-          "word": "prepare",
-          "meaningJa": "準備する",
-          "exampleEn": "Please prepare for the meeting.",
-          "exampleJa": "会議の準備をしてください。"
+          "word": "clear",
+          "meaningJa": "明確な、分かりやすい",
+          "exampleEn": "The instructions were very clear.",
+          "exampleJa": "指示はとても明確でした。"
         },
         {
-          "word": "stressed",
-          "meaningJa": "ストレスを感じた",
-          "exampleEn": "I feel stressed at work.",
-          "exampleJa": "仕事でストレスを感じます。"
+          "word": "improve",
+          "meaningJa": "改善する",
+          "exampleEn": "I want to improve my skills.",
+          "exampleJa": "スキルを向上させたいです。"
         },
         {
-          "word": "weekly",
-          "meaningJa": "週に一度の",
-          "exampleEn": "It is a weekly habit.",
-          "exampleJa": "それは週に一度の習慣です。"
+          "word": "context",
+          "meaningJa": "文脈、背景",
+          "exampleEn": "Please provide more context.",
+          "exampleJa": "もっと背景を説明してください。"
         }
       ],
-      "id": "beginner-2026-12-24",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/beginner.m4a",
-      "durationSeconds": 28
+      "id": "beginner-2026-12-25",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner.m4a",
+      "durationSeconds": 29
     },
     {
       "levelGroup": "intermediate",
-      "title": "Smart Strategies for Weekly Meal Prep",
+      "title": "Asking for Feedback on a Draft",
       "cefrLevel": "B1",
-      "summaryJa": "忙しい週を乗り切るために、効率的な食事の計画と準備を行うための賢い戦略。",
+      "summaryJa": "ドラフトへのフィードバックを求める際の、明確なコメントの依頼方法や文脈の説明について学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/everyday_life/meal-planning"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/asking-for-feedback"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Planning your meals in advance is a smart way to manage your busy schedule.",
-          "translationJa": "事前に食事を計画することは、忙しいスケジュールを管理するための賢い方法です。",
-          "id": "intermediate-2026-12-24-s01",
+          "text": "I have just completed the latest draft for our upcoming marketing strategy presentation.",
+          "translationJa": "次回のマーケティング戦略プレゼンテーションに向けた最新の草案を書き終えたところです。",
+          "id": "intermediate-2026-12-25-s01",
           "startMs": 0,
-          "endMs": 3725,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s01.m4a"
+          "endMs": 4803,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many people struggle to decide what to cook after a long day at work.",
-          "translationJa": "多くの人は、仕事で長い一日を終えた後に何を作るか決めるのに苦労します。",
-          "id": "intermediate-2026-12-24-s02",
-          "startMs": 4125,
-          "endMs": 7798,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s02.m4a"
+          "text": "Would you mind reviewing the document and sharing your thoughts on the structure?",
+          "translationJa": "ドキュメントに目を通して、構成についてのご意見をいただけますでしょうか。",
+          "id": "intermediate-2026-12-25-s02",
+          "startMs": 5203,
+          "endMs": 8805,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "The best solution is to create a simple menu plan every single weekend morning.",
-          "translationJa": "最善の解決策は、毎週週末の朝にシンプルなメニュー計画を作ることです。",
-          "id": "intermediate-2026-12-24-s03",
-          "startMs": 8198,
-          "endMs": 12448,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s03.m4a"
+          "text": "I am particularly interested in knowing if the core message remains consistent throughout.",
+          "translationJa": "特に、中心となるメッセージが全体を通して一貫しているかを知りたいのです。",
+          "id": "intermediate-2026-12-25-s03",
+          "startMs": 9205,
+          "endMs": 13729,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Start by listing the dishes you want to eat throughout the coming work week.",
-          "translationJa": "来週の平日に食べたい料理をリストアップすることから始めましょう。",
-          "id": "intermediate-2026-12-24-s04",
-          "startMs": 12848,
-          "endMs": 16449,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s04.m4a"
+          "text": "Please feel free to suggest any changes that could make the content more impactful.",
+          "translationJa": "コンテンツをより効果的にするための変更案があれば、遠慮なく教えてください。",
+          "id": "intermediate-2026-12-25-s04",
+          "startMs": 14129,
+          "endMs": 18527,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Once you have a menu, check your pantry for basic ingredients like spices or grains.",
-          "translationJa": "メニューが決まったら、スパイスや穀物などの基本的な材料がパントリーにあるか確認します。",
-          "id": "intermediate-2026-12-24-s05",
-          "startMs": 16849,
-          "endMs": 21762,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s05.m4a"
+          "text": "If you feel something is missing, please let me know your specific concerns.",
+          "translationJa": "もし何かが欠けていると感じたら、具体的な懸念点を教えてください。",
+          "id": "intermediate-2026-12-25-s05",
+          "startMs": 18927,
+          "endMs": 23034,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Write a detailed grocery list to avoid buying unnecessary items at the local supermarket.",
-          "translationJa": "地元のスーパーで不必要なものを買わないように、詳細な買い物リストを作成します。",
-          "id": "intermediate-2026-12-24-s06",
-          "startMs": 22162,
-          "endMs": 27243,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s06.m4a"
+          "text": "I want to ensure that the tone is professional yet easy for everyone to follow.",
+          "translationJa": "トーンが専門的でありながら、誰にとっても分かりやすいものにしたいと考えています。",
+          "id": "intermediate-2026-12-25-s06",
+          "startMs": 23434,
+          "endMs": 27552,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Try to buy fresh produce in bulk to save both money and precious time.",
-          "translationJa": "お金と貴重な時間を節約するために、新鮮な農産物をまとめて買うようにしましょう。",
-          "id": "intermediate-2026-12-24-s07",
-          "startMs": 27643,
-          "endMs": 31440,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s07.m4a"
+          "text": "Your expertise would be incredibly valuable as I refine these final sections before Friday.",
+          "translationJa": "金曜日までに最終セクションを洗練させるにあたり、あなたの専門知識は非常に貴重です。",
+          "id": "intermediate-2026-12-25-s07",
+          "startMs": 27952,
+          "endMs": 33041,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "You can wash and chop vegetables immediately after returning from the grocery store trip.",
-          "translationJa": "買い物から帰ったらすぐに、野菜を洗って切ることができます。",
-          "id": "intermediate-2026-12-24-s08",
-          "startMs": 31840,
-          "endMs": 36523,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s08.m4a"
+          "text": "I have attached the file here so you can check it at your convenience.",
+          "translationJa": "ご都合の良い時に確認していただけるよう、ファイルを添付しました。",
+          "id": "intermediate-2026-12-25-s08",
+          "startMs": 33441,
+          "endMs": 37001,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Cooking large portions for dinner can provide you with easy lunches for the next day.",
-          "translationJa": "夕食に多めに作っておけば、翌日の簡単な昼食として利用できます。",
-          "id": "intermediate-2026-12-24-s09",
-          "startMs": 36923,
-          "endMs": 41159,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s09.m4a"
+          "text": "Thank you for taking the time to assist me with this important project task.",
+          "translationJa": "この重要なプロジェクトの業務を手伝うために時間を割いてくれてありがとうございます。",
+          "id": "intermediate-2026-12-25-s09",
+          "startMs": 37401,
+          "endMs": 41454,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "This habit significantly reduces the time spent in the kitchen on weekday evenings.",
-          "translationJa": "この習慣は、平日の夜にキッチンで過ごす時間を大幅に減らしてくれます。",
-          "id": "intermediate-2026-12-24-s10",
-          "startMs": 41559,
-          "endMs": 46039,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s10.m4a"
+          "text": "I look forward to hearing your insights and making the necessary improvements soon.",
+          "translationJa": "あなたの洞察を聞き、すぐに必要な改善を行うことを楽しみにしています。",
+          "id": "intermediate-2026-12-25-s10",
+          "startMs": 41854,
+          "endMs": 46018,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "You will find that your evenings become much more relaxing and enjoyable every day.",
-          "translationJa": "毎日、夜がずっとリラックスできて楽しいものになることに気づくでしょう。",
-          "id": "intermediate-2026-12-24-s11",
-          "startMs": 46439,
-          "endMs": 50669,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate-s11.m4a"
+          "text": "Please reach out if you need any further information regarding the background data.",
+          "translationJa": "背景データに関してさらに情報が必要な場合はご連絡ください。",
+          "id": "intermediate-2026-12-25-s11",
+          "startMs": 46418,
+          "endMs": 50375,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "advance",
-          "meaningJa": "前もって",
-          "exampleEn": "I booked the tickets in advance.",
-          "exampleJa": "前もってチケットを予約しました。"
+          "word": "upcoming",
+          "meaningJa": "今度の、近づいてくる",
+          "exampleEn": "The upcoming event is important.",
+          "exampleJa": "今度のイベントは重要です。"
         },
         {
-          "word": "pantry",
-          "meaningJa": "食料貯蔵庫",
-          "exampleEn": "Check the pantry for flour.",
-          "exampleJa": "パントリーで小麦粉を確認して。"
-        },
-        {
-          "word": "ingredients",
-          "meaningJa": "材料",
-          "exampleEn": "These are fresh ingredients.",
-          "exampleJa": "これらは新鮮な材料です。"
-        },
-        {
-          "word": "bulk",
-          "meaningJa": "大量",
-          "exampleEn": "We buy milk in bulk.",
-          "exampleJa": "牛乳を大量に買います。"
-        },
-        {
-          "word": "significantly",
-          "meaningJa": "大幅に",
-          "exampleEn": "Prices dropped significantly.",
-          "exampleJa": "価格が大幅に下がりました。"
-        }
-      ],
-      "id": "intermediate-2026-12-24",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/intermediate.m4a",
-      "durationSeconds": 49
-    },
-    {
-      "levelGroup": "advanced",
-      "title": "Optimizing Your Kitchen for Efficient Meal Planning",
-      "cefrLevel": "B2",
-      "summaryJa": "効率的な食事計画のためのキッチン環境の最適化と、時間管理のヒント。",
-      "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/everyday_life/meal-planning"
-      ],
-      "sentences": [
-        {
-          "index": 0,
-          "text": "Effective meal planning is an essential skill for maintaining a balanced and healthy lifestyle.",
-          "translationJa": "効果的な食事計画は、バランスの取れた健康的な生活を維持するために不可欠なスキルです。",
-          "id": "advanced-2026-12-24-s01",
-          "startMs": 0,
-          "endMs": 4919,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s01.m4a"
-        },
-        {
-          "index": 1,
-          "text": "Many professionals find that their energy levels fluctuate based on the quality of food.",
-          "translationJa": "多くのプロフェッショナルは、食事の質に基づいてエネルギーレベルが変動することに気づいています。",
-          "id": "advanced-2026-12-24-s02",
-          "startMs": 5319,
-          "endMs": 10014,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s02.m4a"
-        },
-        {
-          "index": 2,
-          "text": "By dedicating a small amount of time on Sundays, you can streamline your weekly routine.",
-          "translationJa": "日曜日に少しの時間を割くことで、毎日のルーチンを効率化することができます。",
-          "id": "advanced-2026-12-24-s03",
-          "startMs": 10414,
-          "endMs": 15608,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s03.m4a"
-        },
-        {
-          "index": 3,
-          "text": "First, evaluate your current kitchen inventory to prevent the accumulation of duplicate food items.",
-          "translationJa": "まず、現在のキッチンの在庫を評価し、食品の重複を防ぎましょう。",
-          "id": "advanced-2026-12-24-s04",
-          "startMs": 16008,
-          "endMs": 21803,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s04.m4a"
-        },
-        {
-          "index": 4,
-          "text": "Drafting a cohesive menu allows you to reuse ingredients across several different dinner dishes.",
-          "translationJa": "一貫したメニューを考えることで、いくつかの異なる夕食料理で材料を使い回せます。",
-          "id": "advanced-2026-12-24-s05",
-          "startMs": 22203,
-          "endMs": 27257,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s05.m4a"
-        },
-        {
-          "index": 5,
-          "text": "A well-organized grocery list is your primary tool to minimize impulsive and unnecessary shopping.",
-          "translationJa": "整理された買い物リストは、衝動的で不要な買い物を最小限に抑えるための主要なツールです。",
-          "id": "advanced-2026-12-24-s06",
-          "startMs": 27657,
-          "endMs": 33122,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s06.m4a"
-        },
-        {
-          "index": 6,
-          "text": "Consider preparing versatile components like roasted vegetables or grains at the start of the week.",
-          "translationJa": "週の初めに、ロースト野菜や穀物などの用途の広い食材を準備することを検討してください。",
-          "id": "advanced-2026-12-24-s07",
-          "startMs": 33522,
-          "endMs": 38630,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s07.m4a"
-        },
-        {
-          "index": 7,
-          "text": "These prepped items serve as a solid foundation for quick and nutritious weekday meals.",
-          "translationJa": "これらの下準備された食材は、平日の素早く栄養価の高い食事のためのしっかりした土台となります。",
-          "id": "advanced-2026-12-24-s08",
-          "startMs": 39030,
-          "endMs": 43568,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s08.m4a"
-        },
-        {
-          "index": 8,
-          "text": "Storing meals in glass containers helps keep your food fresh for a longer period.",
-          "translationJa": "ガラス容器で食事を保存すると、食材をより長く新鮮に保つのに役立ちます。",
-          "id": "advanced-2026-12-24-s09",
-          "startMs": 43968,
-          "endMs": 48254,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s09.m4a"
-        },
-        {
-          "index": 9,
-          "text": "This proactive approach eliminates the stress of deciding what to cook during exhaustion.",
-          "translationJa": "この積極的なアプローチは、疲れ果てた時に何を作るか決めるストレスを排除します。",
-          "id": "advanced-2026-12-24-s10",
-          "startMs": 48654,
-          "endMs": 53285,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s10.m4a"
-        },
-        {
-          "index": 10,
-          "text": "Consistency in your planning habits will lead to more free time and better health.",
-          "translationJa": "計画の習慣を一貫させることは、より多くの自由時間とより良い健康につながります。",
-          "id": "advanced-2026-12-24-s11",
-          "startMs": 53685,
-          "endMs": 57690,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s11.m4a"
+          "word": "consistent",
+          "meaningJa": "一貫した",
+          "exampleEn": "The results were consistent.",
+          "exampleJa": "結果は一貫していました。"
         },
         {
           "index": 11,
-          "text": "Mastering this simple routine transforms your relationship with daily cooking and grocery shopping.",
-          "translationJa": "このシンプルなルーチンを習得することで、毎日の料理や買い物との向き合い方が変わります。",
-          "id": "advanced-2026-12-24-s12",
-          "startMs": 58090,
-          "endMs": 63249,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced-s12.m4a"
+          "word": "impactful",
+          "meaningJa": "影響力のある、効果的な",
+          "exampleEn": "That was an impactful speech.",
+          "exampleJa": "それは効果的なスピーチでした。"
+        },
+        {
+          "word": "expertise",
+          "meaningJa": "専門知識",
+          "exampleEn": "He has expertise in finance.",
+          "exampleJa": "彼は金融の専門知識を持っています。"
+        },
+        {
+          "word": "refine",
+          "meaningJa": "洗練させる、磨きをかける",
+          "exampleEn": "We need to refine our plan.",
+          "exampleJa": "計画を磨き上げる必要があります。"
+        }
+      ],
+      "id": "intermediate-2026-12-25",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate.m4a",
+      "durationSeconds": 48
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Asking for Feedback on a Draft",
+      "cefrLevel": "B2",
+      "summaryJa": "ドラフトへのフィードバックを求める際の、明確なコメントの依頼方法や文脈の説明について学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/asking-for-feedback"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "I have finalized the initial draft of the proposal for our new business initiative.",
+          "translationJa": "新しいビジネスイニシアチブに関する提案書の草案を仕上げました。",
+          "id": "advanced-2026-12-25-s01",
+          "startMs": 0,
+          "endMs": 4153,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Could you please review the document and provide your critical feedback on the logic?",
+          "translationJa": "ドキュメントを確認し、論理構成について批判的なフィードバックをいただけますか。",
+          "id": "advanced-2026-12-25-s02",
+          "startMs": 4553,
+          "endMs": 8696,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "I am specifically looking for your perspective on the market analysis and projected outcomes.",
+          "translationJa": "特に市場分析と予測される成果について、あなたの視点を知りたいのです。",
+          "id": "advanced-2026-12-25-s03",
+          "startMs": 9096,
+          "endMs": 14154,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "If you notice any gaps in the narrative, please highlight them for my revision.",
+          "translationJa": "説明に不足があれば、修正のために指摘してください。",
+          "id": "advanced-2026-12-25-s04",
+          "startMs": 14554,
+          "endMs": 18545,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Your deep understanding of this field is essential for refining the final delivery quality.",
+          "translationJa": "この分野に対するあなたの深い理解は、最終的な成果物の品質向上に不可欠です。",
+          "id": "advanced-2026-12-25-s05",
+          "startMs": 18945,
+          "endMs": 23698,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Please focus on whether the arguments are persuasive enough for our target audience today.",
+          "translationJa": "今日のターゲット層に対して議論が十分に説得力を持っているかどうかに注目してください。",
+          "id": "advanced-2026-12-25-s06",
+          "startMs": 24098,
+          "endMs": 28705,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "I want to ensure the document remains concise while covering all necessary technical aspects.",
+          "translationJa": "必要な技術的側面をすべて網羅しつつ、簡潔なドキュメントに保ちたいと考えています。",
+          "id": "advanced-2026-12-25-s07",
+          "startMs": 29105,
+          "endMs": 34569,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Feel free to add comments directly into the file if that is more convenient.",
+          "translationJa": "その方が都合が良ければ、ファイルに直接コメントを追加してください。",
+          "id": "advanced-2026-12-25-s08",
+          "startMs": 34969,
+          "endMs": 38952,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "I would appreciate your thoughts on whether the tone is appropriate for stakeholders.",
+          "translationJa": "ステークホルダーに対してトーンが適切かどうか、ご意見をいただければ幸いです。",
+          "id": "advanced-2026-12-25-s09",
+          "startMs": 39352,
+          "endMs": 43481,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Thank you for your time and for sharing your valuable expertise on this matter.",
+          "translationJa": "この件に関する貴重な専門知識と、お時間を割いていただき感謝します。",
+          "id": "advanced-2026-12-25-s10",
+          "startMs": 43881,
+          "endMs": 47737,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "I aim to incorporate your suggestions before the deadline at the end of week.",
+          "translationJa": "週の終わりの締め切り前に、あなたの提案を反映させるつもりです。",
+          "id": "advanced-2026-12-25-s11",
+          "startMs": 48137,
+          "endMs": 52173,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Please let me know if you require any additional context to facilitate your review.",
+          "translationJa": "レビューを円滑に進めるために追加の背景説明が必要であればお知らせください。",
+          "id": "advanced-2026-12-25-s12",
+          "startMs": 52573,
+          "endMs": 56971,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "essential",
-          "meaningJa": "不可欠な",
-          "exampleEn": "Water is essential for life.",
-          "exampleJa": "水は生命に不可欠です。"
+          "word": "initiative",
+          "meaningJa": "主導権、新計画",
+          "exampleEn": "The new green initiative is great.",
+          "exampleJa": "新しい環境保護計画は素晴らしいです。"
         },
         {
-          "word": "streamline",
-          "meaningJa": "効率化する",
-          "exampleEn": "We must streamline the process.",
-          "exampleJa": "プロセスを効率化しなければなりません。"
+          "word": "narrative",
+          "meaningJa": "語り、話の構成",
+          "exampleEn": "The narrative is very compelling.",
+          "exampleJa": "その話の構成はとても魅力的です。"
         },
         {
-          "word": "cohesive",
-          "meaningJa": "まとまりのある",
-          "exampleEn": "The team needs a cohesive plan.",
-          "exampleJa": "チームにはまとまりのある計画が必要です。"
+          "word": "persuasive",
+          "meaningJa": "説得力のある",
+          "exampleEn": "He gave a persuasive argument.",
+          "exampleJa": "彼は説得力のある議論をしました。"
         },
         {
-          "word": "versatile",
-          "meaningJa": "用途の広い、多才な",
-          "exampleEn": "This tool is very versatile.",
-          "exampleJa": "この道具はとても用途が広いです。"
+          "word": "stakeholder",
+          "meaningJa": "利害関係者",
+          "exampleEn": "We must inform all stakeholders.",
+          "exampleJa": "すべての利害関係者に知らせる必要があります。"
         },
         {
-          "word": "proactive",
-          "meaningJa": "積極的な、先を見越した",
-          "exampleEn": "He took a proactive approach.",
-          "exampleJa": "彼は積極的なアプローチを取りました。"
+          "word": "facilitate",
+          "meaningJa": "促進する、円滑にする",
+          "exampleEn": "This tool will facilitate our work.",
+          "exampleJa": "このツールは私たちの仕事を円滑にします。"
         }
       ],
-      "id": "advanced-2026-12-24",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-24/advanced.m4a",
-      "durationSeconds": 61
+      "id": "advanced-2026-12-25",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced.m4a",
+      "durationSeconds": 55
     }
   ],
-  "topicCategory": "everyday_life"
+  "topicCategory": "work_productivity"
 }
