@@ -1,435 +1,452 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-24T15:01:40Z",
-  "lessonDate": "2026-12-25",
+  "generatedAtUtc": "2026-12-25T15:01:24Z",
+  "lessonDate": "2026-12-26",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Asking for Feedback on a Draft",
+      "title": "Navigating Public Transit",
       "cefrLevel": "A2",
-      "summaryJa": "ドラフトへのフィードバックを求める際の、明確なコメントの依頼方法や文脈の説明について学びます。",
+      "summaryJa": "新しい場所で公共交通機関を使いこなすための基本的なヒント。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/asking-for-feedback"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/using-public-transport"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "I have finished the first draft of our new project report today.",
-          "translationJa": "新しいプロジェクトレポートの初稿を今日書き終えました。",
-          "id": "beginner-2026-12-25-s01",
+          "text": "Traveling to a new city can be very exciting for everyone.",
+          "translationJa": "新しい街への旅行は誰にとってもとてもワクワクするものです。",
+          "id": "beginner-2026-12-26-s01",
           "startMs": 0,
-          "endMs": 3340,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s01.m4a"
+          "endMs": 3251,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Could you please take a look at it when you have time?",
-          "translationJa": "お時間がある時に目を通していただけますでしょうか。",
-          "id": "beginner-2026-12-25-s02",
-          "startMs": 3740,
-          "endMs": 6223,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s02.m4a"
+          "text": "Public transport is a great way to explore the local area.",
+          "translationJa": "公共交通機関は地元を探索するのに最適な方法です。",
+          "id": "beginner-2026-12-26-s02",
+          "startMs": 3651,
+          "endMs": 6878,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "I want to make sure the main points are very clear now.",
-          "translationJa": "主要なポイントが明確であることを確認したいのです。",
-          "id": "beginner-2026-12-25-s03",
-          "startMs": 6623,
-          "endMs": 9498,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s03.m4a"
+          "text": "First, you should look at the map at the train station.",
+          "translationJa": "まず、駅にある地図を見るべきです。",
+          "id": "beginner-2026-12-26-s03",
+          "startMs": 7278,
+          "endMs": 10263,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Please tell me if any parts are hard to understand for you.",
-          "translationJa": "どこか分かりにくい部分があれば教えてください。",
-          "id": "beginner-2026-12-25-s04",
-          "startMs": 9898,
-          "endMs": 12857,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s04.m4a"
+          "text": "Many stations have helpful machines to buy your daily tickets easily.",
+          "translationJa": "多くの駅には、一日乗車券を簡単に買える便利な機械があります。",
+          "id": "beginner-2026-12-26-s04",
+          "startMs": 10663,
+          "endMs": 14429,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Your honest feedback is very helpful for my work this week.",
-          "translationJa": "あなたの率直なフィードバックは今週の仕事にとても役立ちます。",
-          "id": "beginner-2026-12-25-s05",
-          "startMs": 13257,
-          "endMs": 16512,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s05.m4a"
+          "text": "If you are confused, please ask a friendly staff member nearby.",
+          "translationJa": "もし迷ったら、近くの親切な駅員さんに尋ねてください。",
+          "id": "beginner-2026-12-26-s05",
+          "startMs": 14829,
+          "endMs": 18762,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "I would like to improve the document before the final meeting.",
-          "translationJa": "最終会議の前にドキュメントを改善したいと思っています。",
-          "id": "beginner-2026-12-25-s06",
-          "startMs": 16912,
-          "endMs": 19973,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s06.m4a"
+          "text": "Check the color of your train line on the station sign.",
+          "translationJa": "駅の看板で路線の色を確認しましょう。",
+          "id": "beginner-2026-12-26-s06",
+          "startMs": 19162,
+          "endMs": 22074,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Let me know if you need more context about the project.",
-          "translationJa": "プロジェクトについてさらに詳しい説明が必要なら教えてください。",
-          "id": "beginner-2026-12-25-s07",
-          "startMs": 20373,
-          "endMs": 23338,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s07.m4a"
+          "text": "Always keep your paper ticket in a safe place until arrival.",
+          "translationJa": "到着するまで切符は安全な場所に保管してください。",
+          "id": "beginner-2026-12-26-s07",
+          "startMs": 22474,
+          "endMs": 25751,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "I appreciate your time and your support with this important task.",
-          "translationJa": "この重要なタスクにおけるあなたのお時間とご協力に感謝します。",
-          "id": "beginner-2026-12-25-s08",
-          "startMs": 23738,
-          "endMs": 27171,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s08.m4a"
+          "text": "Most buses require you to pay when you get off today.",
+          "translationJa": "最近のバスの多くは、降りるときに支払う必要があります。",
+          "id": "beginner-2026-12-26-s08",
+          "startMs": 26151,
+          "endMs": 29127,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Thank you very much for helping me reach my goals today.",
-          "translationJa": "今日、私の目標達成を助けてくれて本当にありがとうございます。",
-          "id": "beginner-2026-12-25-s09",
-          "startMs": 27571,
-          "endMs": 30626,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner-s09.m4a"
+          "text": "Using public transport saves money for your other travel plans too.",
+          "translationJa": "公共交通機関を使うと、他の旅行の計画のためにお金を節約できます。",
+          "id": "beginner-2026-12-26-s09",
+          "startMs": 29527,
+          "endMs": 33269,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Enjoy your trip and have a wonderful time in the city.",
+          "translationJa": "旅行を楽しんで、街で素晴らしい時間を過ごしてください。",
+          "id": "beginner-2026-12-26-s10",
+          "startMs": 33669,
+          "endMs": 36301,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s10.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "draft",
-          "meaningJa": "草案、下書き",
-          "exampleEn": "This is just a first draft.",
-          "exampleJa": "これはただの初稿です。"
+          "word": "Public transport",
+          "meaningJa": "公共交通機関",
+          "exampleEn": "Public transport is efficient here.",
+          "exampleJa": "ここの公共交通機関は効率的です。"
         },
         {
-          "word": "feedback",
-          "meaningJa": "意見、フィードバック",
-          "exampleEn": "I appreciate your feedback.",
-          "exampleJa": "ご意見をありがとうございます。"
+          "word": "Station",
+          "meaningJa": "駅",
+          "exampleEn": "Meet me at the train station.",
+          "exampleJa": "駅で会いましょう。"
         },
         {
-          "word": "clear",
-          "meaningJa": "明確な、分かりやすい",
-          "exampleEn": "The instructions were very clear.",
-          "exampleJa": "指示はとても明確でした。"
+          "word": "Ticket",
+          "meaningJa": "切符",
+          "exampleEn": "I bought a return ticket.",
+          "exampleJa": "往復切符を買いました。"
         },
         {
-          "word": "improve",
-          "meaningJa": "改善する",
-          "exampleEn": "I want to improve my skills.",
-          "exampleJa": "スキルを向上させたいです。"
+          "word": "Explore",
+          "meaningJa": "探索する",
+          "exampleEn": "Let's explore the city center.",
+          "exampleJa": "街の中心部を探索しましょう。"
         },
         {
-          "word": "context",
-          "meaningJa": "文脈、背景",
-          "exampleEn": "Please provide more context.",
-          "exampleJa": "もっと背景を説明してください。"
+          "word": "Staff member",
+          "meaningJa": "スタッフ、職員",
+          "exampleEn": "Ask a staff member for help.",
+          "exampleJa": "スタッフに助けを求めてください。"
         }
       ],
-      "id": "beginner-2026-12-25",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/beginner.m4a",
-      "durationSeconds": 29
+      "id": "beginner-2026-12-26",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner.m4a",
+      "durationSeconds": 35
     },
     {
       "levelGroup": "intermediate",
-      "title": "Asking for Feedback on a Draft",
+      "title": "Navigating Public Transit Systems Abroad",
       "cefrLevel": "B1",
-      "summaryJa": "ドラフトへのフィードバックを求める際の、明確なコメントの依頼方法や文脈の説明について学びます。",
+      "summaryJa": "公共交通機関を使いこなすためのヒントと、迷った時の対処法について。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/asking-for-feedback"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/using-public-transport"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "I have just completed the latest draft for our upcoming marketing strategy presentation.",
-          "translationJa": "次回のマーケティング戦略プレゼンテーションに向けた最新の草案を書き終えたところです。",
-          "id": "intermediate-2026-12-25-s01",
+          "text": "Traveling in a new city often involves using local buses or subway trains daily.",
+          "translationJa": "新しい街を旅行するときは、地元のバスや地下鉄を毎日利用することがよくあります。",
+          "id": "intermediate-2026-12-26-s01",
           "startMs": 0,
-          "endMs": 4803,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s01.m4a"
+          "endMs": 4517,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Would you mind reviewing the document and sharing your thoughts on the structure?",
-          "translationJa": "ドキュメントに目を通して、構成についてのご意見をいただけますでしょうか。",
-          "id": "intermediate-2026-12-25-s02",
-          "startMs": 5203,
-          "endMs": 8805,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s02.m4a"
+          "text": "Before you leave your accommodation, it is helpful to check the local transit map.",
+          "translationJa": "宿泊先を出る前に、現地の交通機関の地図を確認しておくと役立ちます。",
+          "id": "intermediate-2026-12-26-s02",
+          "startMs": 4917,
+          "endMs": 9507,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "I am particularly interested in knowing if the core message remains consistent throughout.",
-          "translationJa": "特に、中心となるメッセージが全体を通して一貫しているかを知りたいのです。",
-          "id": "intermediate-2026-12-25-s03",
-          "startMs": 9205,
-          "endMs": 13729,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s03.m4a"
+          "text": "Many cities now have mobile applications that show you the best routes and schedules.",
+          "translationJa": "現在では多くの都市で、最適なルートや時刻表を表示してくれるモバイルアプリが利用できます。",
+          "id": "intermediate-2026-12-26-s03",
+          "startMs": 9907,
+          "endMs": 14346,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Please feel free to suggest any changes that could make the content more impactful.",
-          "translationJa": "コンテンツをより効果的にするための変更案があれば、遠慮なく教えてください。",
-          "id": "intermediate-2026-12-25-s04",
-          "startMs": 14129,
-          "endMs": 18527,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s04.m4a"
+          "text": "When you arrive at the station, look for signs that indicate the correct platform.",
+          "translationJa": "駅に到着したら、正しいホームを示す案内標識を探してください。",
+          "id": "intermediate-2026-12-26-s04",
+          "startMs": 14746,
+          "endMs": 19148,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "If you feel something is missing, please let me know your specific concerns.",
-          "translationJa": "もし何かが欠けていると感じたら、具体的な懸念点を教えてください。",
-          "id": "intermediate-2026-12-25-s05",
-          "startMs": 18927,
-          "endMs": 23034,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s05.m4a"
+          "text": "Purchasing a rechargeable travel card can save you time compared to buying single tickets.",
+          "translationJa": "チャージ式の交通系ICカードを購入すると、切符を毎回買うよりも時間を節約できます。",
+          "id": "intermediate-2026-12-26-s05",
+          "startMs": 19548,
+          "endMs": 24457,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "I want to ensure that the tone is professional yet easy for everyone to follow.",
-          "translationJa": "トーンが専門的でありながら、誰にとっても分かりやすいものにしたいと考えています。",
-          "id": "intermediate-2026-12-25-s06",
-          "startMs": 23434,
-          "endMs": 27552,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s06.m4a"
+          "text": "If you are unsure about your destination, feel free to ask a staff member.",
+          "translationJa": "目的地について不安な場合は、遠慮なく駅員に尋ねてみてください。",
+          "id": "intermediate-2026-12-26-s06",
+          "startMs": 24857,
+          "endMs": 29138,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Your expertise would be incredibly valuable as I refine these final sections before Friday.",
-          "translationJa": "金曜日までに最終セクションを洗練させるにあたり、あなたの専門知識は非常に貴重です。",
-          "id": "intermediate-2026-12-25-s07",
-          "startMs": 27952,
-          "endMs": 33041,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s07.m4a"
+          "text": "Most transit workers are happy to assist tourists with finding the right train line.",
+          "translationJa": "ほとんどの鉄道職員は、観光客が正しい路線を見つける手助けを喜んでしてくれます。",
+          "id": "intermediate-2026-12-26-s07",
+          "startMs": 29538,
+          "endMs": 34024,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "I have attached the file here so you can check it at your convenience.",
-          "translationJa": "ご都合の良い時に確認していただけるよう、ファイルを添付しました。",
-          "id": "intermediate-2026-12-25-s08",
-          "startMs": 33441,
-          "endMs": 37001,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s08.m4a"
+          "text": "Always keep an eye on the digital displays to see the upcoming station names clearly.",
+          "translationJa": "次の駅名がはっきりとわかるように、デジタル表示板を常に確認しておきましょう。",
+          "id": "intermediate-2026-12-26-s08",
+          "startMs": 34424,
+          "endMs": 38920,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Thank you for taking the time to assist me with this important project task.",
-          "translationJa": "この重要なプロジェクトの業務を手伝うために時間を割いてくれてありがとうございます。",
-          "id": "intermediate-2026-12-25-s09",
-          "startMs": 37401,
-          "endMs": 41454,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s09.m4a"
+          "text": "Sometimes trains can be crowded, so it is polite to stand to the side.",
+          "translationJa": "電車は混雑することもあるので、脇に立って道を空けるのがマナーです。",
+          "id": "intermediate-2026-12-26-s09",
+          "startMs": 39320,
+          "endMs": 43479,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "I look forward to hearing your insights and making the necessary improvements soon.",
-          "translationJa": "あなたの洞察を聞き、すぐに必要な改善を行うことを楽しみにしています。",
-          "id": "intermediate-2026-12-25-s10",
-          "startMs": 41854,
-          "endMs": 46018,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s10.m4a"
+          "text": "After you reach your final stop, double check that you have all your personal belongings.",
+          "translationJa": "最終目的地に着いたら、個人の持ち物をすべて持っているか再確認してください。",
+          "id": "intermediate-2026-12-26-s10",
+          "startMs": 43879,
+          "endMs": 48554,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Please reach out if you need any further information regarding the background data.",
-          "translationJa": "背景データに関してさらに情報が必要な場合はご連絡ください。",
-          "id": "intermediate-2026-12-25-s11",
-          "startMs": 46418,
-          "endMs": 50375,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate-s11.m4a"
+          "text": "Using public transport is a great way to experience the rhythm of local life.",
+          "translationJa": "公共交通機関を利用することは、現地の生活リズムを体験する素晴らしい方法です。",
+          "id": "intermediate-2026-12-26-s11",
+          "startMs": 48954,
+          "endMs": 53196,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "With a little preparation, you can navigate any city like a local resident does.",
+          "translationJa": "少し準備をするだけで、どんな街でも地元住民のように移動できるようになります。",
+          "id": "intermediate-2026-12-26-s12",
+          "startMs": 53596,
+          "endMs": 58161,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "upcoming",
-          "meaningJa": "今度の、近づいてくる",
-          "exampleEn": "The upcoming event is important.",
-          "exampleJa": "今度のイベントは重要です。"
+          "word": "accommodation",
+          "meaningJa": "宿泊施設",
+          "exampleEn": "I need to find affordable accommodation near the city center.",
+          "exampleJa": "市内中心部近くの手頃な宿泊施設を見つける必要があります。"
         },
         {
-          "word": "consistent",
-          "meaningJa": "一貫した",
-          "exampleEn": "The results were consistent.",
-          "exampleJa": "結果は一貫していました。"
+          "word": "transit",
+          "meaningJa": "輸送、交通機関",
+          "exampleEn": "Public transit is very efficient in this part of the country.",
+          "exampleJa": "この地域では公共交通機関が非常に効率的です。"
         },
         {
-          "index": 11,
-          "word": "impactful",
-          "meaningJa": "影響力のある、効果的な",
-          "exampleEn": "That was an impactful speech.",
-          "exampleJa": "それは効果的なスピーチでした。"
+          "word": "rechargeable",
+          "meaningJa": "充電可能な、繰り返し使える",
+          "exampleEn": "We bought a rechargeable card for all our train trips.",
+          "exampleJa": "私たちはすべての電車の移動のために繰り返し使えるカードを買いました。"
         },
         {
-          "word": "expertise",
-          "meaningJa": "専門知識",
-          "exampleEn": "He has expertise in finance.",
-          "exampleJa": "彼は金融の専門知識を持っています。"
+          "word": "belongings",
+          "meaningJa": "持ち物、所持品",
+          "exampleEn": "Please make sure you do not leave any belongings on the train.",
+          "exampleJa": "電車に持ち物を置き忘れないように注意してください。"
         },
         {
-          "word": "refine",
-          "meaningJa": "洗練させる、磨きをかける",
-          "exampleEn": "We need to refine our plan.",
-          "exampleJa": "計画を磨き上げる必要があります。"
+          "word": "navigate",
+          "meaningJa": "（道などを）進む、操縦する",
+          "exampleEn": "It is difficult to navigate the city without a map.",
+          "exampleJa": "地図なしで街を歩くのは難しいです。"
         }
       ],
-      "id": "intermediate-2026-12-25",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/intermediate.m4a",
-      "durationSeconds": 48
+      "id": "intermediate-2026-12-26",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate.m4a",
+      "durationSeconds": 56
     },
     {
       "levelGroup": "advanced",
-      "title": "Asking for Feedback on a Draft",
+      "title": "Public Transit Strategies for Travelers",
       "cefrLevel": "B2",
-      "summaryJa": "ドラフトへのフィードバックを求める際の、明確なコメントの依頼方法や文脈の説明について学びます。",
+      "summaryJa": "都市の公共交通機関を効率的に活用し、ストレスなく移動するための戦略的なアプローチ。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/work_productivity/asking-for-feedback"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/using-public-transport"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "I have finalized the initial draft of the proposal for our new business initiative.",
-          "translationJa": "新しいビジネスイニシアチブに関する提案書の草案を仕上げました。",
-          "id": "advanced-2026-12-25-s01",
+          "text": "Efficiently navigating public transportation is a vital skill for any independent international traveler.",
+          "translationJa": "公共交通機関を効率的に使いこなすことは、自立した海外旅行者にとって不可欠なスキルです。",
+          "id": "advanced-2026-12-26-s01",
           "startMs": 0,
-          "endMs": 4153,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s01.m4a"
+          "endMs": 5732,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Could you please review the document and provide your critical feedback on the logic?",
-          "translationJa": "ドキュメントを確認し、論理構成について批判的なフィードバックをいただけますか。",
-          "id": "advanced-2026-12-25-s02",
-          "startMs": 4553,
-          "endMs": 8696,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s02.m4a"
+          "text": "Modern mobile applications provide real-time updates that simplify the process of planning your journey.",
+          "translationJa": "最新のモバイルアプリは、旅の計画を簡素化するリアルタイムの更新情報を提供してくれます。",
+          "id": "advanced-2026-12-26-s02",
+          "startMs": 6132,
+          "endMs": 11721,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "I am specifically looking for your perspective on the market analysis and projected outcomes.",
-          "translationJa": "特に市場分析と予測される成果について、あなたの視点を知りたいのです。",
-          "id": "advanced-2026-12-25-s03",
-          "startMs": 9096,
-          "endMs": 14154,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s03.m4a"
+          "text": "However, relying solely on technology can sometimes lead to unexpected issues during your busy trip.",
+          "translationJa": "しかし、テクノロジーだけに頼ることは、忙しい旅行中に予期せぬ問題を引き起こすことがあります。",
+          "id": "advanced-2026-12-26-s03",
+          "startMs": 12121,
+          "endMs": 18085,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "If you notice any gaps in the narrative, please highlight them for my revision.",
-          "translationJa": "説明に不足があれば、修正のために指摘してください。",
-          "id": "advanced-2026-12-25-s04",
-          "startMs": 14554,
-          "endMs": 18545,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s04.m4a"
+          "text": "It is wise to familiarize yourself with the basic layout of the local transit network.",
+          "translationJa": "現地の交通網の基本的なレイアウトを把握しておくことは賢明な判断です。",
+          "id": "advanced-2026-12-26-s04",
+          "startMs": 18485,
+          "endMs": 23033,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Your deep understanding of this field is essential for refining the final delivery quality.",
-          "translationJa": "この分野に対するあなたの深い理解は、最終的な成果物の品質向上に不可欠です。",
-          "id": "advanced-2026-12-25-s05",
-          "startMs": 18945,
-          "endMs": 23698,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s05.m4a"
+          "text": "Many cities now use integrated smart cards that work across different types of transport.",
+          "translationJa": "多くの都市では、異なる交通手段で共通して使える統合型スマートカードが導入されています。",
+          "id": "advanced-2026-12-26-s05",
+          "startMs": 23433,
+          "endMs": 28499,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Please focus on whether the arguments are persuasive enough for our target audience today.",
-          "translationJa": "今日のターゲット層に対して議論が十分に説得力を持っているかどうかに注目してください。",
-          "id": "advanced-2026-12-25-s06",
-          "startMs": 24098,
-          "endMs": 28705,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s06.m4a"
+          "text": "Purchasing one of these cards often saves time and reduces the need for physical cash.",
+          "translationJa": "これらのカードを購入することは、時間の節約になり、現金の必要性を減らしてくれます。",
+          "id": "advanced-2026-12-26-s06",
+          "startMs": 28899,
+          "endMs": 33518,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "I want to ensure the document remains concise while covering all necessary technical aspects.",
-          "translationJa": "必要な技術的側面をすべて網羅しつつ、簡潔なドキュメントに保ちたいと考えています。",
-          "id": "advanced-2026-12-25-s07",
-          "startMs": 29105,
-          "endMs": 34569,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s07.m4a"
+          "text": "Always observe the behavior of local commuters to understand the unspoken rules of etiquette.",
+          "translationJa": "暗黙のルールやエチケットを理解するために、地元の通勤客の行動を常に観察してください。",
+          "id": "advanced-2026-12-26-s07",
+          "startMs": 33918,
+          "endMs": 38727,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Feel free to add comments directly into the file if that is more convenient.",
-          "translationJa": "その方が都合が良ければ、ファイルに直接コメントを追加してください。",
-          "id": "advanced-2026-12-25-s08",
-          "startMs": 34969,
-          "endMs": 38952,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s08.m4a"
+          "text": "For example, standing on the correct side of the escalator is usually expected everywhere.",
+          "translationJa": "例えば、エスカレーターの正しい側に立つことは、どこでも通常求められるマナーです。",
+          "id": "advanced-2026-12-26-s08",
+          "startMs": 39127,
+          "endMs": 44341,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "I would appreciate your thoughts on whether the tone is appropriate for stakeholders.",
-          "translationJa": "ステークホルダーに対してトーンが適切かどうか、ご意見をいただければ幸いです。",
-          "id": "advanced-2026-12-25-s09",
-          "startMs": 39352,
-          "endMs": 43481,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s09.m4a"
+          "text": "If you encounter a transit strike or delay, have a secondary route plan ready.",
+          "translationJa": "もしストライキや遅延に遭遇した場合は、別のルートを準備しておきましょう。",
+          "id": "advanced-2026-12-26-s09",
+          "startMs": 44741,
+          "endMs": 49336,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Thank you for your time and for sharing your valuable expertise on this matter.",
-          "translationJa": "この件に関する貴重な専門知識と、お時間を割いていただき感謝します。",
-          "id": "advanced-2026-12-25-s10",
-          "startMs": 43881,
-          "endMs": 47737,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s10.m4a"
+          "text": "Staying calm during transit disruptions will help you maintain a positive outlook while traveling.",
+          "translationJa": "移動中の混乱の間も冷静でいることで、旅行中に前向きな姿勢を保つことができます。",
+          "id": "advanced-2026-12-26-s10",
+          "startMs": 49736,
+          "endMs": 54905,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "I aim to incorporate your suggestions before the deadline at the end of week.",
-          "translationJa": "週の終わりの締め切り前に、あなたの提案を反映させるつもりです。",
-          "id": "advanced-2026-12-25-s11",
-          "startMs": 48137,
-          "endMs": 52173,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s11.m4a"
+          "text": "Mastering these systems transforms the way you interact with a new urban environment daily.",
+          "translationJa": "これらのシステムを習得することは、新しい都市環境と日々どのように関わるかを変えてくれます。",
+          "id": "advanced-2026-12-26-s11",
+          "startMs": 55305,
+          "endMs": 60151,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s11.m4a"
         },
         {
           "index": 11,
-          "text": "Please let me know if you require any additional context to facilitate your review.",
-          "translationJa": "レビューを円滑に進めるために追加の背景説明が必要であればお知らせください。",
-          "id": "advanced-2026-12-25-s12",
-          "startMs": 52573,
-          "endMs": 56971,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced-s12.m4a"
+          "text": "With preparation, you can navigate any complex transit system with confidence and great ease.",
+          "translationJa": "準備さえあれば、どんな複雑な交通網でも自信を持って非常に楽に移動できます。",
+          "id": "advanced-2026-12-26-s12",
+          "startMs": 60551,
+          "endMs": 66022,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "initiative",
-          "meaningJa": "主導権、新計画",
-          "exampleEn": "The new green initiative is great.",
-          "exampleJa": "新しい環境保護計画は素晴らしいです。"
+          "word": "Independent",
+          "meaningJa": "自立した",
+          "exampleEn": "She is an independent traveler.",
+          "exampleJa": "彼女は自立した旅行者です。"
         },
         {
-          "word": "narrative",
-          "meaningJa": "語り、話の構成",
-          "exampleEn": "The narrative is very compelling.",
-          "exampleJa": "その話の構成はとても魅力的です。"
+          "word": "Integrated",
+          "meaningJa": "統合された",
+          "exampleEn": "The city has an integrated system.",
+          "exampleJa": "その街には統合されたシステムがあります。"
         },
         {
-          "word": "persuasive",
-          "meaningJa": "説得力のある",
-          "exampleEn": "He gave a persuasive argument.",
-          "exampleJa": "彼は説得力のある議論をしました。"
+          "word": "Etiquette",
+          "meaningJa": "エチケット、作法",
+          "exampleEn": "Learn the local transit etiquette.",
+          "exampleJa": "地元の交通マナーを学びましょう。"
         },
         {
-          "word": "stakeholder",
-          "meaningJa": "利害関係者",
-          "exampleEn": "We must inform all stakeholders.",
-          "exampleJa": "すべての利害関係者に知らせる必要があります。"
+          "word": "Disruption",
+          "meaningJa": "混乱、中断",
+          "exampleEn": "Expect some disruption today.",
+          "exampleJa": "今日は多少の混乱が予想されます。"
         },
         {
-          "word": "facilitate",
-          "meaningJa": "促進する、円滑にする",
-          "exampleEn": "This tool will facilitate our work.",
-          "exampleJa": "このツールは私たちの仕事を円滑にします。"
+          "word": "Urban",
+          "meaningJa": "都市の",
+          "exampleEn": "Explore the urban landscape.",
+          "exampleJa": "都市の景観を探索してください。"
         }
       ],
-      "id": "advanced-2026-12-25",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-25/advanced.m4a",
-      "durationSeconds": 55
+      "id": "advanced-2026-12-26",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced.m4a",
+      "durationSeconds": 64
     }
   ],
-  "topicCategory": "work_productivity"
+  "topicCategory": "travel_culture"
 }

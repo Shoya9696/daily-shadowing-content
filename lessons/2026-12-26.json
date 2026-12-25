@@ -1,0 +1,452 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2026-12-25T15:01:24Z",
+  "lessonDate": "2026-12-26",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Navigating Public Transit",
+      "cefrLevel": "A2",
+      "summaryJa": "新しい場所で公共交通機関を使いこなすための基本的なヒント。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/using-public-transport"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Traveling to a new city can be very exciting for everyone.",
+          "translationJa": "新しい街への旅行は誰にとってもとてもワクワクするものです。",
+          "id": "beginner-2026-12-26-s01",
+          "startMs": 0,
+          "endMs": 3251,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Public transport is a great way to explore the local area.",
+          "translationJa": "公共交通機関は地元を探索するのに最適な方法です。",
+          "id": "beginner-2026-12-26-s02",
+          "startMs": 3651,
+          "endMs": 6878,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "First, you should look at the map at the train station.",
+          "translationJa": "まず、駅にある地図を見るべきです。",
+          "id": "beginner-2026-12-26-s03",
+          "startMs": 7278,
+          "endMs": 10263,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Many stations have helpful machines to buy your daily tickets easily.",
+          "translationJa": "多くの駅には、一日乗車券を簡単に買える便利な機械があります。",
+          "id": "beginner-2026-12-26-s04",
+          "startMs": 10663,
+          "endMs": 14429,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "If you are confused, please ask a friendly staff member nearby.",
+          "translationJa": "もし迷ったら、近くの親切な駅員さんに尋ねてください。",
+          "id": "beginner-2026-12-26-s05",
+          "startMs": 14829,
+          "endMs": 18762,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Check the color of your train line on the station sign.",
+          "translationJa": "駅の看板で路線の色を確認しましょう。",
+          "id": "beginner-2026-12-26-s06",
+          "startMs": 19162,
+          "endMs": 22074,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Always keep your paper ticket in a safe place until arrival.",
+          "translationJa": "到着するまで切符は安全な場所に保管してください。",
+          "id": "beginner-2026-12-26-s07",
+          "startMs": 22474,
+          "endMs": 25751,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Most buses require you to pay when you get off today.",
+          "translationJa": "最近のバスの多くは、降りるときに支払う必要があります。",
+          "id": "beginner-2026-12-26-s08",
+          "startMs": 26151,
+          "endMs": 29127,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Using public transport saves money for your other travel plans too.",
+          "translationJa": "公共交通機関を使うと、他の旅行の計画のためにお金を節約できます。",
+          "id": "beginner-2026-12-26-s09",
+          "startMs": 29527,
+          "endMs": 33269,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Enjoy your trip and have a wonderful time in the city.",
+          "translationJa": "旅行を楽しんで、街で素晴らしい時間を過ごしてください。",
+          "id": "beginner-2026-12-26-s10",
+          "startMs": 33669,
+          "endMs": 36301,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner-s10.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "Public transport",
+          "meaningJa": "公共交通機関",
+          "exampleEn": "Public transport is efficient here.",
+          "exampleJa": "ここの公共交通機関は効率的です。"
+        },
+        {
+          "word": "Station",
+          "meaningJa": "駅",
+          "exampleEn": "Meet me at the train station.",
+          "exampleJa": "駅で会いましょう。"
+        },
+        {
+          "word": "Ticket",
+          "meaningJa": "切符",
+          "exampleEn": "I bought a return ticket.",
+          "exampleJa": "往復切符を買いました。"
+        },
+        {
+          "word": "Explore",
+          "meaningJa": "探索する",
+          "exampleEn": "Let's explore the city center.",
+          "exampleJa": "街の中心部を探索しましょう。"
+        },
+        {
+          "word": "Staff member",
+          "meaningJa": "スタッフ、職員",
+          "exampleEn": "Ask a staff member for help.",
+          "exampleJa": "スタッフに助けを求めてください。"
+        }
+      ],
+      "id": "beginner-2026-12-26",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/beginner.m4a",
+      "durationSeconds": 35
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "Navigating Public Transit Systems Abroad",
+      "cefrLevel": "B1",
+      "summaryJa": "公共交通機関を使いこなすためのヒントと、迷った時の対処法について。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/using-public-transport"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Traveling in a new city often involves using local buses or subway trains daily.",
+          "translationJa": "新しい街を旅行するときは、地元のバスや地下鉄を毎日利用することがよくあります。",
+          "id": "intermediate-2026-12-26-s01",
+          "startMs": 0,
+          "endMs": 4517,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Before you leave your accommodation, it is helpful to check the local transit map.",
+          "translationJa": "宿泊先を出る前に、現地の交通機関の地図を確認しておくと役立ちます。",
+          "id": "intermediate-2026-12-26-s02",
+          "startMs": 4917,
+          "endMs": 9507,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Many cities now have mobile applications that show you the best routes and schedules.",
+          "translationJa": "現在では多くの都市で、最適なルートや時刻表を表示してくれるモバイルアプリが利用できます。",
+          "id": "intermediate-2026-12-26-s03",
+          "startMs": 9907,
+          "endMs": 14346,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "When you arrive at the station, look for signs that indicate the correct platform.",
+          "translationJa": "駅に到着したら、正しいホームを示す案内標識を探してください。",
+          "id": "intermediate-2026-12-26-s04",
+          "startMs": 14746,
+          "endMs": 19148,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Purchasing a rechargeable travel card can save you time compared to buying single tickets.",
+          "translationJa": "チャージ式の交通系ICカードを購入すると、切符を毎回買うよりも時間を節約できます。",
+          "id": "intermediate-2026-12-26-s05",
+          "startMs": 19548,
+          "endMs": 24457,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "If you are unsure about your destination, feel free to ask a staff member.",
+          "translationJa": "目的地について不安な場合は、遠慮なく駅員に尋ねてみてください。",
+          "id": "intermediate-2026-12-26-s06",
+          "startMs": 24857,
+          "endMs": 29138,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Most transit workers are happy to assist tourists with finding the right train line.",
+          "translationJa": "ほとんどの鉄道職員は、観光客が正しい路線を見つける手助けを喜んでしてくれます。",
+          "id": "intermediate-2026-12-26-s07",
+          "startMs": 29538,
+          "endMs": 34024,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Always keep an eye on the digital displays to see the upcoming station names clearly.",
+          "translationJa": "次の駅名がはっきりとわかるように、デジタル表示板を常に確認しておきましょう。",
+          "id": "intermediate-2026-12-26-s08",
+          "startMs": 34424,
+          "endMs": 38920,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Sometimes trains can be crowded, so it is polite to stand to the side.",
+          "translationJa": "電車は混雑することもあるので、脇に立って道を空けるのがマナーです。",
+          "id": "intermediate-2026-12-26-s09",
+          "startMs": 39320,
+          "endMs": 43479,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "After you reach your final stop, double check that you have all your personal belongings.",
+          "translationJa": "最終目的地に着いたら、個人の持ち物をすべて持っているか再確認してください。",
+          "id": "intermediate-2026-12-26-s10",
+          "startMs": 43879,
+          "endMs": 48554,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Using public transport is a great way to experience the rhythm of local life.",
+          "translationJa": "公共交通機関を利用することは、現地の生活リズムを体験する素晴らしい方法です。",
+          "id": "intermediate-2026-12-26-s11",
+          "startMs": 48954,
+          "endMs": 53196,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "With a little preparation, you can navigate any city like a local resident does.",
+          "translationJa": "少し準備をするだけで、どんな街でも地元住民のように移動できるようになります。",
+          "id": "intermediate-2026-12-26-s12",
+          "startMs": 53596,
+          "endMs": 58161,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate-s12.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "accommodation",
+          "meaningJa": "宿泊施設",
+          "exampleEn": "I need to find affordable accommodation near the city center.",
+          "exampleJa": "市内中心部近くの手頃な宿泊施設を見つける必要があります。"
+        },
+        {
+          "word": "transit",
+          "meaningJa": "輸送、交通機関",
+          "exampleEn": "Public transit is very efficient in this part of the country.",
+          "exampleJa": "この地域では公共交通機関が非常に効率的です。"
+        },
+        {
+          "word": "rechargeable",
+          "meaningJa": "充電可能な、繰り返し使える",
+          "exampleEn": "We bought a rechargeable card for all our train trips.",
+          "exampleJa": "私たちはすべての電車の移動のために繰り返し使えるカードを買いました。"
+        },
+        {
+          "word": "belongings",
+          "meaningJa": "持ち物、所持品",
+          "exampleEn": "Please make sure you do not leave any belongings on the train.",
+          "exampleJa": "電車に持ち物を置き忘れないように注意してください。"
+        },
+        {
+          "word": "navigate",
+          "meaningJa": "（道などを）進む、操縦する",
+          "exampleEn": "It is difficult to navigate the city without a map.",
+          "exampleJa": "地図なしで街を歩くのは難しいです。"
+        }
+      ],
+      "id": "intermediate-2026-12-26",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/intermediate.m4a",
+      "durationSeconds": 56
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Public Transit Strategies for Travelers",
+      "cefrLevel": "B2",
+      "summaryJa": "都市の公共交通機関を効率的に活用し、ストレスなく移動するための戦略的なアプローチ。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/travel_culture/using-public-transport"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Efficiently navigating public transportation is a vital skill for any independent international traveler.",
+          "translationJa": "公共交通機関を効率的に使いこなすことは、自立した海外旅行者にとって不可欠なスキルです。",
+          "id": "advanced-2026-12-26-s01",
+          "startMs": 0,
+          "endMs": 5732,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Modern mobile applications provide real-time updates that simplify the process of planning your journey.",
+          "translationJa": "最新のモバイルアプリは、旅の計画を簡素化するリアルタイムの更新情報を提供してくれます。",
+          "id": "advanced-2026-12-26-s02",
+          "startMs": 6132,
+          "endMs": 11721,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "However, relying solely on technology can sometimes lead to unexpected issues during your busy trip.",
+          "translationJa": "しかし、テクノロジーだけに頼ることは、忙しい旅行中に予期せぬ問題を引き起こすことがあります。",
+          "id": "advanced-2026-12-26-s03",
+          "startMs": 12121,
+          "endMs": 18085,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "It is wise to familiarize yourself with the basic layout of the local transit network.",
+          "translationJa": "現地の交通網の基本的なレイアウトを把握しておくことは賢明な判断です。",
+          "id": "advanced-2026-12-26-s04",
+          "startMs": 18485,
+          "endMs": 23033,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Many cities now use integrated smart cards that work across different types of transport.",
+          "translationJa": "多くの都市では、異なる交通手段で共通して使える統合型スマートカードが導入されています。",
+          "id": "advanced-2026-12-26-s05",
+          "startMs": 23433,
+          "endMs": 28499,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Purchasing one of these cards often saves time and reduces the need for physical cash.",
+          "translationJa": "これらのカードを購入することは、時間の節約になり、現金の必要性を減らしてくれます。",
+          "id": "advanced-2026-12-26-s06",
+          "startMs": 28899,
+          "endMs": 33518,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Always observe the behavior of local commuters to understand the unspoken rules of etiquette.",
+          "translationJa": "暗黙のルールやエチケットを理解するために、地元の通勤客の行動を常に観察してください。",
+          "id": "advanced-2026-12-26-s07",
+          "startMs": 33918,
+          "endMs": 38727,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "For example, standing on the correct side of the escalator is usually expected everywhere.",
+          "translationJa": "例えば、エスカレーターの正しい側に立つことは、どこでも通常求められるマナーです。",
+          "id": "advanced-2026-12-26-s08",
+          "startMs": 39127,
+          "endMs": 44341,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "If you encounter a transit strike or delay, have a secondary route plan ready.",
+          "translationJa": "もしストライキや遅延に遭遇した場合は、別のルートを準備しておきましょう。",
+          "id": "advanced-2026-12-26-s09",
+          "startMs": 44741,
+          "endMs": 49336,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Staying calm during transit disruptions will help you maintain a positive outlook while traveling.",
+          "translationJa": "移動中の混乱の間も冷静でいることで、旅行中に前向きな姿勢を保つことができます。",
+          "id": "advanced-2026-12-26-s10",
+          "startMs": 49736,
+          "endMs": 54905,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Mastering these systems transforms the way you interact with a new urban environment daily.",
+          "translationJa": "これらのシステムを習得することは、新しい都市環境と日々どのように関わるかを変えてくれます。",
+          "id": "advanced-2026-12-26-s11",
+          "startMs": 55305,
+          "endMs": 60151,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "With preparation, you can navigate any complex transit system with confidence and great ease.",
+          "translationJa": "準備さえあれば、どんな複雑な交通網でも自信を持って非常に楽に移動できます。",
+          "id": "advanced-2026-12-26-s12",
+          "startMs": 60551,
+          "endMs": 66022,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced-s12.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "Independent",
+          "meaningJa": "自立した",
+          "exampleEn": "She is an independent traveler.",
+          "exampleJa": "彼女は自立した旅行者です。"
+        },
+        {
+          "word": "Integrated",
+          "meaningJa": "統合された",
+          "exampleEn": "The city has an integrated system.",
+          "exampleJa": "その街には統合されたシステムがあります。"
+        },
+        {
+          "word": "Etiquette",
+          "meaningJa": "エチケット、作法",
+          "exampleEn": "Learn the local transit etiquette.",
+          "exampleJa": "地元の交通マナーを学びましょう。"
+        },
+        {
+          "word": "Disruption",
+          "meaningJa": "混乱、中断",
+          "exampleEn": "Expect some disruption today.",
+          "exampleJa": "今日は多少の混乱が予想されます。"
+        },
+        {
+          "word": "Urban",
+          "meaningJa": "都市の",
+          "exampleEn": "Explore the urban landscape.",
+          "exampleJa": "都市の景観を探索してください。"
+        }
+      ],
+      "id": "advanced-2026-12-26",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-26/advanced.m4a",
+      "durationSeconds": 64
+    }
+  ],
+  "topicCategory": "travel_culture"
+}

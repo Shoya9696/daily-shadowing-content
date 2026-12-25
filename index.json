@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-24T15:01:40Z",
-  "latestLessonDate": "2026-12-25",
+  "generatedAtUtc": "2026-12-25T15:01:24Z",
+  "latestLessonDate": "2026-12-26",
   "days": [
+    {
+      "lessonDate": "2026-12-26",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-26.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Navigating Public Transit",
+          "durationSeconds": 35,
+          "summaryJa": "新しい場所で公共交通機関を使いこなすための基本的なヒント。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Navigating Public Transit Systems Abroad",
+          "durationSeconds": 56,
+          "summaryJa": "公共交通機関を使いこなすためのヒントと、迷った時の対処法について。"
+        },
+        {
+          "level": "advanced",
+          "title": "Public Transit Strategies for Travelers",
+          "durationSeconds": 64,
+          "summaryJa": "都市の公共交通機関を効率的に活用し、ストレスなく移動するための戦略的なアプローチ。"
+        }
+      ],
+      "topicCategory": "travel_culture"
+    },
     {
       "lessonDate": "2026-12-25",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-25.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -782,32 +808,6 @@
         }
       ],
       "topicCategory": "work_productivity"
-    },
-    {
-      "lessonDate": "2026-11-25",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-25.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Tips for a Tidy Home",
-          "durationSeconds": 29,
-          "summaryJa": "小さな部屋をきれいに保つための実用的な整理整頓術を紹介します。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Creating a Comfortable Living Space",
-          "durationSeconds": 49,
-          "summaryJa": "限られたスペースを最大限に活用し、快適な住環境を作るためのアドバイス。"
-        },
-        {
-          "level": "advanced",
-          "title": "Strategies for Minimalist Living",
-          "durationSeconds": 65,
-          "summaryJa": "整理整頓を通じて、シンプルで心地よい暮らしを実現するための高度な戦略。"
-        }
-      ],
-      "topicCategory": "everyday_life"
     }
   ]
 }
