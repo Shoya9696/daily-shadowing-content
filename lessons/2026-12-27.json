@@ -1,0 +1,434 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2026-12-26T15:01:26Z",
+  "lessonDate": "2026-12-27",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Keeping Your Phone Healthy",
+      "cefrLevel": "A2",
+      "summaryJa": "スマートフォンのバッテリーを長持ちさせ、大切なデータを守るための基本的な方法について学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/battery-and-backups"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Do you want your phone battery to last for a long time?",
+          "translationJa": "スマートフォンのバッテリーを長持ちさせたいですか？",
+          "id": "beginner-2026-12-27-s01",
+          "startMs": 0,
+          "endMs": 2976,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "You should lower the screen brightness when you are inside a room.",
+          "translationJa": "室内にいるときは画面の明るさを下げるとよいでしょう。",
+          "id": "beginner-2026-12-27-s02",
+          "startMs": 3376,
+          "endMs": 6352,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "It is also good to turn off Wi-Fi when you do not need it.",
+          "translationJa": "必要ないときはWi-Fiをオフにするのも良い方法です。",
+          "id": "beginner-2026-12-27-s03",
+          "startMs": 6752,
+          "endMs": 9837,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Always try to charge your device before it reaches zero percent power.",
+          "translationJa": "デバイスの電源が切れる前に充電するように心がけましょう。",
+          "id": "beginner-2026-12-27-s04",
+          "startMs": 10237,
+          "endMs": 14187,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Keeping the battery between twenty and eighty percent is very healthy.",
+          "translationJa": "バッテリーを20％から80％の間に保つことはとても健康的です。",
+          "id": "beginner-2026-12-27-s05",
+          "startMs": 14587,
+          "endMs": 18091,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "You should also make a backup of your photos every single week.",
+          "translationJa": "毎週、写真のバックアップを取ることも忘れないでください。",
+          "id": "beginner-2026-12-27-s06",
+          "startMs": 18491,
+          "endMs": 21897,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Cloud storage is a safe place to keep all your important files.",
+          "translationJa": "クラウドストレージは大切なファイルを保存する安全な場所です。",
+          "id": "beginner-2026-12-27-s07",
+          "startMs": 22297,
+          "endMs": 25941,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "If you lose your phone, your data will still be very safe.",
+          "translationJa": "もし携帯電話を失くしても、データは安全に守られます。",
+          "id": "beginner-2026-12-27-s08",
+          "startMs": 26341,
+          "endMs": 29554,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Taking care of your technology helps you save a lot of money.",
+          "translationJa": "テクノロジーを大切に扱うことは、お金の節約にもつながります。",
+          "id": "beginner-2026-12-27-s09",
+          "startMs": 29954,
+          "endMs": 33181,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Start these simple habits today to protect your favorite digital devices.",
+          "translationJa": "大切なデジタル機器を守るために、今日からこれらの習慣を始めましょう。",
+          "id": "beginner-2026-12-27-s10",
+          "startMs": 33581,
+          "endMs": 37670,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s10.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "Brightness",
+          "meaningJa": "明るさ",
+          "exampleEn": "Adjust the screen brightness.",
+          "exampleJa": "画面の明るさを調整してください。"
+        },
+        {
+          "word": "Device",
+          "meaningJa": "装置、端末",
+          "exampleEn": "This device is very fast.",
+          "exampleJa": "この端末はとても速いです。"
+        },
+        {
+          "word": "Backup",
+          "meaningJa": "バックアップ",
+          "exampleEn": "Do you have a backup of your files?",
+          "exampleJa": "ファイルのバックアップはありますか？"
+        },
+        {
+          "word": "Healthy",
+          "meaningJa": "健全な、健康的な",
+          "exampleEn": "Keep the battery in a healthy state.",
+          "exampleJa": "バッテリーを健全な状態に保ってください。"
+        },
+        {
+          "word": "Habit",
+          "meaningJa": "習慣",
+          "exampleEn": "It is a good habit.",
+          "exampleJa": "それは良い習慣です。"
+        }
+      ],
+      "id": "beginner-2026-12-27",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner.m4a",
+      "durationSeconds": 36
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "Essential Tips for Device Maintenance",
+      "cefrLevel": "B1",
+      "summaryJa": "デバイスのバッテリー寿命を延ばし、データを安全に管理するための実用的なヒントを紹介します。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/battery-and-backups"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Modern smartphones have become an essential part of our daily lives and work routines.",
+          "translationJa": "現代のスマートフォンは、私たちの日常生活や仕事のルーチンに欠かせないものとなっています。",
+          "id": "intermediate-2026-12-27-s01",
+          "startMs": 0,
+          "endMs": 4555,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "To keep your device running smoothly, you must pay close attention to the battery health.",
+          "translationJa": "デバイスをスムーズに動作させるためには、バッテリーの状態に細心の注意を払う必要があります。",
+          "id": "intermediate-2026-12-27-s02",
+          "startMs": 4955,
+          "endMs": 9657,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Avoid leaving your phone plugged in overnight as this can cause unnecessary heat and damage.",
+          "translationJa": "過剰な熱や損傷の原因となる可能性があるため、スマホを一晩中充電したままにするのは避けましょう。",
+          "id": "intermediate-2026-12-27-s03",
+          "startMs": 10057,
+          "endMs": 14744,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Try to keep your battery level within a moderate range throughout the entire day today.",
+          "translationJa": "今日一日を通して、バッテリー残量を適度な範囲内に保つように心がけてください。",
+          "id": "intermediate-2026-12-27-s04",
+          "startMs": 15144,
+          "endMs": 19533,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "If you notice your phone getting too hot, stop using it until it cools down properly.",
+          "translationJa": "もしスマホが熱くなりすぎていることに気づいたら、完全に冷えるまで使用を控えてください。",
+          "id": "intermediate-2026-12-27-s05",
+          "startMs": 19933,
+          "endMs": 24620,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Data loss can be a stressful experience, so regular backups are absolutely vital for everyone.",
+          "translationJa": "データ損失はストレスの溜まる経験ですので、定期的なバックアップは誰にとっても非常に重要です。",
+          "id": "intermediate-2026-12-27-s06",
+          "startMs": 25020,
+          "endMs": 30739,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Use an automatic cloud service to sync your photos and documents to the internet server.",
+          "translationJa": "写真やドキュメントをインターネットサーバーに同期させるため、自動クラウドサービスを利用しましょう。",
+          "id": "intermediate-2026-12-27-s07",
+          "startMs": 31139,
+          "endMs": 35729,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "This ensures that your precious memories are never lost even if the hardware breaks down.",
+          "translationJa": "これにより、たとえハードウェアが故障しても、大切な思い出が失われることはありません。",
+          "id": "intermediate-2026-12-27-s08",
+          "startMs": 36129,
+          "endMs": 40574,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Security software updates also play a large role in protecting your personal information from hackers.",
+          "translationJa": "セキュリティソフトウェアの更新も、個人情報をハッカーから守る上で大きな役割を果たします。",
+          "id": "intermediate-2026-12-27-s09",
+          "startMs": 40974,
+          "endMs": 46689,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Always check for available software updates to ensure your system remains secure and very efficient.",
+          "translationJa": "システムを安全かつ効率的に保つために、常にソフトウェアの更新を確認してください。",
+          "id": "intermediate-2026-12-27-s10",
+          "startMs": 47089,
+          "endMs": 52490,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "By following these simple steps, you can extend the lifespan of your electronic devices significantly.",
+          "translationJa": "これらの簡単な手順に従うことで、電子機器の寿命を大幅に延ばすことができます。",
+          "id": "intermediate-2026-12-27-s11",
+          "startMs": 52890,
+          "endMs": 58827,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "Essential",
+          "meaningJa": "不可欠な",
+          "exampleEn": "Water is essential for life.",
+          "exampleJa": "水は生命に不可欠です。"
+        },
+        {
+          "word": "Maintenance",
+          "meaningJa": "維持、メンテナンス",
+          "exampleEn": "Regular maintenance is required.",
+          "exampleJa": "定期的なメンテナンスが必要です。"
+        },
+        {
+          "word": "Moderate",
+          "meaningJa": "適度な",
+          "exampleEn": "Eat a moderate amount of food.",
+          "exampleJa": "適度な量の食事を摂りなさい。"
+        },
+        {
+          "word": "Vital",
+          "meaningJa": "極めて重要な",
+          "exampleEn": "Communication is vital for teams.",
+          "exampleJa": "チームにとってコミュニケーションは極めて重要です。"
+        },
+        {
+          "word": "Sync",
+          "meaningJa": "同期する",
+          "exampleEn": "Sync your devices regularly.",
+          "exampleJa": "定期的にデバイスを同期してください。"
+        }
+      ],
+      "id": "intermediate-2026-12-27",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate.m4a",
+      "durationSeconds": 57
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Optimizing Digital Longevity and Data Security",
+      "cefrLevel": "B2",
+      "summaryJa": "電子機器の寿命を最大化し、堅牢なデータ保護戦略を構築するための高度な実践的ガイド。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/battery-and-backups"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Maintaining the longevity of modern electronic devices requires a proactive and disciplined approach daily.",
+          "translationJa": "現代の電子機器の寿命を維持するには、毎日積極的かつ規律あるアプローチが必要です。",
+          "id": "advanced-2026-12-27-s01",
+          "startMs": 0,
+          "endMs": 5798,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Lithium-ion batteries are sensitive to extreme temperatures, which significantly degrade their overall storage capacity.",
+          "translationJa": "リチウムイオン電池は極端な温度に敏感で、それが全体的な蓄電容量を著しく低下させます。",
+          "id": "advanced-2026-12-27-s02",
+          "startMs": 6198,
+          "endMs": 13006,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "To preserve battery health, users should avoid exposing their devices to direct sunlight for long.",
+          "translationJa": "バッテリーの健全性を保つため、ユーザーはデバイスを直射日光に長時間さらさないようにすべきです。",
+          "id": "advanced-2026-12-27-s03",
+          "startMs": 13406,
+          "endMs": 18735,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Operating systems now include features that optimize charging cycles to prevent unnecessary battery strain entirely.",
+          "translationJa": "現在、オペレーティングシステムには不要なバッテリー負荷を完全に防ぐための充電サイクル最適化機能が含まれています。",
+          "id": "advanced-2026-12-27-s04",
+          "startMs": 19135,
+          "endMs": 25968,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Beyond power management, implementing a robust data backup strategy is critical for every digital user.",
+          "translationJa": "電力管理以上に、堅牢なデータバックアップ戦略を実装することはすべてのデジタルユーザーにとって極めて重要です。",
+          "id": "advanced-2026-12-27-s05",
+          "startMs": 26368,
+          "endMs": 32433,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Relying solely on local storage leaves your files vulnerable to physical damage or sudden theft.",
+          "translationJa": "ローカルストレージだけに頼っていると、ファイルが物理的な損傷や突然の盗難に対して脆弱になります。",
+          "id": "advanced-2026-12-27-s06",
+          "startMs": 32833,
+          "endMs": 38134,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Cloud-based solutions offer a reliable secondary location to secure your digital assets against unforeseen events.",
+          "translationJa": "クラウドベースのソリューションは、予期せぬ事態からデジタル資産を守るための信頼できる二次的な保管場所を提供します。",
+          "id": "advanced-2026-12-27-s07",
+          "startMs": 38534,
+          "endMs": 45150,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Encryption adds an extra layer of security, ensuring that sensitive information remains private during transfers.",
+          "translationJa": "暗号化はセキュリティの層を追加し、転送中に機密情報が確実に非公開のままになるようにします。",
+          "id": "advanced-2026-12-27-s08",
+          "startMs": 45550,
+          "endMs": 52002,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Regularly auditing your stored data helps identify outdated files that occupy valuable space on servers.",
+          "translationJa": "保存されたデータを定期的に監査することで、サーバー上の貴重なスペースを占有する古いファイルを特定できます。",
+          "id": "advanced-2026-12-27-s09",
+          "startMs": 52402,
+          "endMs": 58667,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Software updates often contain essential security patches that defend against emerging vulnerabilities in the system.",
+          "translationJa": "ソフトウェアの更新には、システム内の新たな脆弱性から守るための重要なセキュリティパッチが含まれていることが多いです。",
+          "id": "advanced-2026-12-27-s10",
+          "startMs": 59067,
+          "endMs": 65583,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Adopting these comprehensive habits ensures your technology remains reliable, efficient, and secure for years ahead.",
+          "translationJa": "これらの包括的な習慣を取り入れることで、テクノロジーは今後何年にもわたって信頼でき、効率的で安全な状態を保てます。",
+          "id": "advanced-2026-12-27-s11",
+          "startMs": 65983,
+          "endMs": 72853,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "Longevity",
+          "meaningJa": "長寿、寿命",
+          "exampleEn": "Focus on the longevity of the system.",
+          "exampleJa": "システムの寿命に焦点を当ててください。"
+        },
+        {
+          "word": "Degrade",
+          "meaningJa": "劣化させる",
+          "exampleEn": "Heat will degrade the performance.",
+          "exampleJa": "熱は性能を劣化させます。"
+        },
+        {
+          "word": "Robust",
+          "meaningJa": "強固な、頑丈な",
+          "exampleEn": "We need a robust security plan.",
+          "exampleJa": "私たちは強固なセキュリティ計画を必要としています。"
+        },
+        {
+          "word": "Vulnerable",
+          "meaningJa": "脆弱な",
+          "exampleEn": "The system is vulnerable to attacks.",
+          "exampleJa": "そのシステムは攻撃に対して脆弱です。"
+        },
+        {
+          "word": "Encryption",
+          "meaningJa": "暗号化",
+          "exampleEn": "Use encryption for your emails.",
+          "exampleJa": "メールには暗号化を使用してください。"
+        }
+      ],
+      "id": "advanced-2026-12-27",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced.m4a",
+      "durationSeconds": 71
+    }
+  ],
+  "topicCategory": "science_technology"
+}

@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-25T15:01:24Z",
-  "latestLessonDate": "2026-12-26",
+  "generatedAtUtc": "2026-12-26T15:01:26Z",
+  "latestLessonDate": "2026-12-27",
   "days": [
+    {
+      "lessonDate": "2026-12-27",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-27.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Keeping Your Phone Healthy",
+          "durationSeconds": 36,
+          "summaryJa": "スマートフォンのバッテリーを長持ちさせ、大切なデータを守るための基本的な方法について学びます。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Essential Tips for Device Maintenance",
+          "durationSeconds": 57,
+          "summaryJa": "デバイスのバッテリー寿命を延ばし、データを安全に管理するための実用的なヒントを紹介します。"
+        },
+        {
+          "level": "advanced",
+          "title": "Optimizing Digital Longevity and Data Security",
+          "durationSeconds": 71,
+          "summaryJa": "電子機器の寿命を最大化し、堅牢なデータ保護戦略を構築するための高度な実践的ガイド。"
+        }
+      ],
+      "topicCategory": "science_technology"
+    },
     {
       "lessonDate": "2026-12-26",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-26.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -782,32 +808,6 @@
         }
       ],
       "topicCategory": "travel_culture"
-    },
-    {
-      "lessonDate": "2026-11-26",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-26.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "How to Start a Meeting",
-          "durationSeconds": 29,
-          "summaryJa": "会議をスムーズに開始するための挨拶と目的の伝え方。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Effective Meeting Openings",
-          "durationSeconds": 42,
-          "summaryJa": "会議の冒頭で参加者の注意を引き、効率的に議論を進めるための表現。"
-        },
-        {
-          "level": "advanced",
-          "title": "Mastering the Meeting Start",
-          "durationSeconds": 51,
-          "summaryJa": "会議の冒頭で明確な方向性を示し、プロフェッショナルな議論を導くためのスキル。"
-        }
-      ],
-      "topicCategory": "work_productivity"
     }
   ]
 }
