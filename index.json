@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-26T15:01:26Z",
-  "latestLessonDate": "2026-12-27",
+  "generatedAtUtc": "2026-12-27T15:01:21Z",
+  "latestLessonDate": "2026-12-28",
   "days": [
+    {
+      "lessonDate": "2026-12-28",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-28.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Building a Daily Walking Habit",
+          "durationSeconds": 26,
+          "summaryJa": "忙しい日常の中で、快適な靴を履いて短時間のウォーキングを習慣にする方法について。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Building a Daily Walking Habit",
+          "durationSeconds": 50,
+          "summaryJa": "忙しい毎日の中で、ウォーキングを習慣化するための具体的なヒントと継続のコツ。"
+        },
+        {
+          "level": "advanced",
+          "title": "Building a Daily Walking Habit",
+          "durationSeconds": 54,
+          "summaryJa": "健康維持のためのウォーキング習慣の構築と、持続可能なライフスタイルへの統合について。"
+        }
+      ],
+      "topicCategory": "health_wellness"
+    },
     {
       "lessonDate": "2026-12-27",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-27.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -782,32 +808,6 @@
         }
       ],
       "topicCategory": "science_technology"
-    },
-    {
-      "lessonDate": "2026-11-27",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-27.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Visiting a Museum for the First Time",
-          "durationSeconds": 35,
-          "summaryJa": "美術館を初めて訪れる際のチケット購入や展示の見方についてのガイド。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Navigating a Large Art Museum",
-          "durationSeconds": 53,
-          "summaryJa": "美術館で効率的に展示を楽しみ、スタッフとコミュニケーションをとるためのヒント。"
-        },
-        {
-          "level": "advanced",
-          "title": "The Art of Engaging with Museum Collections",
-          "durationSeconds": 63,
-          "summaryJa": "美術館のコレクションを深く鑑賞し、知的で文化的な体験にするためのアドバイス。"
-        }
-      ],
-      "topicCategory": "travel_culture"
     }
   ]
 }

@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2026-12-27T15:01:21Z",
+  "lessonDate": "2026-12-28",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Building a Daily Walking Habit",
+      "cefrLevel": "A2",
+      "summaryJa": "忙しい日常の中で、快適な靴を履いて短時間のウォーキングを習慣にする方法について。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/daily-walking-habit"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Walking is a great way to stay healthy every day.",
+          "translationJa": "ウォーキングは毎日健康を維持するための素晴らしい方法です。",
+          "id": "beginner-2026-12-28-s01",
+          "startMs": 0,
+          "endMs": 2591,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "You do not need to walk for many long hours.",
+          "translationJa": "長時間歩く必要はありません。",
+          "id": "beginner-2026-12-28-s02",
+          "startMs": 2991,
+          "endMs": 5271,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Start by walking for just ten minutes after your lunch.",
+          "translationJa": "昼食後にたった10分間歩くことから始めましょう。",
+          "id": "beginner-2026-12-28-s03",
+          "startMs": 5671,
+          "endMs": 8680,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Please make sure to wear very comfortable walking shoes today.",
+          "translationJa": "今日はとても快適なウォーキングシューズを履くようにしてください。",
+          "id": "beginner-2026-12-28-s04",
+          "startMs": 9080,
+          "endMs": 12317,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Good shoes help you avoid pain in your tired feet.",
+          "translationJa": "良い靴は疲れた足の痛みを避けるのに役立ちます。",
+          "id": "beginner-2026-12-28-s05",
+          "startMs": 12717,
+          "endMs": 15310,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Try to find a nice park near your quiet home.",
+          "translationJa": "静かな家の近くで素敵な公園を見つけてみてください。",
+          "id": "beginner-2026-12-28-s06",
+          "startMs": 15710,
+          "endMs": 18322,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Fresh air will make you feel much better and happy.",
+          "translationJa": "新鮮な空気はあなたをずっと気分良く、幸せにしてくれます。",
+          "id": "beginner-2026-12-28-s07",
+          "startMs": 18722,
+          "endMs": 21289,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "You can listen to your favorite music while you walk.",
+          "translationJa": "歩いている間にお気に入りの音楽を聴くことができます。",
+          "id": "beginner-2026-12-28-s08",
+          "startMs": 21689,
+          "endMs": 24375,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Small steps will lead to a very big healthy change.",
+          "translationJa": "小さな一歩が大きな健康の変化につながります。",
+          "id": "beginner-2026-12-28-s09",
+          "startMs": 24775,
+          "endMs": 27621,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s09.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "healthy",
+          "meaningJa": "健康的な",
+          "exampleEn": "Eating fruits is healthy.",
+          "exampleJa": "果物を食べることは健康的です。"
+        },
+        {
+          "word": "comfortable",
+          "meaningJa": "快適な",
+          "exampleEn": "These shoes are very comfortable.",
+          "exampleJa": "この靴はとても快適です。"
+        },
+        {
+          "word": "avoid",
+          "meaningJa": "避ける",
+          "exampleEn": "I try to avoid bad habits.",
+          "exampleJa": "私は悪い習慣を避けるようにしています。"
+        },
+        {
+          "word": "favorite",
+          "meaningJa": "お気に入りの",
+          "exampleEn": "What is your favorite food?",
+          "exampleJa": "あなたのお気に入りの食べ物は何ですか？"
+        },
+        {
+          "word": "change",
+          "meaningJa": "変化",
+          "exampleEn": "It is a big change for me.",
+          "exampleJa": "それは私にとって大きな変化です。"
+        }
+      ],
+      "id": "beginner-2026-12-28",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner.m4a",
+      "durationSeconds": 26
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "Building a Daily Walking Habit",
+      "cefrLevel": "B1",
+      "summaryJa": "忙しい毎日の中で、ウォーキングを習慣化するための具体的なヒントと継続のコツ。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/daily-walking-habit"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Many people struggle to find time for exercise during their busy work weeks.",
+          "translationJa": "多くの人が忙しい仕事の週に運動の時間を見つけるのに苦労しています。",
+          "id": "intermediate-2026-12-28-s01",
+          "startMs": 0,
+          "endMs": 4288,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "However, walking is an excellent way to improve your physical and mental well-being.",
+          "translationJa": "しかし、ウォーキングは身体的および精神的な幸福を向上させる優れた方法です。",
+          "id": "intermediate-2026-12-28-s02",
+          "startMs": 4688,
+          "endMs": 9050,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "You do not need a gym membership to start living a more active life.",
+          "translationJa": "より活動的な生活を送るためにジムの会員になる必要はありません。",
+          "id": "intermediate-2026-12-28-s03",
+          "startMs": 9450,
+          "endMs": 12960,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "The most important step is simply getting outside and moving your body consistently.",
+          "translationJa": "最も重要なステップは、単純に外に出て一貫して体を動かすことです。",
+          "id": "intermediate-2026-12-28-s04",
+          "startMs": 13360,
+          "endMs": 17691,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Investing in a pair of high-quality, supportive walking shoes makes a huge difference.",
+          "translationJa": "質の高いサポート力のあるウォーキングシューズに投資することは大きな違いを生みます。",
+          "id": "intermediate-2026-12-28-s05",
+          "startMs": 18091,
+          "endMs": 22906,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Proper footwear prevents common foot pain and keeps you motivated to walk longer.",
+          "translationJa": "適切な靴は一般的な足の痛みを防ぎ、より長く歩くモチベーションを保ちます。",
+          "id": "intermediate-2026-12-28-s06",
+          "startMs": 23306,
+          "endMs": 27553,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Try to incorporate short walks into your daily routine by parking further away.",
+          "translationJa": "少し遠くに駐車することで、日常のルーチンに短い散歩を取り入れてみてください。",
+          "id": "intermediate-2026-12-28-s07",
+          "startMs": 27953,
+          "endMs": 32249,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Taking the stairs instead of the elevator is another simple way to increase steps.",
+          "translationJa": "エレベーターの代わりに階段を使うことも、歩数を増やす簡単な方法です。",
+          "id": "intermediate-2026-12-28-s08",
+          "startMs": 32649,
+          "endMs": 37003,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Consistency is much more effective than doing a very intense workout once a month.",
+          "translationJa": "月に一度激しい運動をするよりも、継続することの方がはるかに効果的です。",
+          "id": "intermediate-2026-12-28-s09",
+          "startMs": 37403,
+          "endMs": 41896,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Listen to a podcast or your favorite music to make your walk more enjoyable.",
+          "translationJa": "ポッドキャストやお気に入りの音楽を聴いて、散歩をより楽しいものにしましょう。",
+          "id": "intermediate-2026-12-28-s10",
+          "startMs": 42296,
+          "endMs": 46317,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Small daily habits eventually lead to significant improvements in your overall fitness level.",
+          "translationJa": "小さな毎日の習慣が、最終的に全体的なフィットネスレベルの大きな向上につながります。",
+          "id": "intermediate-2026-12-28-s11",
+          "startMs": 46717,
+          "endMs": 51769,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "struggle",
+          "meaningJa": "苦労する",
+          "exampleEn": "I struggle to wake up early.",
+          "exampleJa": "早起きするのに苦労しています。"
+        },
+        {
+          "word": "well-being",
+          "meaningJa": "幸福、健康",
+          "exampleEn": "Exercise is good for your well-being.",
+          "exampleJa": "運動は健康に良いです。"
+        },
+        {
+          "word": "consistently",
+          "meaningJa": "一貫して、継続的に",
+          "exampleEn": "She works consistently every day.",
+          "exampleJa": "彼女は毎日継続して働いています。"
+        },
+        {
+          "word": "incorporate",
+          "meaningJa": "取り入れる",
+          "exampleEn": "Incorporate more vegetables into your diet.",
+          "exampleJa": "食事にもっと野菜を取り入れましょう。"
+        },
+        {
+          "word": "significant",
+          "meaningJa": "重要な、かなりの",
+          "exampleEn": "There is a significant difference.",
+          "exampleJa": "かなりの違いがあります。"
+        }
+      ],
+      "id": "intermediate-2026-12-28",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate.m4a",
+      "durationSeconds": 50
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Building a Daily Walking Habit",
+      "cefrLevel": "B2",
+      "summaryJa": "健康維持のためのウォーキング習慣の構築と、持続可能なライフスタイルへの統合について。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/daily-walking-habit"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Establishing a daily walking habit is one of the most accessible forms of exercise.",
+          "translationJa": "毎日のウォーキング習慣を確立することは、最も手軽な運動形式の一つです。",
+          "id": "advanced-2026-12-28-s01",
+          "startMs": 0,
+          "endMs": 4734,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "It offers profound benefits for cardiovascular health and helps reduce stress from daily work.",
+          "translationJa": "それは心臓血管の健康に大きな利益をもたらし、日々の仕事のストレスを軽減する助けとなります。",
+          "id": "advanced-2026-12-28-s02",
+          "startMs": 5134,
+          "endMs": 10286,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Many professionals struggle to balance sedentary desk jobs with their need for physical activity.",
+          "translationJa": "多くの専門職は、座りっぱなしのデスクワークと身体活動の必要性のバランスに苦労しています。",
+          "id": "advanced-2026-12-28-s03",
+          "startMs": 10686,
+          "endMs": 15880,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "The key is to integrate movement into existing routines rather than treating it as chores.",
+          "translationJa": "重要なのは、運動を雑用として扱うのではなく、既存のルーチンに統合することです。",
+          "id": "advanced-2026-12-28-s04",
+          "startMs": 16280,
+          "endMs": 20901,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Choosing the right footwear is essential to prevent injury and maintain long-term comfort levels.",
+          "translationJa": "怪我を防ぎ、長期的な快適さを維持するためには、適切な靴を選ぶことが不可欠です。",
+          "id": "advanced-2026-12-28-s05",
+          "startMs": 21301,
+          "endMs": 26233,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Quality shoes provide the necessary support to keep your joints healthy during long walks.",
+          "translationJa": "質の高い靴は、長い散歩の間、関節を健康に保つために必要なサポートを提供します。",
+          "id": "advanced-2026-12-28-s06",
+          "startMs": 26633,
+          "endMs": 31425,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Consider walking during your lunch break or commuting to create natural pockets of time.",
+          "translationJa": "昼休みや通勤中に歩くことを検討し、自然な隙間時間を作り出しましょう。",
+          "id": "advanced-2026-12-28-s07",
+          "startMs": 31825,
+          "endMs": 36445,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Using a pedometer or a smartphone app can help you track your daily progress effectively.",
+          "translationJa": "歩数計やスマートフォンアプリを使うと、毎日の進歩を効果的に追跡できます。",
+          "id": "advanced-2026-12-28-s08",
+          "startMs": 36845,
+          "endMs": 41574,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Setting small, achievable goals keeps your motivation high throughout the busy working week.",
+          "translationJa": "小さく達成可能な目標を設定することで、忙しい一週間を通してモチベーションを高く保てます。",
+          "id": "advanced-2026-12-28-s09",
+          "startMs": 41974,
+          "endMs": 46899,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Do not be discouraged if you occasionally miss a day due to your schedule.",
+          "translationJa": "スケジュールが理由でたまに一日休んでしまっても、落ち込まないでください。",
+          "id": "advanced-2026-12-28-s10",
+          "startMs": 47299,
+          "endMs": 50936,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Focus on the long-term journey toward better health rather than immediate, perfect results today.",
+          "translationJa": "今日の完璧な結果よりも、より良い健康に向かう長期的な過程に焦点を合わせましょう。",
+          "id": "advanced-2026-12-28-s11",
+          "startMs": 51336,
+          "endMs": 56434,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "accessible",
+          "meaningJa": "利用しやすい",
+          "exampleEn": "This park is very accessible.",
+          "exampleJa": "この公園はとても利用しやすいです。"
+        },
+        {
+          "word": "profound",
+          "meaningJa": "深い、重大な",
+          "exampleEn": "It had a profound impact.",
+          "exampleJa": "それは重大な影響を与えました。"
+        },
+        {
+          "word": "sedentary",
+          "meaningJa": "座りっぱなしの",
+          "exampleEn": "He leads a sedentary lifestyle.",
+          "exampleJa": "彼は座りっぱなしの生活を送っています。"
+        },
+        {
+          "word": "essential",
+          "meaningJa": "不可欠な",
+          "exampleEn": "Water is essential for life.",
+          "exampleJa": "水は生命に不可欠です。"
+        },
+        {
+          "word": "discouraged",
+          "meaningJa": "落胆した",
+          "exampleEn": "Do not feel discouraged by failure.",
+          "exampleJa": "失敗しても落胆しないでください。"
+        }
+      ],
+      "id": "advanced-2026-12-28",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced.m4a",
+      "durationSeconds": 54
+    }
+  ],
+  "topicCategory": "health_wellness"
+}

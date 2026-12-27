@@ -1,434 +1,425 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-26T15:01:26Z",
-  "lessonDate": "2026-12-27",
+  "generatedAtUtc": "2026-12-27T15:01:21Z",
+  "lessonDate": "2026-12-28",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Keeping Your Phone Healthy",
+      "title": "Building a Daily Walking Habit",
       "cefrLevel": "A2",
-      "summaryJa": "スマートフォンのバッテリーを長持ちさせ、大切なデータを守るための基本的な方法について学びます。",
+      "summaryJa": "忙しい日常の中で、快適な靴を履いて短時間のウォーキングを習慣にする方法について。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/battery-and-backups"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/daily-walking-habit"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Do you want your phone battery to last for a long time?",
-          "translationJa": "スマートフォンのバッテリーを長持ちさせたいですか？",
-          "id": "beginner-2026-12-27-s01",
+          "text": "Walking is a great way to stay healthy every day.",
+          "translationJa": "ウォーキングは毎日健康を維持するための素晴らしい方法です。",
+          "id": "beginner-2026-12-28-s01",
           "startMs": 0,
-          "endMs": 2976,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s01.m4a"
+          "endMs": 2591,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "You should lower the screen brightness when you are inside a room.",
-          "translationJa": "室内にいるときは画面の明るさを下げるとよいでしょう。",
-          "id": "beginner-2026-12-27-s02",
-          "startMs": 3376,
-          "endMs": 6352,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s02.m4a"
+          "text": "You do not need to walk for many long hours.",
+          "translationJa": "長時間歩く必要はありません。",
+          "id": "beginner-2026-12-28-s02",
+          "startMs": 2991,
+          "endMs": 5271,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "It is also good to turn off Wi-Fi when you do not need it.",
-          "translationJa": "必要ないときはWi-Fiをオフにするのも良い方法です。",
-          "id": "beginner-2026-12-27-s03",
-          "startMs": 6752,
-          "endMs": 9837,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s03.m4a"
+          "text": "Start by walking for just ten minutes after your lunch.",
+          "translationJa": "昼食後にたった10分間歩くことから始めましょう。",
+          "id": "beginner-2026-12-28-s03",
+          "startMs": 5671,
+          "endMs": 8680,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Always try to charge your device before it reaches zero percent power.",
-          "translationJa": "デバイスの電源が切れる前に充電するように心がけましょう。",
-          "id": "beginner-2026-12-27-s04",
-          "startMs": 10237,
-          "endMs": 14187,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s04.m4a"
+          "text": "Please make sure to wear very comfortable walking shoes today.",
+          "translationJa": "今日はとても快適なウォーキングシューズを履くようにしてください。",
+          "id": "beginner-2026-12-28-s04",
+          "startMs": 9080,
+          "endMs": 12317,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Keeping the battery between twenty and eighty percent is very healthy.",
-          "translationJa": "バッテリーを20％から80％の間に保つことはとても健康的です。",
-          "id": "beginner-2026-12-27-s05",
-          "startMs": 14587,
-          "endMs": 18091,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s05.m4a"
+          "text": "Good shoes help you avoid pain in your tired feet.",
+          "translationJa": "良い靴は疲れた足の痛みを避けるのに役立ちます。",
+          "id": "beginner-2026-12-28-s05",
+          "startMs": 12717,
+          "endMs": 15310,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "You should also make a backup of your photos every single week.",
-          "translationJa": "毎週、写真のバックアップを取ることも忘れないでください。",
-          "id": "beginner-2026-12-27-s06",
-          "startMs": 18491,
-          "endMs": 21897,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s06.m4a"
+          "text": "Try to find a nice park near your quiet home.",
+          "translationJa": "静かな家の近くで素敵な公園を見つけてみてください。",
+          "id": "beginner-2026-12-28-s06",
+          "startMs": 15710,
+          "endMs": 18322,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Cloud storage is a safe place to keep all your important files.",
-          "translationJa": "クラウドストレージは大切なファイルを保存する安全な場所です。",
-          "id": "beginner-2026-12-27-s07",
-          "startMs": 22297,
-          "endMs": 25941,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s07.m4a"
+          "text": "Fresh air will make you feel much better and happy.",
+          "translationJa": "新鮮な空気はあなたをずっと気分良く、幸せにしてくれます。",
+          "id": "beginner-2026-12-28-s07",
+          "startMs": 18722,
+          "endMs": 21289,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "If you lose your phone, your data will still be very safe.",
-          "translationJa": "もし携帯電話を失くしても、データは安全に守られます。",
-          "id": "beginner-2026-12-27-s08",
-          "startMs": 26341,
-          "endMs": 29554,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s08.m4a"
+          "text": "You can listen to your favorite music while you walk.",
+          "translationJa": "歩いている間にお気に入りの音楽を聴くことができます。",
+          "id": "beginner-2026-12-28-s08",
+          "startMs": 21689,
+          "endMs": 24375,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Taking care of your technology helps you save a lot of money.",
-          "translationJa": "テクノロジーを大切に扱うことは、お金の節約にもつながります。",
-          "id": "beginner-2026-12-27-s09",
-          "startMs": 29954,
-          "endMs": 33181,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s09.m4a"
-        },
-        {
-          "index": 9,
-          "text": "Start these simple habits today to protect your favorite digital devices.",
-          "translationJa": "大切なデジタル機器を守るために、今日からこれらの習慣を始めましょう。",
-          "id": "beginner-2026-12-27-s10",
-          "startMs": 33581,
-          "endMs": 37670,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner-s10.m4a"
+          "text": "Small steps will lead to a very big healthy change.",
+          "translationJa": "小さな一歩が大きな健康の変化につながります。",
+          "id": "beginner-2026-12-28-s09",
+          "startMs": 24775,
+          "endMs": 27621,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "Brightness",
-          "meaningJa": "明るさ",
-          "exampleEn": "Adjust the screen brightness.",
-          "exampleJa": "画面の明るさを調整してください。"
+          "word": "healthy",
+          "meaningJa": "健康的な",
+          "exampleEn": "Eating fruits is healthy.",
+          "exampleJa": "果物を食べることは健康的です。"
         },
         {
-          "word": "Device",
-          "meaningJa": "装置、端末",
-          "exampleEn": "This device is very fast.",
-          "exampleJa": "この端末はとても速いです。"
+          "word": "comfortable",
+          "meaningJa": "快適な",
+          "exampleEn": "These shoes are very comfortable.",
+          "exampleJa": "この靴はとても快適です。"
         },
         {
-          "word": "Backup",
-          "meaningJa": "バックアップ",
-          "exampleEn": "Do you have a backup of your files?",
-          "exampleJa": "ファイルのバックアップはありますか？"
+          "word": "avoid",
+          "meaningJa": "避ける",
+          "exampleEn": "I try to avoid bad habits.",
+          "exampleJa": "私は悪い習慣を避けるようにしています。"
         },
         {
-          "word": "Healthy",
-          "meaningJa": "健全な、健康的な",
-          "exampleEn": "Keep the battery in a healthy state.",
-          "exampleJa": "バッテリーを健全な状態に保ってください。"
+          "word": "favorite",
+          "meaningJa": "お気に入りの",
+          "exampleEn": "What is your favorite food?",
+          "exampleJa": "あなたのお気に入りの食べ物は何ですか？"
         },
         {
-          "word": "Habit",
-          "meaningJa": "習慣",
-          "exampleEn": "It is a good habit.",
-          "exampleJa": "それは良い習慣です。"
+          "word": "change",
+          "meaningJa": "変化",
+          "exampleEn": "It is a big change for me.",
+          "exampleJa": "それは私にとって大きな変化です。"
         }
       ],
-      "id": "beginner-2026-12-27",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/beginner.m4a",
-      "durationSeconds": 36
+      "id": "beginner-2026-12-28",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner.m4a",
+      "durationSeconds": 26
     },
     {
       "levelGroup": "intermediate",
-      "title": "Essential Tips for Device Maintenance",
+      "title": "Building a Daily Walking Habit",
       "cefrLevel": "B1",
-      "summaryJa": "デバイスのバッテリー寿命を延ばし、データを安全に管理するための実用的なヒントを紹介します。",
+      "summaryJa": "忙しい毎日の中で、ウォーキングを習慣化するための具体的なヒントと継続のコツ。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/battery-and-backups"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/daily-walking-habit"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Modern smartphones have become an essential part of our daily lives and work routines.",
-          "translationJa": "現代のスマートフォンは、私たちの日常生活や仕事のルーチンに欠かせないものとなっています。",
-          "id": "intermediate-2026-12-27-s01",
+          "text": "Many people struggle to find time for exercise during their busy work weeks.",
+          "translationJa": "多くの人が忙しい仕事の週に運動の時間を見つけるのに苦労しています。",
+          "id": "intermediate-2026-12-28-s01",
           "startMs": 0,
-          "endMs": 4555,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s01.m4a"
+          "endMs": 4288,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "To keep your device running smoothly, you must pay close attention to the battery health.",
-          "translationJa": "デバイスをスムーズに動作させるためには、バッテリーの状態に細心の注意を払う必要があります。",
-          "id": "intermediate-2026-12-27-s02",
-          "startMs": 4955,
-          "endMs": 9657,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s02.m4a"
+          "text": "However, walking is an excellent way to improve your physical and mental well-being.",
+          "translationJa": "しかし、ウォーキングは身体的および精神的な幸福を向上させる優れた方法です。",
+          "id": "intermediate-2026-12-28-s02",
+          "startMs": 4688,
+          "endMs": 9050,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Avoid leaving your phone plugged in overnight as this can cause unnecessary heat and damage.",
-          "translationJa": "過剰な熱や損傷の原因となる可能性があるため、スマホを一晩中充電したままにするのは避けましょう。",
-          "id": "intermediate-2026-12-27-s03",
-          "startMs": 10057,
-          "endMs": 14744,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s03.m4a"
+          "text": "You do not need a gym membership to start living a more active life.",
+          "translationJa": "より活動的な生活を送るためにジムの会員になる必要はありません。",
+          "id": "intermediate-2026-12-28-s03",
+          "startMs": 9450,
+          "endMs": 12960,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Try to keep your battery level within a moderate range throughout the entire day today.",
-          "translationJa": "今日一日を通して、バッテリー残量を適度な範囲内に保つように心がけてください。",
-          "id": "intermediate-2026-12-27-s04",
-          "startMs": 15144,
-          "endMs": 19533,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s04.m4a"
+          "text": "The most important step is simply getting outside and moving your body consistently.",
+          "translationJa": "最も重要なステップは、単純に外に出て一貫して体を動かすことです。",
+          "id": "intermediate-2026-12-28-s04",
+          "startMs": 13360,
+          "endMs": 17691,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "If you notice your phone getting too hot, stop using it until it cools down properly.",
-          "translationJa": "もしスマホが熱くなりすぎていることに気づいたら、完全に冷えるまで使用を控えてください。",
-          "id": "intermediate-2026-12-27-s05",
-          "startMs": 19933,
-          "endMs": 24620,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s05.m4a"
+          "text": "Investing in a pair of high-quality, supportive walking shoes makes a huge difference.",
+          "translationJa": "質の高いサポート力のあるウォーキングシューズに投資することは大きな違いを生みます。",
+          "id": "intermediate-2026-12-28-s05",
+          "startMs": 18091,
+          "endMs": 22906,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Data loss can be a stressful experience, so regular backups are absolutely vital for everyone.",
-          "translationJa": "データ損失はストレスの溜まる経験ですので、定期的なバックアップは誰にとっても非常に重要です。",
-          "id": "intermediate-2026-12-27-s06",
-          "startMs": 25020,
-          "endMs": 30739,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s06.m4a"
+          "text": "Proper footwear prevents common foot pain and keeps you motivated to walk longer.",
+          "translationJa": "適切な靴は一般的な足の痛みを防ぎ、より長く歩くモチベーションを保ちます。",
+          "id": "intermediate-2026-12-28-s06",
+          "startMs": 23306,
+          "endMs": 27553,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Use an automatic cloud service to sync your photos and documents to the internet server.",
-          "translationJa": "写真やドキュメントをインターネットサーバーに同期させるため、自動クラウドサービスを利用しましょう。",
-          "id": "intermediate-2026-12-27-s07",
-          "startMs": 31139,
-          "endMs": 35729,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s07.m4a"
+          "text": "Try to incorporate short walks into your daily routine by parking further away.",
+          "translationJa": "少し遠くに駐車することで、日常のルーチンに短い散歩を取り入れてみてください。",
+          "id": "intermediate-2026-12-28-s07",
+          "startMs": 27953,
+          "endMs": 32249,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "This ensures that your precious memories are never lost even if the hardware breaks down.",
-          "translationJa": "これにより、たとえハードウェアが故障しても、大切な思い出が失われることはありません。",
-          "id": "intermediate-2026-12-27-s08",
-          "startMs": 36129,
-          "endMs": 40574,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s08.m4a"
+          "text": "Taking the stairs instead of the elevator is another simple way to increase steps.",
+          "translationJa": "エレベーターの代わりに階段を使うことも、歩数を増やす簡単な方法です。",
+          "id": "intermediate-2026-12-28-s08",
+          "startMs": 32649,
+          "endMs": 37003,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Security software updates also play a large role in protecting your personal information from hackers.",
-          "translationJa": "セキュリティソフトウェアの更新も、個人情報をハッカーから守る上で大きな役割を果たします。",
-          "id": "intermediate-2026-12-27-s09",
-          "startMs": 40974,
-          "endMs": 46689,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s09.m4a"
+          "text": "Consistency is much more effective than doing a very intense workout once a month.",
+          "translationJa": "月に一度激しい運動をするよりも、継続することの方がはるかに効果的です。",
+          "id": "intermediate-2026-12-28-s09",
+          "startMs": 37403,
+          "endMs": 41896,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Always check for available software updates to ensure your system remains secure and very efficient.",
-          "translationJa": "システムを安全かつ効率的に保つために、常にソフトウェアの更新を確認してください。",
-          "id": "intermediate-2026-12-27-s10",
-          "startMs": 47089,
-          "endMs": 52490,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s10.m4a"
+          "text": "Listen to a podcast or your favorite music to make your walk more enjoyable.",
+          "translationJa": "ポッドキャストやお気に入りの音楽を聴いて、散歩をより楽しいものにしましょう。",
+          "id": "intermediate-2026-12-28-s10",
+          "startMs": 42296,
+          "endMs": 46317,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "By following these simple steps, you can extend the lifespan of your electronic devices significantly.",
-          "translationJa": "これらの簡単な手順に従うことで、電子機器の寿命を大幅に延ばすことができます。",
-          "id": "intermediate-2026-12-27-s11",
-          "startMs": 52890,
-          "endMs": 58827,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate-s11.m4a"
+          "text": "Small daily habits eventually lead to significant improvements in your overall fitness level.",
+          "translationJa": "小さな毎日の習慣が、最終的に全体的なフィットネスレベルの大きな向上につながります。",
+          "id": "intermediate-2026-12-28-s11",
+          "startMs": 46717,
+          "endMs": 51769,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "Essential",
+          "word": "struggle",
+          "meaningJa": "苦労する",
+          "exampleEn": "I struggle to wake up early.",
+          "exampleJa": "早起きするのに苦労しています。"
+        },
+        {
+          "word": "well-being",
+          "meaningJa": "幸福、健康",
+          "exampleEn": "Exercise is good for your well-being.",
+          "exampleJa": "運動は健康に良いです。"
+        },
+        {
+          "word": "consistently",
+          "meaningJa": "一貫して、継続的に",
+          "exampleEn": "She works consistently every day.",
+          "exampleJa": "彼女は毎日継続して働いています。"
+        },
+        {
+          "word": "incorporate",
+          "meaningJa": "取り入れる",
+          "exampleEn": "Incorporate more vegetables into your diet.",
+          "exampleJa": "食事にもっと野菜を取り入れましょう。"
+        },
+        {
+          "word": "significant",
+          "meaningJa": "重要な、かなりの",
+          "exampleEn": "There is a significant difference.",
+          "exampleJa": "かなりの違いがあります。"
+        }
+      ],
+      "id": "intermediate-2026-12-28",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate.m4a",
+      "durationSeconds": 50
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Building a Daily Walking Habit",
+      "cefrLevel": "B2",
+      "summaryJa": "健康維持のためのウォーキング習慣の構築と、持続可能なライフスタイルへの統合について。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/daily-walking-habit"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Establishing a daily walking habit is one of the most accessible forms of exercise.",
+          "translationJa": "毎日のウォーキング習慣を確立することは、最も手軽な運動形式の一つです。",
+          "id": "advanced-2026-12-28-s01",
+          "startMs": 0,
+          "endMs": 4734,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "It offers profound benefits for cardiovascular health and helps reduce stress from daily work.",
+          "translationJa": "それは心臓血管の健康に大きな利益をもたらし、日々の仕事のストレスを軽減する助けとなります。",
+          "id": "advanced-2026-12-28-s02",
+          "startMs": 5134,
+          "endMs": 10286,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Many professionals struggle to balance sedentary desk jobs with their need for physical activity.",
+          "translationJa": "多くの専門職は、座りっぱなしのデスクワークと身体活動の必要性のバランスに苦労しています。",
+          "id": "advanced-2026-12-28-s03",
+          "startMs": 10686,
+          "endMs": 15880,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "The key is to integrate movement into existing routines rather than treating it as chores.",
+          "translationJa": "重要なのは、運動を雑用として扱うのではなく、既存のルーチンに統合することです。",
+          "id": "advanced-2026-12-28-s04",
+          "startMs": 16280,
+          "endMs": 20901,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Choosing the right footwear is essential to prevent injury and maintain long-term comfort levels.",
+          "translationJa": "怪我を防ぎ、長期的な快適さを維持するためには、適切な靴を選ぶことが不可欠です。",
+          "id": "advanced-2026-12-28-s05",
+          "startMs": 21301,
+          "endMs": 26233,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Quality shoes provide the necessary support to keep your joints healthy during long walks.",
+          "translationJa": "質の高い靴は、長い散歩の間、関節を健康に保つために必要なサポートを提供します。",
+          "id": "advanced-2026-12-28-s06",
+          "startMs": 26633,
+          "endMs": 31425,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Consider walking during your lunch break or commuting to create natural pockets of time.",
+          "translationJa": "昼休みや通勤中に歩くことを検討し、自然な隙間時間を作り出しましょう。",
+          "id": "advanced-2026-12-28-s07",
+          "startMs": 31825,
+          "endMs": 36445,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Using a pedometer or a smartphone app can help you track your daily progress effectively.",
+          "translationJa": "歩数計やスマートフォンアプリを使うと、毎日の進歩を効果的に追跡できます。",
+          "id": "advanced-2026-12-28-s08",
+          "startMs": 36845,
+          "endMs": 41574,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Setting small, achievable goals keeps your motivation high throughout the busy working week.",
+          "translationJa": "小さく達成可能な目標を設定することで、忙しい一週間を通してモチベーションを高く保てます。",
+          "id": "advanced-2026-12-28-s09",
+          "startMs": 41974,
+          "endMs": 46899,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Do not be discouraged if you occasionally miss a day due to your schedule.",
+          "translationJa": "スケジュールが理由でたまに一日休んでしまっても、落ち込まないでください。",
+          "id": "advanced-2026-12-28-s10",
+          "startMs": 47299,
+          "endMs": 50936,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Focus on the long-term journey toward better health rather than immediate, perfect results today.",
+          "translationJa": "今日の完璧な結果よりも、より良い健康に向かう長期的な過程に焦点を合わせましょう。",
+          "id": "advanced-2026-12-28-s11",
+          "startMs": 51336,
+          "endMs": 56434,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "accessible",
+          "meaningJa": "利用しやすい",
+          "exampleEn": "This park is very accessible.",
+          "exampleJa": "この公園はとても利用しやすいです。"
+        },
+        {
+          "word": "profound",
+          "meaningJa": "深い、重大な",
+          "exampleEn": "It had a profound impact.",
+          "exampleJa": "それは重大な影響を与えました。"
+        },
+        {
+          "word": "sedentary",
+          "meaningJa": "座りっぱなしの",
+          "exampleEn": "He leads a sedentary lifestyle.",
+          "exampleJa": "彼は座りっぱなしの生活を送っています。"
+        },
+        {
+          "word": "essential",
           "meaningJa": "不可欠な",
           "exampleEn": "Water is essential for life.",
           "exampleJa": "水は生命に不可欠です。"
         },
         {
-          "word": "Maintenance",
-          "meaningJa": "維持、メンテナンス",
-          "exampleEn": "Regular maintenance is required.",
-          "exampleJa": "定期的なメンテナンスが必要です。"
-        },
-        {
-          "word": "Moderate",
-          "meaningJa": "適度な",
-          "exampleEn": "Eat a moderate amount of food.",
-          "exampleJa": "適度な量の食事を摂りなさい。"
-        },
-        {
-          "word": "Vital",
-          "meaningJa": "極めて重要な",
-          "exampleEn": "Communication is vital for teams.",
-          "exampleJa": "チームにとってコミュニケーションは極めて重要です。"
-        },
-        {
-          "word": "Sync",
-          "meaningJa": "同期する",
-          "exampleEn": "Sync your devices regularly.",
-          "exampleJa": "定期的にデバイスを同期してください。"
+          "word": "discouraged",
+          "meaningJa": "落胆した",
+          "exampleEn": "Do not feel discouraged by failure.",
+          "exampleJa": "失敗しても落胆しないでください。"
         }
       ],
-      "id": "intermediate-2026-12-27",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/intermediate.m4a",
-      "durationSeconds": 57
-    },
-    {
-      "levelGroup": "advanced",
-      "title": "Optimizing Digital Longevity and Data Security",
-      "cefrLevel": "B2",
-      "summaryJa": "電子機器の寿命を最大化し、堅牢なデータ保護戦略を構築するための高度な実践的ガイド。",
-      "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/battery-and-backups"
-      ],
-      "sentences": [
-        {
-          "index": 0,
-          "text": "Maintaining the longevity of modern electronic devices requires a proactive and disciplined approach daily.",
-          "translationJa": "現代の電子機器の寿命を維持するには、毎日積極的かつ規律あるアプローチが必要です。",
-          "id": "advanced-2026-12-27-s01",
-          "startMs": 0,
-          "endMs": 5798,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s01.m4a"
-        },
-        {
-          "index": 1,
-          "text": "Lithium-ion batteries are sensitive to extreme temperatures, which significantly degrade their overall storage capacity.",
-          "translationJa": "リチウムイオン電池は極端な温度に敏感で、それが全体的な蓄電容量を著しく低下させます。",
-          "id": "advanced-2026-12-27-s02",
-          "startMs": 6198,
-          "endMs": 13006,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s02.m4a"
-        },
-        {
-          "index": 2,
-          "text": "To preserve battery health, users should avoid exposing their devices to direct sunlight for long.",
-          "translationJa": "バッテリーの健全性を保つため、ユーザーはデバイスを直射日光に長時間さらさないようにすべきです。",
-          "id": "advanced-2026-12-27-s03",
-          "startMs": 13406,
-          "endMs": 18735,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s03.m4a"
-        },
-        {
-          "index": 3,
-          "text": "Operating systems now include features that optimize charging cycles to prevent unnecessary battery strain entirely.",
-          "translationJa": "現在、オペレーティングシステムには不要なバッテリー負荷を完全に防ぐための充電サイクル最適化機能が含まれています。",
-          "id": "advanced-2026-12-27-s04",
-          "startMs": 19135,
-          "endMs": 25968,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s04.m4a"
-        },
-        {
-          "index": 4,
-          "text": "Beyond power management, implementing a robust data backup strategy is critical for every digital user.",
-          "translationJa": "電力管理以上に、堅牢なデータバックアップ戦略を実装することはすべてのデジタルユーザーにとって極めて重要です。",
-          "id": "advanced-2026-12-27-s05",
-          "startMs": 26368,
-          "endMs": 32433,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s05.m4a"
-        },
-        {
-          "index": 5,
-          "text": "Relying solely on local storage leaves your files vulnerable to physical damage or sudden theft.",
-          "translationJa": "ローカルストレージだけに頼っていると、ファイルが物理的な損傷や突然の盗難に対して脆弱になります。",
-          "id": "advanced-2026-12-27-s06",
-          "startMs": 32833,
-          "endMs": 38134,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s06.m4a"
-        },
-        {
-          "index": 6,
-          "text": "Cloud-based solutions offer a reliable secondary location to secure your digital assets against unforeseen events.",
-          "translationJa": "クラウドベースのソリューションは、予期せぬ事態からデジタル資産を守るための信頼できる二次的な保管場所を提供します。",
-          "id": "advanced-2026-12-27-s07",
-          "startMs": 38534,
-          "endMs": 45150,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s07.m4a"
-        },
-        {
-          "index": 7,
-          "text": "Encryption adds an extra layer of security, ensuring that sensitive information remains private during transfers.",
-          "translationJa": "暗号化はセキュリティの層を追加し、転送中に機密情報が確実に非公開のままになるようにします。",
-          "id": "advanced-2026-12-27-s08",
-          "startMs": 45550,
-          "endMs": 52002,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s08.m4a"
-        },
-        {
-          "index": 8,
-          "text": "Regularly auditing your stored data helps identify outdated files that occupy valuable space on servers.",
-          "translationJa": "保存されたデータを定期的に監査することで、サーバー上の貴重なスペースを占有する古いファイルを特定できます。",
-          "id": "advanced-2026-12-27-s09",
-          "startMs": 52402,
-          "endMs": 58667,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s09.m4a"
-        },
-        {
-          "index": 9,
-          "text": "Software updates often contain essential security patches that defend against emerging vulnerabilities in the system.",
-          "translationJa": "ソフトウェアの更新には、システム内の新たな脆弱性から守るための重要なセキュリティパッチが含まれていることが多いです。",
-          "id": "advanced-2026-12-27-s10",
-          "startMs": 59067,
-          "endMs": 65583,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s10.m4a"
-        },
-        {
-          "index": 10,
-          "text": "Adopting these comprehensive habits ensures your technology remains reliable, efficient, and secure for years ahead.",
-          "translationJa": "これらの包括的な習慣を取り入れることで、テクノロジーは今後何年にもわたって信頼でき、効率的で安全な状態を保てます。",
-          "id": "advanced-2026-12-27-s11",
-          "startMs": 65983,
-          "endMs": 72853,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced-s11.m4a"
-        }
-      ],
-      "vocabulary": [
-        {
-          "word": "Longevity",
-          "meaningJa": "長寿、寿命",
-          "exampleEn": "Focus on the longevity of the system.",
-          "exampleJa": "システムの寿命に焦点を当ててください。"
-        },
-        {
-          "word": "Degrade",
-          "meaningJa": "劣化させる",
-          "exampleEn": "Heat will degrade the performance.",
-          "exampleJa": "熱は性能を劣化させます。"
-        },
-        {
-          "word": "Robust",
-          "meaningJa": "強固な、頑丈な",
-          "exampleEn": "We need a robust security plan.",
-          "exampleJa": "私たちは強固なセキュリティ計画を必要としています。"
-        },
-        {
-          "word": "Vulnerable",
-          "meaningJa": "脆弱な",
-          "exampleEn": "The system is vulnerable to attacks.",
-          "exampleJa": "そのシステムは攻撃に対して脆弱です。"
-        },
-        {
-          "word": "Encryption",
-          "meaningJa": "暗号化",
-          "exampleEn": "Use encryption for your emails.",
-          "exampleJa": "メールには暗号化を使用してください。"
-        }
-      ],
-      "id": "advanced-2026-12-27",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-27/advanced.m4a",
-      "durationSeconds": 71
+      "id": "advanced-2026-12-28",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced.m4a",
+      "durationSeconds": 54
     }
   ],
-  "topicCategory": "science_technology"
+  "topicCategory": "health_wellness"
 }
