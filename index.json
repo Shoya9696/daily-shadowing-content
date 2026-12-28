@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-27T15:01:21Z",
-  "latestLessonDate": "2026-12-28",
+  "generatedAtUtc": "2026-12-28T15:01:37Z",
+  "latestLessonDate": "2026-12-29",
   "days": [
+    {
+      "lessonDate": "2026-12-29",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-29.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Starting Your Savings Journey",
+          "durationSeconds": 33,
+          "summaryJa": "貯金を始めるための基本的なステップと、小さな目標設定の重要性について。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Creating a Sustainable Savings Habit",
+          "durationSeconds": 56,
+          "summaryJa": "貯金を習慣化するための現実的なアプローチと、継続のコツについて。"
+        },
+        {
+          "level": "advanced",
+          "title": "Strategic Approaches to Financial Planning",
+          "durationSeconds": 61,
+          "summaryJa": "貯金の戦略的アプローチ、自動化の利点、および心理的なマイルストーン管理について。"
+        }
+      ],
+      "topicCategory": "business_money"
+    },
     {
       "lessonDate": "2026-12-28",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-28.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -782,32 +808,6 @@
         }
       ],
       "topicCategory": "health_wellness"
-    },
-    {
-      "lessonDate": "2026-11-28",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-28.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Getting Started with Smart Homes",
-          "durationSeconds": 29,
-          "summaryJa": "スマートホームの基本機能と、音声アシスタントを使った便利な生活について解説します。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Making Life Easier with Smart Tech",
-          "durationSeconds": 49,
-          "summaryJa": "スマートホーム技術を活用して、家事を効率化し生活を快適にする方法を紹介します。"
-        },
-        {
-          "level": "advanced",
-          "title": "The Evolution of Modern Smart Living",
-          "durationSeconds": 65,
-          "summaryJa": "スマートホーム環境を構築し、日常生活を最適化するための戦略的なアプローチについて考えます。"
-        }
-      ],
-      "topicCategory": "science_technology"
     }
   ]
 }

@@ -1,425 +1,425 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-27T15:01:21Z",
-  "lessonDate": "2026-12-28",
+  "generatedAtUtc": "2026-12-28T15:01:37Z",
+  "lessonDate": "2026-12-29",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Building a Daily Walking Habit",
+      "title": "Starting Your Savings Journey",
       "cefrLevel": "A2",
-      "summaryJa": "忙しい日常の中で、快適な靴を履いて短時間のウォーキングを習慣にする方法について。",
+      "summaryJa": "貯金を始めるための基本的なステップと、小さな目標設定の重要性について。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/daily-walking-habit"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/first-savings-goal"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Walking is a great way to stay healthy every day.",
-          "translationJa": "ウォーキングは毎日健康を維持するための素晴らしい方法です。",
-          "id": "beginner-2026-12-28-s01",
+          "text": "Many people find it difficult to start saving their hard earned money today.",
+          "translationJa": "多くの人は、今日稼いだお金を貯金し始めるのが難しいと感じています。",
+          "id": "beginner-2026-12-29-s01",
           "startMs": 0,
-          "endMs": 2591,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s01.m4a"
+          "endMs": 3928,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "You do not need to walk for many long hours.",
-          "translationJa": "長時間歩く必要はありません。",
-          "id": "beginner-2026-12-28-s02",
-          "startMs": 2991,
-          "endMs": 5271,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s02.m4a"
+          "text": "The secret is to set a small goal that you can easily reach.",
+          "translationJa": "秘訣は、簡単に達成できる小さな目標を設定することです。",
+          "id": "beginner-2026-12-29-s02",
+          "startMs": 4328,
+          "endMs": 7486,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Start by walking for just ten minutes after your lunch.",
-          "translationJa": "昼食後にたった10分間歩くことから始めましょう。",
-          "id": "beginner-2026-12-28-s03",
-          "startMs": 5671,
-          "endMs": 8680,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s03.m4a"
+          "text": "You should start by saving a very small amount every single week now.",
+          "translationJa": "まずは毎週、非常に少額から貯金を始めるべきです。",
+          "id": "beginner-2026-12-29-s03",
+          "startMs": 7886,
+          "endMs": 11663,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Please make sure to wear very comfortable walking shoes today.",
-          "translationJa": "今日はとても快適なウォーキングシューズを履くようにしてください。",
-          "id": "beginner-2026-12-28-s04",
-          "startMs": 9080,
-          "endMs": 12317,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s04.m4a"
+          "text": "It does not need to be a large amount of money for success.",
+          "translationJa": "成功のために大金である必要はありません。",
+          "id": "beginner-2026-12-29-s04",
+          "startMs": 12063,
+          "endMs": 15113,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Good shoes help you avoid pain in your tired feet.",
-          "translationJa": "良い靴は疲れた足の痛みを避けるのに役立ちます。",
-          "id": "beginner-2026-12-28-s05",
-          "startMs": 12717,
-          "endMs": 15310,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s05.m4a"
+          "text": "Put your extra coins into a jar at the end of every day.",
+          "translationJa": "毎日、一日の終わりに余った小銭を瓶に入れましょう。",
+          "id": "beginner-2026-12-29-s05",
+          "startMs": 15513,
+          "endMs": 18483,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Try to find a nice park near your quiet home.",
-          "translationJa": "静かな家の近くで素敵な公園を見つけてみてください。",
-          "id": "beginner-2026-12-28-s06",
-          "startMs": 15710,
-          "endMs": 18322,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s06.m4a"
+          "text": "Watching your money grow will give you a very good feeling indeed.",
+          "translationJa": "お金が増えていくのを見るのは、本当に良い気分にさせてくれます。",
+          "id": "beginner-2026-12-29-s06",
+          "startMs": 18883,
+          "endMs": 21939,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Fresh air will make you feel much better and happy.",
-          "translationJa": "新鮮な空気はあなたをずっと気分良く、幸せにしてくれます。",
-          "id": "beginner-2026-12-28-s07",
-          "startMs": 18722,
-          "endMs": 21289,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s07.m4a"
+          "text": "You can use a simple notebook to track your progress over the months.",
+          "translationJa": "数ヶ月間の進捗を記録するために、シンプルなノートを使うことができます。",
+          "id": "beginner-2026-12-29-s07",
+          "startMs": 22339,
+          "endMs": 25942,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "You can listen to your favorite music while you walk.",
-          "translationJa": "歩いている間にお気に入りの音楽を聴くことができます。",
-          "id": "beginner-2026-12-28-s08",
-          "startMs": 21689,
-          "endMs": 24375,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s08.m4a"
+          "text": "Small habits will lead to great financial success in the long run soon.",
+          "translationJa": "小さな習慣が、長い目で見れば大きな経済的成功につながります。",
+          "id": "beginner-2026-12-29-s08",
+          "startMs": 26342,
+          "endMs": 30036,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Small steps will lead to a very big healthy change.",
-          "translationJa": "小さな一歩が大きな健康の変化につながります。",
-          "id": "beginner-2026-12-28-s09",
-          "startMs": 24775,
-          "endMs": 27621,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner-s09.m4a"
+          "text": "You just need to stay consistent with your plan every single month now.",
+          "translationJa": "ただ、毎月計画を守り続けることが大切です。",
+          "id": "beginner-2026-12-29-s09",
+          "startMs": 30436,
+          "endMs": 34167,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "healthy",
-          "meaningJa": "健康的な",
-          "exampleEn": "Eating fruits is healthy.",
-          "exampleJa": "果物を食べることは健康的です。"
+          "word": "hard-earned",
+          "meaningJa": "苦労して稼いだ",
+          "exampleEn": "I want to save my hard-earned money.",
+          "exampleJa": "苦労して稼いだお金を貯金したいです。"
         },
         {
-          "word": "comfortable",
-          "meaningJa": "快適な",
-          "exampleEn": "These shoes are very comfortable.",
-          "exampleJa": "この靴はとても快適です。"
+          "word": "goal",
+          "meaningJa": "目標",
+          "exampleEn": "Set a realistic goal for yourself.",
+          "exampleJa": "自分自身に現実的な目標を設定してください。"
         },
         {
-          "word": "avoid",
-          "meaningJa": "避ける",
-          "exampleEn": "I try to avoid bad habits.",
-          "exampleJa": "私は悪い習慣を避けるようにしています。"
+          "word": "amount",
+          "meaningJa": "金額",
+          "exampleEn": "The amount is small but helpful.",
+          "exampleJa": "金額は小さいですが役に立ちます。"
         },
         {
-          "word": "favorite",
-          "meaningJa": "お気に入りの",
-          "exampleEn": "What is your favorite food?",
-          "exampleJa": "あなたのお気に入りの食べ物は何ですか？"
+          "word": "consistent",
+          "meaningJa": "一貫した、継続的な",
+          "exampleEn": "Be consistent with your daily habits.",
+          "exampleJa": "毎日の習慣を継続してください。"
         },
         {
-          "word": "change",
-          "meaningJa": "変化",
-          "exampleEn": "It is a big change for me.",
-          "exampleJa": "それは私にとって大きな変化です。"
+          "word": "progress",
+          "meaningJa": "進歩、経過",
+          "exampleEn": "Check your progress every week.",
+          "exampleJa": "毎週進捗を確認してください。"
         }
       ],
-      "id": "beginner-2026-12-28",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/beginner.m4a",
-      "durationSeconds": 26
+      "id": "beginner-2026-12-29",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner.m4a",
+      "durationSeconds": 33
     },
     {
       "levelGroup": "intermediate",
-      "title": "Building a Daily Walking Habit",
+      "title": "Creating a Sustainable Savings Habit",
       "cefrLevel": "B1",
-      "summaryJa": "忙しい毎日の中で、ウォーキングを習慣化するための具体的なヒントと継続のコツ。",
+      "summaryJa": "貯金を習慣化するための現実的なアプローチと、継続のコツについて。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/daily-walking-habit"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/first-savings-goal"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Many people struggle to find time for exercise during their busy work weeks.",
-          "translationJa": "多くの人が忙しい仕事の週に運動の時間を見つけるのに苦労しています。",
-          "id": "intermediate-2026-12-28-s01",
+          "text": "Building a consistent savings habit is essential for achieving your long term financial freedom goals.",
+          "translationJa": "一貫した貯金の習慣を築くことは、長期的な経済的自由という目標を達成するために不可欠です。",
+          "id": "intermediate-2026-12-29-s01",
           "startMs": 0,
-          "endMs": 4288,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s01.m4a"
+          "endMs": 5252,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "However, walking is an excellent way to improve your physical and mental well-being.",
-          "translationJa": "しかし、ウォーキングは身体的および精神的な幸福を向上させる優れた方法です。",
-          "id": "intermediate-2026-12-28-s02",
-          "startMs": 4688,
-          "endMs": 9050,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s02.m4a"
+          "text": "Instead of focusing on large numbers, you should begin with a very manageable monthly target.",
+          "translationJa": "大きな数字に注目するのではなく、非常に管理しやすい月ごとの目標から始めるべきです。",
+          "id": "intermediate-2026-12-29-s02",
+          "startMs": 5652,
+          "endMs": 10815,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "You do not need a gym membership to start living a more active life.",
-          "translationJa": "より活動的な生活を送るためにジムの会員になる必要はありません。",
-          "id": "intermediate-2026-12-28-s03",
-          "startMs": 9450,
-          "endMs": 12960,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s03.m4a"
+          "text": "Many people fail because they try to save too much money at the very beginning.",
+          "translationJa": "多くの人は、最初からあまりにも多くのお金を貯めようとして失敗してしまいます。",
+          "id": "intermediate-2026-12-29-s03",
+          "startMs": 11215,
+          "endMs": 15271,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "The most important step is simply getting outside and moving your body consistently.",
-          "translationJa": "最も重要なステップは、単純に外に出て一貫して体を動かすことです。",
-          "id": "intermediate-2026-12-28-s04",
-          "startMs": 13360,
-          "endMs": 17691,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s04.m4a"
+          "text": "You should automate your savings so the money moves to your account without any effort.",
+          "translationJa": "努力なしでお金が口座に移動するように、貯金を自動化すべきです。",
+          "id": "intermediate-2026-12-29-s04",
+          "startMs": 15671,
+          "endMs": 19762,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Investing in a pair of high-quality, supportive walking shoes makes a huge difference.",
-          "translationJa": "質の高いサポート力のあるウォーキングシューズに投資することは大きな違いを生みます。",
-          "id": "intermediate-2026-12-28-s05",
-          "startMs": 18091,
-          "endMs": 22906,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s05.m4a"
+          "text": "Reviewing your spending patterns helps you identify where you can cut back on unnecessary costs.",
+          "translationJa": "支出パターンを見直すことは、どこで不必要なコストを削減できるかを特定する助けになります。",
+          "id": "intermediate-2026-12-29-s05",
+          "startMs": 20162,
+          "endMs": 25591,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Proper footwear prevents common foot pain and keeps you motivated to walk longer.",
-          "translationJa": "適切な靴は一般的な足の痛みを防ぎ、より長く歩くモチベーションを保ちます。",
-          "id": "intermediate-2026-12-28-s06",
-          "startMs": 23306,
-          "endMs": 27553,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s06.m4a"
+          "text": "Even small reductions in your daily expenses can add up to a significant amount over time.",
+          "translationJa": "日々の支出を少し減らすだけでも、時間が経てばかなりの金額になります。",
+          "id": "intermediate-2026-12-29-s06",
+          "startMs": 25991,
+          "endMs": 31096,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Try to incorporate short walks into your daily routine by parking further away.",
-          "translationJa": "少し遠くに駐車することで、日常のルーチンに短い散歩を取り入れてみてください。",
-          "id": "intermediate-2026-12-28-s07",
-          "startMs": 27953,
-          "endMs": 32249,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s07.m4a"
+          "text": "It is important to reward yourself occasionally when you reach a specific financial milestone today.",
+          "translationJa": "特定の経済的な節目に達したときには、時折自分にご褒美を与えることが重要です。",
+          "id": "intermediate-2026-12-29-s07",
+          "startMs": 31496,
+          "endMs": 36845,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Taking the stairs instead of the elevator is another simple way to increase steps.",
-          "translationJa": "エレベーターの代わりに階段を使うことも、歩数を増やす簡単な方法です。",
-          "id": "intermediate-2026-12-28-s08",
-          "startMs": 32649,
-          "endMs": 37003,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s08.m4a"
+          "text": "This positive reinforcement makes it easier to stay motivated during the long saving process ahead.",
+          "translationJa": "この肯定的な強化は、これからの長い貯金プロセスにおいてモチベーションを保つのを容易にします。",
+          "id": "intermediate-2026-12-29-s08",
+          "startMs": 37245,
+          "endMs": 42677,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Consistency is much more effective than doing a very intense workout once a month.",
-          "translationJa": "月に一度激しい運動をするよりも、継続することの方がはるかに効果的です。",
-          "id": "intermediate-2026-12-28-s09",
-          "startMs": 37403,
-          "endMs": 41896,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s09.m4a"
+          "text": "Remember that saving is a marathon and not a sprint for your future financial health.",
+          "translationJa": "貯金は将来の経済的健康のためのマラソンであり、短距離走ではないことを覚えておいてください。",
+          "id": "intermediate-2026-12-29-s09",
+          "startMs": 43077,
+          "endMs": 47357,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Listen to a podcast or your favorite music to make your walk more enjoyable.",
-          "translationJa": "ポッドキャストやお気に入りの音楽を聴いて、散歩をより楽しいものにしましょう。",
-          "id": "intermediate-2026-12-28-s10",
-          "startMs": 42296,
-          "endMs": 46317,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s10.m4a"
+          "text": "By planning carefully, you will eventually gain control over your personal finances and your life.",
+          "translationJa": "慎重に計画することで、最終的には個人の財政と人生をコントロールできるようになります。",
+          "id": "intermediate-2026-12-29-s10",
+          "startMs": 47757,
+          "endMs": 53148,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Small daily habits eventually lead to significant improvements in your overall fitness level.",
-          "translationJa": "小さな毎日の習慣が、最終的に全体的なフィットネスレベルの大きな向上につながります。",
-          "id": "intermediate-2026-12-28-s11",
-          "startMs": 46717,
-          "endMs": 51769,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate-s11.m4a"
+          "text": "Start your journey today and enjoy the peace of mind that comes with financial security.",
+          "translationJa": "今日から始めて、経済的な安定がもたらす心の平穏を楽しんでください。",
+          "id": "intermediate-2026-12-29-s11",
+          "startMs": 53548,
+          "endMs": 58125,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
-        {
-          "word": "struggle",
-          "meaningJa": "苦労する",
-          "exampleEn": "I struggle to wake up early.",
-          "exampleJa": "早起きするのに苦労しています。"
-        },
-        {
-          "word": "well-being",
-          "meaningJa": "幸福、健康",
-          "exampleEn": "Exercise is good for your well-being.",
-          "exampleJa": "運動は健康に良いです。"
-        },
-        {
-          "word": "consistently",
-          "meaningJa": "一貫して、継続的に",
-          "exampleEn": "She works consistently every day.",
-          "exampleJa": "彼女は毎日継続して働いています。"
-        },
-        {
-          "word": "incorporate",
-          "meaningJa": "取り入れる",
-          "exampleEn": "Incorporate more vegetables into your diet.",
-          "exampleJa": "食事にもっと野菜を取り入れましょう。"
-        },
-        {
-          "word": "significant",
-          "meaningJa": "重要な、かなりの",
-          "exampleEn": "There is a significant difference.",
-          "exampleJa": "かなりの違いがあります。"
-        }
-      ],
-      "id": "intermediate-2026-12-28",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/intermediate.m4a",
-      "durationSeconds": 50
-    },
-    {
-      "levelGroup": "advanced",
-      "title": "Building a Daily Walking Habit",
-      "cefrLevel": "B2",
-      "summaryJa": "健康維持のためのウォーキング習慣の構築と、持続可能なライフスタイルへの統合について。",
-      "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/daily-walking-habit"
-      ],
-      "sentences": [
-        {
-          "index": 0,
-          "text": "Establishing a daily walking habit is one of the most accessible forms of exercise.",
-          "translationJa": "毎日のウォーキング習慣を確立することは、最も手軽な運動形式の一つです。",
-          "id": "advanced-2026-12-28-s01",
-          "startMs": 0,
-          "endMs": 4734,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s01.m4a"
-        },
-        {
-          "index": 1,
-          "text": "It offers profound benefits for cardiovascular health and helps reduce stress from daily work.",
-          "translationJa": "それは心臓血管の健康に大きな利益をもたらし、日々の仕事のストレスを軽減する助けとなります。",
-          "id": "advanced-2026-12-28-s02",
-          "startMs": 5134,
-          "endMs": 10286,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s02.m4a"
-        },
-        {
-          "index": 2,
-          "text": "Many professionals struggle to balance sedentary desk jobs with their need for physical activity.",
-          "translationJa": "多くの専門職は、座りっぱなしのデスクワークと身体活動の必要性のバランスに苦労しています。",
-          "id": "advanced-2026-12-28-s03",
-          "startMs": 10686,
-          "endMs": 15880,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s03.m4a"
-        },
-        {
-          "index": 3,
-          "text": "The key is to integrate movement into existing routines rather than treating it as chores.",
-          "translationJa": "重要なのは、運動を雑用として扱うのではなく、既存のルーチンに統合することです。",
-          "id": "advanced-2026-12-28-s04",
-          "startMs": 16280,
-          "endMs": 20901,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s04.m4a"
-        },
-        {
-          "index": 4,
-          "text": "Choosing the right footwear is essential to prevent injury and maintain long-term comfort levels.",
-          "translationJa": "怪我を防ぎ、長期的な快適さを維持するためには、適切な靴を選ぶことが不可欠です。",
-          "id": "advanced-2026-12-28-s05",
-          "startMs": 21301,
-          "endMs": 26233,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s05.m4a"
-        },
-        {
-          "index": 5,
-          "text": "Quality shoes provide the necessary support to keep your joints healthy during long walks.",
-          "translationJa": "質の高い靴は、長い散歩の間、関節を健康に保つために必要なサポートを提供します。",
-          "id": "advanced-2026-12-28-s06",
-          "startMs": 26633,
-          "endMs": 31425,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s06.m4a"
-        },
-        {
-          "index": 6,
-          "text": "Consider walking during your lunch break or commuting to create natural pockets of time.",
-          "translationJa": "昼休みや通勤中に歩くことを検討し、自然な隙間時間を作り出しましょう。",
-          "id": "advanced-2026-12-28-s07",
-          "startMs": 31825,
-          "endMs": 36445,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s07.m4a"
-        },
-        {
-          "index": 7,
-          "text": "Using a pedometer or a smartphone app can help you track your daily progress effectively.",
-          "translationJa": "歩数計やスマートフォンアプリを使うと、毎日の進歩を効果的に追跡できます。",
-          "id": "advanced-2026-12-28-s08",
-          "startMs": 36845,
-          "endMs": 41574,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s08.m4a"
-        },
-        {
-          "index": 8,
-          "text": "Setting small, achievable goals keeps your motivation high throughout the busy working week.",
-          "translationJa": "小さく達成可能な目標を設定することで、忙しい一週間を通してモチベーションを高く保てます。",
-          "id": "advanced-2026-12-28-s09",
-          "startMs": 41974,
-          "endMs": 46899,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s09.m4a"
-        },
-        {
-          "index": 9,
-          "text": "Do not be discouraged if you occasionally miss a day due to your schedule.",
-          "translationJa": "スケジュールが理由でたまに一日休んでしまっても、落ち込まないでください。",
-          "id": "advanced-2026-12-28-s10",
-          "startMs": 47299,
-          "endMs": 50936,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s10.m4a"
-        },
-        {
-          "index": 10,
-          "text": "Focus on the long-term journey toward better health rather than immediate, perfect results today.",
-          "translationJa": "今日の完璧な結果よりも、より良い健康に向かう長期的な過程に焦点を合わせましょう。",
-          "id": "advanced-2026-12-28-s11",
-          "startMs": 51336,
-          "endMs": 56434,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced-s11.m4a"
-        }
-      ],
-      "vocabulary": [
-        {
-          "word": "accessible",
-          "meaningJa": "利用しやすい",
-          "exampleEn": "This park is very accessible.",
-          "exampleJa": "この公園はとても利用しやすいです。"
-        },
-        {
-          "word": "profound",
-          "meaningJa": "深い、重大な",
-          "exampleEn": "It had a profound impact.",
-          "exampleJa": "それは重大な影響を与えました。"
-        },
-        {
-          "word": "sedentary",
-          "meaningJa": "座りっぱなしの",
-          "exampleEn": "He leads a sedentary lifestyle.",
-          "exampleJa": "彼は座りっぱなしの生活を送っています。"
-        },
         {
           "word": "essential",
           "meaningJa": "不可欠な",
-          "exampleEn": "Water is essential for life.",
-          "exampleJa": "水は生命に不可欠です。"
+          "exampleEn": "Savings are essential for the future.",
+          "exampleJa": "貯金は将来のために不可欠です。"
         },
         {
-          "word": "discouraged",
-          "meaningJa": "落胆した",
-          "exampleEn": "Do not feel discouraged by failure.",
-          "exampleJa": "失敗しても落胆しないでください。"
+          "word": "manageable",
+          "meaningJa": "管理可能な",
+          "exampleEn": "Keep your budget manageable.",
+          "exampleJa": "予算を管理可能な状態に保ってください。"
+        },
+        {
+          "word": "automate",
+          "meaningJa": "自動化する",
+          "exampleEn": "I automate my monthly savings transfers.",
+          "exampleJa": "毎月の貯金振替を自動化しています。"
+        },
+        {
+          "word": "milestone",
+          "meaningJa": "節目",
+          "exampleEn": "Reaching a savings milestone feels great.",
+          "exampleJa": "貯金の節目に達すると素晴らしい気分です。"
+        },
+        {
+          "word": "reinforcement",
+          "meaningJa": "強化",
+          "exampleEn": "Positive reinforcement helps build habits.",
+          "exampleJa": "肯定的な強化は習慣を作る助けになります。"
         }
       ],
-      "id": "advanced-2026-12-28",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-28/advanced.m4a",
-      "durationSeconds": 54
+      "id": "intermediate-2026-12-29",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate.m4a",
+      "durationSeconds": 56
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Strategic Approaches to Financial Planning",
+      "cefrLevel": "B2",
+      "summaryJa": "貯金の戦略的アプローチ、自動化の利点、および心理的なマイルストーン管理について。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/first-savings-goal"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Establishing a robust savings plan requires a shift in both your mindset and your habits.",
+          "translationJa": "堅実な貯金計画を立てるには、考え方と習慣の両方を変える必要があります。",
+          "id": "advanced-2026-12-29-s01",
+          "startMs": 0,
+          "endMs": 4896,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Rather than relying on willpower, you must design systems that facilitate automatic savings every month.",
+          "translationJa": "意志力に頼るのではなく、毎月の自動貯金を促進するシステムを設計しなければなりません。",
+          "id": "advanced-2026-12-29-s02",
+          "startMs": 5296,
+          "endMs": 11201,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Begin by analyzing your current cash flow to determine a realistic and sustainable contribution amount.",
+          "translationJa": "現在のキャッシュフローを分析し、現実的で持続可能な拠出額を決定することから始めましょう。",
+          "id": "advanced-2026-12-29-s03",
+          "startMs": 11601,
+          "endMs": 17236,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Many financial experts emphasize that consistency is far more important than the initial total amount.",
+          "translationJa": "多くの金融専門家は、最初の合計金額よりも一貫性がはるかに重要であると強調しています。",
+          "id": "advanced-2026-12-29-s04",
+          "startMs": 17636,
+          "endMs": 23318,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "It is wise to separate your savings from your daily spending account to prevent accidental usage.",
+          "translationJa": "誤って使ってしまうのを防ぐため、貯金は日々の支出用口座と分けるのが賢明です。",
+          "id": "advanced-2026-12-29-s05",
+          "startMs": 23718,
+          "endMs": 28684,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Periodic reviews of your financial progress allow you to adjust your strategy based on changing needs.",
+          "translationJa": "定期的に財務状況を見直すことで、変化するニーズに合わせて戦略を調整できます。",
+          "id": "advanced-2026-12-29-s06",
+          "startMs": 29084,
+          "endMs": 34666,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Setting incremental goals provides a sense of accomplishment that sustains your commitment over the years.",
+          "translationJa": "段階的な目標を設定することで、長年にわたってコミットメントを維持できる達成感が得られます。",
+          "id": "advanced-2026-12-29-s07",
+          "startMs": 35066,
+          "endMs": 40375,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "You should treat your savings as a non-negotiable expense that must be paid every month.",
+          "translationJa": "貯金を毎月支払わなければならない譲れない経費として扱うべきです。",
+          "id": "advanced-2026-12-29-s08",
+          "startMs": 40775,
+          "endMs": 45249,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "As your income grows, consider increasing your savings rate to accelerate your progress toward financial independence.",
+          "translationJa": "収入が増えるにつれて、経済的自立に向けた進歩を加速させるために貯蓄率を上げることを検討してください。",
+          "id": "advanced-2026-12-29-s09",
+          "startMs": 45649,
+          "endMs": 52101,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Patience is a virtue when you are building wealth through disciplined and repetitive saving activities.",
+          "translationJa": "規律ある反復的な貯金活動を通じて富を築くとき、忍耐は美徳となります。",
+          "id": "advanced-2026-12-29-s10",
+          "startMs": 52501,
+          "endMs": 57316,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Ultimately, the habits you develop today will determine your long term financial stability and success.",
+          "translationJa": "結局のところ、今日身につける習慣が長期的な経済的安定と成功を決定づけるのです。",
+          "id": "advanced-2026-12-29-s11",
+          "startMs": 57716,
+          "endMs": 63283,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "robust",
+          "meaningJa": "堅実な、強固な",
+          "exampleEn": "We need a robust savings plan.",
+          "exampleJa": "私たちは堅実な貯金計画が必要です。"
+        },
+        {
+          "word": "facilitate",
+          "meaningJa": "促進する",
+          "exampleEn": "The system facilitates automatic transfers.",
+          "exampleJa": "そのシステムは自動振替を促進します。"
+        },
+        {
+          "word": "incremental",
+          "meaningJa": "段階的な",
+          "exampleEn": "Make incremental progress every day.",
+          "exampleJa": "毎日段階的に進歩してください。"
+        },
+        {
+          "word": "non-negotiable",
+          "meaningJa": "譲れない",
+          "exampleEn": "Saving is a non-negotiable priority.",
+          "exampleJa": "貯金は譲れない優先事項です。"
+        },
+        {
+          "word": "virtue",
+          "meaningJa": "美徳",
+          "exampleEn": "Patience is a great virtue in finance.",
+          "exampleJa": "忍耐は金融において大きな美徳です。"
+        }
+      ],
+      "id": "advanced-2026-12-29",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced.m4a",
+      "durationSeconds": 61
     }
   ],
-  "topicCategory": "health_wellness"
+  "topicCategory": "business_money"
 }
