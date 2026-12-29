@@ -1,425 +1,434 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-28T15:01:37Z",
-  "lessonDate": "2026-12-29",
+  "generatedAtUtc": "2026-12-29T15:01:41Z",
+  "lessonDate": "2026-12-30",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Starting Your Savings Journey",
+      "title": "Helping Our Neighborhood",
       "cefrLevel": "A2",
-      "summaryJa": "貯金を始めるための基本的なステップと、小さな目標設定の重要性について。",
+      "summaryJa": "地域の清掃活動に参加することの良さと、コミュニティへの貢献について。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/first-savings-goal"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/community-cleanup"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Many people find it difficult to start saving their hard earned money today.",
-          "translationJa": "多くの人は、今日稼いだお金を貯金し始めるのが難しいと感じています。",
-          "id": "beginner-2026-12-29-s01",
+          "text": "I decided to join a local cleanup event this weekend.",
+          "translationJa": "今週末、地元の清掃イベントに参加することにしました。",
+          "id": "beginner-2026-12-30-s01",
           "startMs": 0,
-          "endMs": 3928,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s01.m4a"
+          "endMs": 3142,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "The secret is to set a small goal that you can easily reach.",
-          "translationJa": "秘訣は、簡単に達成できる小さな目標を設定することです。",
-          "id": "beginner-2026-12-29-s02",
-          "startMs": 4328,
-          "endMs": 7486,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s02.m4a"
+          "text": "Many people in our neighborhood want to keep streets clean.",
+          "translationJa": "近所の多くの人々が通りをきれいに保ちたいと思っています。",
+          "id": "beginner-2026-12-30-s02",
+          "startMs": 3542,
+          "endMs": 6472,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "You should start by saving a very small amount every single week now.",
-          "translationJa": "まずは毎週、非常に少額から貯金を始めるべきです。",
-          "id": "beginner-2026-12-29-s03",
-          "startMs": 7886,
-          "endMs": 11663,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s03.m4a"
+          "text": "We meet at the park gate at nine in morning.",
+          "translationJa": "私たちは朝の9時に公園の入り口で集まります。",
+          "id": "beginner-2026-12-30-s03",
+          "startMs": 6872,
+          "endMs": 8941,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "It does not need to be a large amount of money for success.",
-          "translationJa": "成功のために大金である必要はありません。",
-          "id": "beginner-2026-12-29-s04",
-          "startMs": 12063,
-          "endMs": 15113,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s04.m4a"
+          "text": "It feels good to help our community in small ways.",
+          "translationJa": "小さな方法で地域社会を助けることは気分が良いです。",
+          "id": "beginner-2026-12-30-s04",
+          "startMs": 9341,
+          "endMs": 12136,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Put your extra coins into a jar at the end of every day.",
-          "translationJa": "毎日、一日の終わりに余った小銭を瓶に入れましょう。",
-          "id": "beginner-2026-12-29-s05",
-          "startMs": 15513,
-          "endMs": 18483,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s05.m4a"
+          "text": "Everyone brings their own gloves and a large trash bag.",
+          "translationJa": "みんなが自分の手袋と大きなゴミ袋を持ってきます。",
+          "id": "beginner-2026-12-30-s05",
+          "startMs": 12536,
+          "endMs": 15296,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Watching your money grow will give you a very good feeling indeed.",
-          "translationJa": "お金が増えていくのを見るのは、本当に良い気分にさせてくれます。",
-          "id": "beginner-2026-12-29-s06",
-          "startMs": 18883,
-          "endMs": 21939,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s06.m4a"
+          "text": "We walk around the streets to pick up scattered litter.",
+          "translationJa": "私たちは散らばったゴミを拾うために通りを歩き回ります。",
+          "id": "beginner-2026-12-30-s06",
+          "startMs": 15696,
+          "endMs": 18287,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "You can use a simple notebook to track your progress over the months.",
-          "translationJa": "数ヶ月間の進捗を記録するために、シンプルなノートを使うことができます。",
-          "id": "beginner-2026-12-29-s07",
-          "startMs": 22339,
-          "endMs": 25942,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s07.m4a"
+          "text": "Working together makes the hard work feel much easier now.",
+          "translationJa": "一緒に働くことで、大変な作業が今はずっと楽に感じられます。",
+          "id": "beginner-2026-12-30-s07",
+          "startMs": 18687,
+          "endMs": 21870,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Small habits will lead to great financial success in the long run soon.",
-          "translationJa": "小さな習慣が、長い目で見れば大きな経済的成功につながります。",
-          "id": "beginner-2026-12-29-s08",
-          "startMs": 26342,
-          "endMs": 30036,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s08.m4a"
+          "text": "We can chat with our neighbors while we clean up.",
+          "translationJa": "掃除をしながら近所の人たちとおしゃべりできます。",
+          "id": "beginner-2026-12-30-s08",
+          "startMs": 22270,
+          "endMs": 24560,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "You just need to stay consistent with your plan every single month now.",
-          "translationJa": "ただ、毎月計画を守り続けることが大切です。",
-          "id": "beginner-2026-12-29-s09",
-          "startMs": 30436,
-          "endMs": 34167,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner-s09.m4a"
+          "text": "I am happy to see our town look so beautiful.",
+          "translationJa": "町がとても美しく見えるのを見て私は幸せです。",
+          "id": "beginner-2026-12-30-s09",
+          "startMs": 24960,
+          "endMs": 27452,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "I hope more people join us for the next time.",
+          "translationJa": "次回はもっと多くの人が参加してくれることを願っています。",
+          "id": "beginner-2026-12-30-s10",
+          "startMs": 27852,
+          "endMs": 30414,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s10.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "hard-earned",
-          "meaningJa": "苦労して稼いだ",
-          "exampleEn": "I want to save my hard-earned money.",
-          "exampleJa": "苦労して稼いだお金を貯金したいです。"
+          "word": "neighborhood",
+          "meaningJa": "近所",
+          "exampleEn": "I like my neighborhood.",
+          "exampleJa": "私は自分の近所が好きです。"
         },
         {
-          "word": "goal",
-          "meaningJa": "目標",
-          "exampleEn": "Set a realistic goal for yourself.",
-          "exampleJa": "自分自身に現実的な目標を設定してください。"
+          "word": "cleanup",
+          "meaningJa": "清掃",
+          "exampleEn": "We had a park cleanup.",
+          "exampleJa": "公園の清掃を行いました。"
         },
         {
-          "word": "amount",
-          "meaningJa": "金額",
-          "exampleEn": "The amount is small but helpful.",
-          "exampleJa": "金額は小さいですが役に立ちます。"
+          "word": "scattered",
+          "meaningJa": "散らばった",
+          "exampleEn": "Leaves were scattered everywhere.",
+          "exampleJa": "葉っぱがあちこちに散らばっていました。"
         },
         {
-          "word": "consistent",
-          "meaningJa": "一貫した、継続的な",
-          "exampleEn": "Be consistent with your daily habits.",
-          "exampleJa": "毎日の習慣を継続してください。"
+          "word": "litter",
+          "meaningJa": "ゴミ",
+          "exampleEn": "Please do not drop litter.",
+          "exampleJa": "ゴミを捨てないでください。"
         },
         {
-          "word": "progress",
-          "meaningJa": "進歩、経過",
-          "exampleEn": "Check your progress every week.",
-          "exampleJa": "毎週進捗を確認してください。"
+          "word": "community",
+          "meaningJa": "地域社会",
+          "exampleEn": "This is a great community.",
+          "exampleJa": "ここは素晴らしい地域社会です。"
         }
       ],
-      "id": "beginner-2026-12-29",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/beginner.m4a",
-      "durationSeconds": 33
+      "id": "beginner-2026-12-30",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner.m4a",
+      "durationSeconds": 29
     },
     {
       "levelGroup": "intermediate",
-      "title": "Creating a Sustainable Savings Habit",
+      "title": "Making a Difference Together",
       "cefrLevel": "B1",
-      "summaryJa": "貯金を習慣化するための現実的なアプローチと、継続のコツについて。",
+      "summaryJa": "地域の清掃活動を通じて、協力することの意義やコミュニティのつながりを学ぶ。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/first-savings-goal"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/community-cleanup"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Building a consistent savings habit is essential for achieving your long term financial freedom goals.",
-          "translationJa": "一貫した貯金の習慣を築くことは、長期的な経済的自由という目標を達成するために不可欠です。",
-          "id": "intermediate-2026-12-29-s01",
+          "text": "Participating in a community cleanup is a wonderful way to connect with your local area.",
+          "translationJa": "地域の清掃活動に参加することは、地元とつながる素晴らしい方法です。",
+          "id": "intermediate-2026-12-30-s01",
           "startMs": 0,
-          "endMs": 5252,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s01.m4a"
+          "endMs": 4818,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Instead of focusing on large numbers, you should begin with a very manageable monthly target.",
-          "translationJa": "大きな数字に注目するのではなく、非常に管理しやすい月ごとの目標から始めるべきです。",
-          "id": "intermediate-2026-12-29-s02",
-          "startMs": 5652,
-          "endMs": 10815,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s02.m4a"
+          "text": "It allows you to meet many people who live in the same neighborhood as you.",
+          "translationJa": "それによって、あなたと同じ近所に住む多くの人々と出会うことができます。",
+          "id": "intermediate-2026-12-30-s02",
+          "startMs": 5218,
+          "endMs": 8594,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Many people fail because they try to save too much money at the very beginning.",
-          "translationJa": "多くの人は、最初からあまりにも多くのお金を貯めようとして失敗してしまいます。",
-          "id": "intermediate-2026-12-29-s03",
-          "startMs": 11215,
-          "endMs": 15271,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s03.m4a"
+          "text": "We usually start our activity by gathering supplies like gloves and bags at the park.",
+          "translationJa": "私たちは通常、手袋や袋などの備品を公園で集めることから活動を始めます。",
+          "id": "intermediate-2026-12-30-s03",
+          "startMs": 8994,
+          "endMs": 13559,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "You should automate your savings so the money moves to your account without any effort.",
-          "translationJa": "努力なしでお金が口座に移動するように、貯金を自動化すべきです。",
-          "id": "intermediate-2026-12-29-s04",
-          "startMs": 15671,
-          "endMs": 19762,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s04.m4a"
+          "text": "Working side by side creates a strong sense of unity among all the volunteers there.",
+          "translationJa": "並んで働くことで、そこにいるすべてのボランティアの間に強い団結力が生まれます。",
+          "id": "intermediate-2026-12-30-s04",
+          "startMs": 13959,
+          "endMs": 18431,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Reviewing your spending patterns helps you identify where you can cut back on unnecessary costs.",
-          "translationJa": "支出パターンを見直すことは、どこで不必要なコストを削減できるかを特定する助けになります。",
-          "id": "intermediate-2026-12-29-s05",
-          "startMs": 20162,
-          "endMs": 25591,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s05.m4a"
+          "text": "You will notice that the streets look much cleaner after just a few short hours.",
+          "translationJa": "たった数時間後には、通りがずっときれいになっていることに気づくでしょう。",
+          "id": "intermediate-2026-12-30-s05",
+          "startMs": 18831,
+          "endMs": 22887,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Even small reductions in your daily expenses can add up to a significant amount over time.",
-          "translationJa": "日々の支出を少し減らすだけでも、時間が経てばかなりの金額になります。",
-          "id": "intermediate-2026-12-29-s06",
-          "startMs": 25991,
-          "endMs": 31096,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s06.m4a"
+          "text": "This simple act helps protect the environment while making our town a nicer place.",
+          "translationJa": "この単純な行動は、私たちの町をより素敵な場所にしながら環境を守る助けになります。",
+          "id": "intermediate-2026-12-30-s06",
+          "startMs": 23287,
+          "endMs": 27836,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "It is important to reward yourself occasionally when you reach a specific financial milestone today.",
-          "translationJa": "特定の経済的な節目に達したときには、時折自分にご褒美を与えることが重要です。",
-          "id": "intermediate-2026-12-29-s07",
-          "startMs": 31496,
-          "endMs": 36845,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s07.m4a"
+          "text": "It is also a great chance to teach children about taking responsibility for our surroundings.",
+          "translationJa": "これはまた、子供たちに私たちの周囲に対する責任を持つことを教える良い機会でもあります。",
+          "id": "intermediate-2026-12-30-s07",
+          "startMs": 28236,
+          "endMs": 33214,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "This positive reinforcement makes it easier to stay motivated during the long saving process ahead.",
-          "translationJa": "この肯定的な強化は、これからの長い貯金プロセスにおいてモチベーションを保つのを容易にします。",
-          "id": "intermediate-2026-12-29-s08",
-          "startMs": 37245,
-          "endMs": 42677,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s08.m4a"
+          "text": "Many volunteers find that they make new friends during these productive morning weekend sessions.",
+          "translationJa": "多くのボランティアは、こうした生産的な週末の朝のセッション中に新しい友達ができることに気づきます。",
+          "id": "intermediate-2026-12-30-s08",
+          "startMs": 33614,
+          "endMs": 38494,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Remember that saving is a marathon and not a sprint for your future financial health.",
-          "translationJa": "貯金は将来の経済的健康のためのマラソンであり、短距離走ではないことを覚えておいてください。",
-          "id": "intermediate-2026-12-29-s09",
-          "startMs": 43077,
-          "endMs": 47357,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s09.m4a"
+          "text": "There is a unique joy in seeing the positive impact of your own hard work.",
+          "translationJa": "自分の努力がもたらす前向きな影響を見ることに、独特の喜びがあります。",
+          "id": "intermediate-2026-12-30-s09",
+          "startMs": 38894,
+          "endMs": 42573,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "By planning carefully, you will eventually gain control over your personal finances and your life.",
-          "translationJa": "慎重に計画することで、最終的には個人の財政と人生をコントロールできるようになります。",
-          "id": "intermediate-2026-12-29-s10",
-          "startMs": 47757,
-          "endMs": 53148,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s10.m4a"
+          "text": "I really recommend that everyone tries volunteering at least once during the next year.",
+          "translationJa": "来年中には少なくとも一度はボランティアを試してみることを皆さんに強くお勧めします。",
+          "id": "intermediate-2026-12-30-s10",
+          "startMs": 42973,
+          "endMs": 47427,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Start your journey today and enjoy the peace of mind that comes with financial security.",
-          "translationJa": "今日から始めて、経済的な安定がもたらす心の平穏を楽しんでください。",
-          "id": "intermediate-2026-12-29-s11",
-          "startMs": 53548,
-          "endMs": 58125,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate-s11.m4a"
+          "text": "Let us work together to keep our shared spaces clean and beautiful for everyone else.",
+          "translationJa": "みんなのために、共有スペースを清潔で美しく保つために協力しましょう。",
+          "id": "intermediate-2026-12-30-s11",
+          "startMs": 47827,
+          "endMs": 52313,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "essential",
-          "meaningJa": "不可欠な",
-          "exampleEn": "Savings are essential for the future.",
-          "exampleJa": "貯金は将来のために不可欠です。"
+          "word": "participating",
+          "meaningJa": "参加すること",
+          "exampleEn": "Participating is fun.",
+          "exampleJa": "参加することは楽しいです。"
         },
         {
-          "word": "manageable",
-          "meaningJa": "管理可能な",
-          "exampleEn": "Keep your budget manageable.",
-          "exampleJa": "予算を管理可能な状態に保ってください。"
+          "word": "supplies",
+          "meaningJa": "備品",
+          "exampleEn": "We need more supplies.",
+          "exampleJa": "もっと備品が必要です。"
         },
         {
-          "word": "automate",
-          "meaningJa": "自動化する",
-          "exampleEn": "I automate my monthly savings transfers.",
-          "exampleJa": "毎月の貯金振替を自動化しています。"
+          "word": "unity",
+          "meaningJa": "団結",
+          "exampleEn": "The team has great unity.",
+          "exampleJa": "チームには素晴らしい団結力があります。"
         },
         {
-          "word": "milestone",
-          "meaningJa": "節目",
-          "exampleEn": "Reaching a savings milestone feels great.",
-          "exampleJa": "貯金の節目に達すると素晴らしい気分です。"
+          "word": "responsibility",
+          "meaningJa": "責任",
+          "exampleEn": "Take responsibility for it.",
+          "exampleJa": "それに対して責任を持ちなさい。"
         },
         {
-          "word": "reinforcement",
-          "meaningJa": "強化",
-          "exampleEn": "Positive reinforcement helps build habits.",
-          "exampleJa": "肯定的な強化は習慣を作る助けになります。"
+          "word": "productive",
+          "meaningJa": "生産的な",
+          "exampleEn": "It was a productive meeting.",
+          "exampleJa": "生産的な会議でした。"
         }
       ],
-      "id": "intermediate-2026-12-29",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/intermediate.m4a",
-      "durationSeconds": 56
+      "id": "intermediate-2026-12-30",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate.m4a",
+      "durationSeconds": 50
     },
     {
       "levelGroup": "advanced",
-      "title": "Strategic Approaches to Financial Planning",
+      "title": "The Value of Local Stewardship",
       "cefrLevel": "B2",
-      "summaryJa": "貯金の戦略的アプローチ、自動化の利点、および心理的なマイルストーン管理について。",
+      "summaryJa": "環境保護という観点から、地域コミュニティにおける清掃活動の重要性と社会的価値を考察する。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/first-savings-goal"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/community-cleanup"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Establishing a robust savings plan requires a shift in both your mindset and your habits.",
-          "translationJa": "堅実な貯金計画を立てるには、考え方と習慣の両方を変える必要があります。",
-          "id": "advanced-2026-12-29-s01",
+          "text": "Engaging in local cleanup initiatives provides significant benefits to both the environment and society.",
+          "translationJa": "地域の清掃活動に取り組むことは、環境と社会の両方に大きな利益をもたらします。",
+          "id": "advanced-2026-12-30-s01",
           "startMs": 0,
-          "endMs": 4896,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s01.m4a"
+          "endMs": 5964,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Rather than relying on willpower, you must design systems that facilitate automatic savings every month.",
-          "translationJa": "意志力に頼るのではなく、毎月の自動貯金を促進するシステムを設計しなければなりません。",
-          "id": "advanced-2026-12-29-s02",
-          "startMs": 5296,
-          "endMs": 11201,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s02.m4a"
+          "text": "Beyond the physical improvement of our streets, these efforts foster a deep sense of belonging.",
+          "translationJa": "通りの物理的な改善を超えて、これらの取り組みは深い帰属意識を育みます。",
+          "id": "advanced-2026-12-30-s02",
+          "startMs": 6364,
+          "endMs": 11384,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Begin by analyzing your current cash flow to determine a realistic and sustainable contribution amount.",
-          "translationJa": "現在のキャッシュフローを分析し、現実的で持続可能な拠出額を決定することから始めましょう。",
-          "id": "advanced-2026-12-29-s03",
-          "startMs": 11601,
-          "endMs": 17236,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s03.m4a"
+          "text": "When residents gather to maintain shared spaces, they naturally build stronger bonds with neighbors.",
+          "translationJa": "住民が共有スペースを維持するために集まるとき、彼らは自然と近所の人々との絆を強めます。",
+          "id": "advanced-2026-12-30-s03",
+          "startMs": 11784,
+          "endMs": 17359,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Many financial experts emphasize that consistency is far more important than the initial total amount.",
-          "translationJa": "多くの金融専門家は、最初の合計金額よりも一貫性がはるかに重要であると強調しています。",
-          "id": "advanced-2026-12-29-s04",
-          "startMs": 17636,
-          "endMs": 23318,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s04.m4a"
+          "text": "The collaborative nature of these events encourages a collective feeling of responsibility for our neighborhood.",
+          "translationJa": "これらのイベントの協力的な性質は、近所に対する共同の責任感を促します。",
+          "id": "advanced-2026-12-30-s04",
+          "startMs": 17759,
+          "endMs": 23216,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "It is wise to separate your savings from your daily spending account to prevent accidental usage.",
-          "translationJa": "誤って使ってしまうのを防ぐため、貯金は日々の支出用口座と分けるのが賢明です。",
-          "id": "advanced-2026-12-29-s05",
-          "startMs": 23718,
-          "endMs": 28684,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s05.m4a"
+          "text": "It demonstrates that even minor individual actions can lead to substantial improvements in public areas.",
+          "translationJa": "それは、小さな個人の行動でさえも公共エリアの大きな改善につながることを示しています。",
+          "id": "advanced-2026-12-30-s05",
+          "startMs": 23616,
+          "endMs": 29383,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Periodic reviews of your financial progress allow you to adjust your strategy based on changing needs.",
-          "translationJa": "定期的に財務状況を見直すことで、変化するニーズに合わせて戦略を調整できます。",
-          "id": "advanced-2026-12-29-s06",
-          "startMs": 29084,
-          "endMs": 34666,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s06.m4a"
+          "text": "Regular maintenance prevents long-term degradation of local infrastructure and helps preserve natural beauty effectively.",
+          "translationJa": "定期的なメンテナンスは、地域のインフラの長期的な劣化を防ぎ、自然の美しさを効果的に守るのに役立ちます。",
+          "id": "advanced-2026-12-30-s06",
+          "startMs": 29783,
+          "endMs": 36396,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Setting incremental goals provides a sense of accomplishment that sustains your commitment over the years.",
-          "translationJa": "段階的な目標を設定することで、長年にわたってコミットメントを維持できる達成感が得られます。",
-          "id": "advanced-2026-12-29-s07",
-          "startMs": 35066,
-          "endMs": 40375,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s07.m4a"
+          "text": "Furthermore, these activities serve as a practical educational tool for younger generations in our community.",
+          "translationJa": "さらに、これらの活動はコミュニティの若い世代にとっての実践的な教育ツールとして機能します。",
+          "id": "advanced-2026-12-30-s07",
+          "startMs": 36796,
+          "endMs": 42835,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "You should treat your savings as a non-negotiable expense that must be paid every month.",
-          "translationJa": "貯金を毎月支払わなければならない譲れない経費として扱うべきです。",
-          "id": "advanced-2026-12-29-s08",
-          "startMs": 40775,
-          "endMs": 45249,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s08.m4a"
+          "text": "Volunteering is an excellent way to cultivate empathy and awareness regarding sustainable living practices daily.",
+          "translationJa": "ボランティア活動は、日々の持続可能な生活習慣に関する共感と意識を養うための優れた方法です。",
+          "id": "advanced-2026-12-30-s08",
+          "startMs": 43235,
+          "endMs": 49311,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "As your income grows, consider increasing your savings rate to accelerate your progress toward financial independence.",
-          "translationJa": "収入が増えるにつれて、経済的自立に向けた進歩を加速させるために貯蓄率を上げることを検討してください。",
-          "id": "advanced-2026-12-29-s09",
-          "startMs": 45649,
-          "endMs": 52101,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s09.m4a"
+          "text": "Establishing a routine of civic participation can create a lasting positive influence on our surroundings.",
+          "translationJa": "市民参加の習慣を確立することは、周囲に対して持続的な良い影響を生み出すことができます。",
+          "id": "advanced-2026-12-30-s09",
+          "startMs": 49711,
+          "endMs": 55513,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Patience is a virtue when you are building wealth through disciplined and repetitive saving activities.",
-          "translationJa": "規律ある反復的な貯金活動を通じて富を築くとき、忍耐は美徳となります。",
-          "id": "advanced-2026-12-29-s10",
-          "startMs": 52501,
-          "endMs": 57316,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s10.m4a"
+          "text": "We should view these cleanup sessions as an investment in the health of our society.",
+          "translationJa": "私たちはこれらの清掃セッションを、社会の健全性への投資とみなすべきです。",
+          "id": "advanced-2026-12-30-s10",
+          "startMs": 55913,
+          "endMs": 60037,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Ultimately, the habits you develop today will determine your long term financial stability and success.",
-          "translationJa": "結局のところ、今日身につける習慣が長期的な経済的安定と成功を決定づけるのです。",
-          "id": "advanced-2026-12-29-s11",
-          "startMs": 57716,
-          "endMs": 63283,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced-s11.m4a"
+          "text": "Commitment to local stewardship is essential for maintaining a vibrant and welcoming environment for everyone.",
+          "translationJa": "地域を大切にする心は、誰にとっても活気があり親しみやすい環境を維持するために不可欠です。",
+          "id": "advanced-2026-12-30-s11",
+          "startMs": 60437,
+          "endMs": 66230,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "robust",
-          "meaningJa": "堅実な、強固な",
-          "exampleEn": "We need a robust savings plan.",
-          "exampleJa": "私たちは堅実な貯金計画が必要です。"
+          "word": "stewardship",
+          "meaningJa": "管理、世話",
+          "exampleEn": "They show good stewardship.",
+          "exampleJa": "彼らは良い管理を見せています。"
         },
         {
-          "word": "facilitate",
-          "meaningJa": "促進する",
-          "exampleEn": "The system facilitates automatic transfers.",
-          "exampleJa": "そのシステムは自動振替を促進します。"
+          "word": "initiatives",
+          "meaningJa": "取り組み",
+          "exampleEn": "We support new initiatives.",
+          "exampleJa": "私たちは新しい取り組みを支持します。"
         },
         {
-          "word": "incremental",
-          "meaningJa": "段階的な",
-          "exampleEn": "Make incremental progress every day.",
-          "exampleJa": "毎日段階的に進歩してください。"
+          "word": "collaborative",
+          "meaningJa": "協力的な",
+          "exampleEn": "It was a collaborative effort.",
+          "exampleJa": "それは協力的な努力でした。"
         },
         {
-          "word": "non-negotiable",
-          "meaningJa": "譲れない",
-          "exampleEn": "Saving is a non-negotiable priority.",
-          "exampleJa": "貯金は譲れない優先事項です。"
+          "word": "degradation",
+          "meaningJa": "劣化",
+          "exampleEn": "We must prevent degradation.",
+          "exampleJa": "私たちは劣化を防がなければなりません。"
         },
         {
-          "word": "virtue",
-          "meaningJa": "美徳",
-          "exampleEn": "Patience is a great virtue in finance.",
-          "exampleJa": "忍耐は金融において大きな美徳です。"
+          "word": "vibrant",
+          "meaningJa": "活気のある",
+          "exampleEn": "The city is very vibrant.",
+          "exampleJa": "その街はとても活気があります。"
         }
       ],
-      "id": "advanced-2026-12-29",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-29/advanced.m4a",
-      "durationSeconds": 61
+      "id": "advanced-2026-12-30",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced.m4a",
+      "durationSeconds": 64
     }
   ],
-  "topicCategory": "business_money"
+  "topicCategory": "environment_society"
 }

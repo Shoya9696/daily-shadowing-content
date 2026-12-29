@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-28T15:01:37Z",
-  "latestLessonDate": "2026-12-29",
+  "generatedAtUtc": "2026-12-29T15:01:41Z",
+  "latestLessonDate": "2026-12-30",
   "days": [
+    {
+      "lessonDate": "2026-12-30",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-30.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Helping Our Neighborhood",
+          "durationSeconds": 29,
+          "summaryJa": "地域の清掃活動に参加することの良さと、コミュニティへの貢献について。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Making a Difference Together",
+          "durationSeconds": 50,
+          "summaryJa": "地域の清掃活動を通じて、協力することの意義やコミュニティのつながりを学ぶ。"
+        },
+        {
+          "level": "advanced",
+          "title": "The Value of Local Stewardship",
+          "durationSeconds": 64,
+          "summaryJa": "環境保護という観点から、地域コミュニティにおける清掃活動の重要性と社会的価値を考察する。"
+        }
+      ],
+      "topicCategory": "environment_society"
+    },
     {
       "lessonDate": "2026-12-29",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-29.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -782,32 +808,6 @@
         }
       ],
       "topicCategory": "business_money"
-    },
-    {
-      "lessonDate": "2026-11-29",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-29.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Staying Hydrated at Work",
-          "durationSeconds": 30,
-          "summaryJa": "仕事中に水分補給をしっかり行うための簡単なヒント。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Maintaining Hydration for Better Productivity",
-          "durationSeconds": 54,
-          "summaryJa": "仕事の生産性を高めるための水分補給の習慣について。"
-        },
-        {
-          "level": "advanced",
-          "title": "Optimizing Hydration and Energy at Work",
-          "durationSeconds": 65,
-          "summaryJa": "仕事中のエネルギー維持と最適な水分補給戦略について。"
-        }
-      ],
-      "topicCategory": "health_wellness"
     }
   ]
 }
