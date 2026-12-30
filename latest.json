@@ -1,434 +1,434 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-29T15:01:41Z",
-  "lessonDate": "2026-12-30",
+  "generatedAtUtc": "2026-12-30T15:02:24Z",
+  "lessonDate": "2026-12-31",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Helping Our Neighborhood",
+      "title": "Checking on a Friend",
       "cefrLevel": "A2",
-      "summaryJa": "地域の清掃活動に参加することの良さと、コミュニティへの貢献について。",
+      "summaryJa": "友人への思いやりある声のかけ方と、相手の話に耳を傾けることの大切さについて学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/community-cleanup"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/checking-on-a-friend"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "I decided to join a local cleanup event this weekend.",
-          "translationJa": "今週末、地元の清掃イベントに参加することにしました。",
-          "id": "beginner-2026-12-30-s01",
+          "text": "It is important to reach out to friends when they seem quiet.",
+          "translationJa": "友人が静かなときは、連絡を取ることが大切です。",
+          "id": "beginner-2026-12-31-s01",
           "startMs": 0,
-          "endMs": 3142,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s01.m4a"
+          "endMs": 2923,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Many people in our neighborhood want to keep streets clean.",
-          "translationJa": "近所の多くの人々が通りをきれいに保ちたいと思っています。",
-          "id": "beginner-2026-12-30-s02",
-          "startMs": 3542,
-          "endMs": 6472,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s02.m4a"
+          "text": "You can start by sending a simple and kind text message today.",
+          "translationJa": "まずは今日、シンプルで優しいメッセージを送ってみましょう。",
+          "id": "beginner-2026-12-31-s02",
+          "startMs": 3323,
+          "endMs": 6810,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "We meet at the park gate at nine in morning.",
-          "translationJa": "私たちは朝の9時に公園の入り口で集まります。",
-          "id": "beginner-2026-12-30-s03",
-          "startMs": 6872,
-          "endMs": 8941,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s03.m4a"
+          "text": "Ask them how they are doing and if they need any help.",
+          "translationJa": "最近どうしているか、何か助けが必要か聞いてみてください。",
+          "id": "beginner-2026-12-31-s03",
+          "startMs": 7210,
+          "endMs": 9738,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "It feels good to help our community in small ways.",
-          "translationJa": "小さな方法で地域社会を助けることは気分が良いです。",
-          "id": "beginner-2026-12-30-s04",
-          "startMs": 9341,
-          "endMs": 12136,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s04.m4a"
+          "text": "Sometimes people just want someone to listen to their daily problems.",
+          "translationJa": "時には、ただ誰かに日々の悩みを聞いてほしいだけのこともあります。",
+          "id": "beginner-2026-12-31-s04",
+          "startMs": 10138,
+          "endMs": 13914,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Everyone brings their own gloves and a large trash bag.",
-          "translationJa": "みんなが自分の手袋と大きなゴミ袋を持ってきます。",
-          "id": "beginner-2026-12-30-s05",
-          "startMs": 12536,
-          "endMs": 15296,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s05.m4a"
+          "text": "You do not need to solve every single problem for your friend.",
+          "translationJa": "友人のすべての問題を解決してあげる必要はありません。",
+          "id": "beginner-2026-12-31-s05",
+          "startMs": 14314,
+          "endMs": 17453,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "We walk around the streets to pick up scattered litter.",
-          "translationJa": "私たちは散らばったゴミを拾うために通りを歩き回ります。",
-          "id": "beginner-2026-12-30-s06",
-          "startMs": 15696,
-          "endMs": 18287,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s06.m4a"
+          "text": "Just being there for them makes a very big difference in life.",
+          "translationJa": "ただそばにいてあげるだけで、人生において大きな違いが生まれます。",
+          "id": "beginner-2026-12-31-s06",
+          "startMs": 17853,
+          "endMs": 20784,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Working together makes the hard work feel much easier now.",
-          "translationJa": "一緒に働くことで、大変な作業が今はずっと楽に感じられます。",
-          "id": "beginner-2026-12-30-s07",
-          "startMs": 18687,
-          "endMs": 21870,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s07.m4a"
+          "text": "Active listening shows that you really care about their personal feelings.",
+          "translationJa": "しっかり話を聞くことは、あなたが相手の気持ちを大切にしている証拠です。",
+          "id": "beginner-2026-12-31-s07",
+          "startMs": 21184,
+          "endMs": 24884,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "We can chat with our neighbors while we clean up.",
-          "translationJa": "掃除をしながら近所の人たちとおしゃべりできます。",
-          "id": "beginner-2026-12-30-s08",
-          "startMs": 22270,
-          "endMs": 24560,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s08.m4a"
+          "text": "Try to keep the conversation light and very comfortable for both sides.",
+          "translationJa": "会話を軽やかで、お互いにとって心地よいものに保ちましょう。",
+          "id": "beginner-2026-12-31-s08",
+          "startMs": 25284,
+          "endMs": 29220,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "I am happy to see our town look so beautiful.",
-          "translationJa": "町がとても美しく見えるのを見て私は幸せです。",
-          "id": "beginner-2026-12-30-s09",
-          "startMs": 24960,
-          "endMs": 27452,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s09.m4a"
-        },
-        {
-          "index": 9,
-          "text": "I hope more people join us for the next time.",
-          "translationJa": "次回はもっと多くの人が参加してくれることを願っています。",
-          "id": "beginner-2026-12-30-s10",
-          "startMs": 27852,
-          "endMs": 30414,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner-s10.m4a"
+          "text": "Building strong friendships requires patience and a little bit of effort.",
+          "translationJa": "強い友情を築くには、忍耐と少しの努力が必要です。",
+          "id": "beginner-2026-12-31-s09",
+          "startMs": 29620,
+          "endMs": 33281,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "neighborhood",
-          "meaningJa": "近所",
-          "exampleEn": "I like my neighborhood.",
-          "exampleJa": "私は自分の近所が好きです。"
+          "word": "reach out",
+          "meaningJa": "連絡を取る",
+          "exampleEn": "I reached out to him yesterday.",
+          "exampleJa": "昨日彼に連絡を取りました。"
         },
         {
-          "word": "cleanup",
-          "meaningJa": "清掃",
-          "exampleEn": "We had a park cleanup.",
-          "exampleJa": "公園の清掃を行いました。"
+          "word": "active listening",
+          "meaningJa": "傾聴",
+          "exampleEn": "Active listening is a great skill.",
+          "exampleJa": "傾聴は素晴らしいスキルです。"
         },
         {
-          "word": "scattered",
-          "meaningJa": "散らばった",
-          "exampleEn": "Leaves were scattered everywhere.",
-          "exampleJa": "葉っぱがあちこちに散らばっていました。"
+          "word": "difference",
+          "meaningJa": "違い",
+          "exampleEn": "It makes a big difference.",
+          "exampleJa": "それは大きな違いを生みます。"
         },
         {
-          "word": "litter",
-          "meaningJa": "ゴミ",
-          "exampleEn": "Please do not drop litter.",
-          "exampleJa": "ゴミを捨てないでください。"
+          "word": "patience",
+          "meaningJa": "忍耐",
+          "exampleEn": "You need patience to learn.",
+          "exampleJa": "学ぶには忍耐が必要です。"
         },
         {
-          "word": "community",
-          "meaningJa": "地域社会",
-          "exampleEn": "This is a great community.",
-          "exampleJa": "ここは素晴らしい地域社会です。"
+          "word": "comfortable",
+          "meaningJa": "心地よい",
+          "exampleEn": "I feel comfortable here.",
+          "exampleJa": "ここにいると心地よいです。"
         }
       ],
-      "id": "beginner-2026-12-30",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/beginner.m4a",
-      "durationSeconds": 29
+      "id": "beginner-2026-12-31",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner.m4a",
+      "durationSeconds": 32
     },
     {
       "levelGroup": "intermediate",
-      "title": "Making a Difference Together",
+      "title": "Checking on a Friend",
       "cefrLevel": "B1",
-      "summaryJa": "地域の清掃活動を通じて、協力することの意義やコミュニティのつながりを学ぶ。",
+      "summaryJa": "友人との良好な関係を維持するために、相手を気遣い、適切なサポートを行う方法を学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/community-cleanup"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/checking-on-a-friend"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Participating in a community cleanup is a wonderful way to connect with your local area.",
-          "translationJa": "地域の清掃活動に参加することは、地元とつながる素晴らしい方法です。",
-          "id": "intermediate-2026-12-30-s01",
+          "text": "Maintaining deep connections with our friends requires regular check-ins and genuine care.",
+          "translationJa": "友人との深い絆を維持するには、定期的な連絡と心からの気遣いが必要です。",
+          "id": "intermediate-2026-12-31-s01",
           "startMs": 0,
-          "endMs": 4818,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s01.m4a"
+          "endMs": 4648,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "It allows you to meet many people who live in the same neighborhood as you.",
-          "translationJa": "それによって、あなたと同じ近所に住む多くの人々と出会うことができます。",
-          "id": "intermediate-2026-12-30-s02",
-          "startMs": 5218,
-          "endMs": 8594,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s02.m4a"
+          "text": "If you notice a friend acting differently, it is a good time to reach out.",
+          "translationJa": "友人の様子がいつもと違うことに気づいたら、連絡を取る良い機会です。",
+          "id": "intermediate-2026-12-31-s02",
+          "startMs": 5048,
+          "endMs": 8923,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "We usually start our activity by gathering supplies like gloves and bags at the park.",
-          "translationJa": "私たちは通常、手袋や袋などの備品を公園で集めることから活動を始めます。",
-          "id": "intermediate-2026-12-30-s03",
-          "startMs": 8994,
-          "endMs": 13559,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s03.m4a"
+          "text": "Start by asking open-ended questions to allow them to share their thoughts freely.",
+          "translationJa": "相手が自由に考えを共有できるよう、答えが限定されない質問から始めましょう。",
+          "id": "intermediate-2026-12-31-s03",
+          "startMs": 9323,
+          "endMs": 13516,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Working side by side creates a strong sense of unity among all the volunteers there.",
-          "translationJa": "並んで働くことで、そこにいるすべてのボランティアの間に強い団結力が生まれます。",
-          "id": "intermediate-2026-12-30-s04",
-          "startMs": 13959,
-          "endMs": 18431,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s04.m4a"
+          "text": "Listen carefully without immediately jumping to give your own advice or personal opinions.",
+          "translationJa": "すぐに自分の助言や個人的な意見を押し付けず、注意深く話を聞いてください。",
+          "id": "intermediate-2026-12-31-s04",
+          "startMs": 13916,
+          "endMs": 18669,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "You will notice that the streets look much cleaner after just a few short hours.",
-          "translationJa": "たった数時間後には、通りがずっときれいになっていることに気づくでしょう。",
-          "id": "intermediate-2026-12-30-s05",
-          "startMs": 18831,
-          "endMs": 22887,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s05.m4a"
+          "text": "Sometimes the most supportive thing you can do is just offer your quiet presence.",
+          "translationJa": "時には、ただ静かにそばにいてあげることが、最も助けになることもあります。",
+          "id": "intermediate-2026-12-31-s05",
+          "startMs": 19069,
+          "endMs": 23321,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "This simple act helps protect the environment while making our town a nicer place.",
-          "translationJa": "この単純な行動は、私たちの町をより素敵な場所にしながら環境を守る助けになります。",
-          "id": "intermediate-2026-12-30-s06",
-          "startMs": 23287,
-          "endMs": 27836,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s06.m4a"
+          "text": "Validating their feelings helps them feel understood and much less alone in their struggles.",
+          "translationJa": "相手の感情を認めることで、理解されていると感じ、悩みが軽減されます。",
+          "id": "intermediate-2026-12-31-s06",
+          "startMs": 23721,
+          "endMs": 28091,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "It is also a great chance to teach children about taking responsibility for our surroundings.",
-          "translationJa": "これはまた、子供たちに私たちの周囲に対する責任を持つことを教える良い機会でもあります。",
-          "id": "intermediate-2026-12-30-s07",
-          "startMs": 28236,
-          "endMs": 33214,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s07.m4a"
+          "text": "You do not need to have all the answers to be a supportive friend.",
+          "translationJa": "支えとなる友人でいるために、すべての答えを持っている必要はありません。",
+          "id": "intermediate-2026-12-31-s07",
+          "startMs": 28491,
+          "endMs": 31711,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Many volunteers find that they make new friends during these productive morning weekend sessions.",
-          "translationJa": "多くのボランティアは、こうした生産的な週末の朝のセッション中に新しい友達ができることに気づきます。",
-          "id": "intermediate-2026-12-30-s08",
-          "startMs": 33614,
-          "endMs": 38494,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s08.m4a"
+          "text": "Small gestures like sending a friendly text can brighten someone's entire day significantly.",
+          "translationJa": "親切なメッセージを送るような小さな行動が、誰かの一日を大きく明るくします。",
+          "id": "intermediate-2026-12-31-s08",
+          "startMs": 32111,
+          "endMs": 37338,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "There is a unique joy in seeing the positive impact of your own hard work.",
-          "translationJa": "自分の努力がもたらす前向きな影響を見ることに、独特の喜びがあります。",
-          "id": "intermediate-2026-12-30-s09",
-          "startMs": 38894,
-          "endMs": 42573,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s09.m4a"
+          "text": "Mutual support is the foundation of any healthy and long-lasting relationship between people.",
+          "translationJa": "相互の支え合いこそが、健全で長続きする人間関係の基盤となります。",
+          "id": "intermediate-2026-12-31-s09",
+          "startMs": 37738,
+          "endMs": 42653,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "I really recommend that everyone tries volunteering at least once during the next year.",
-          "translationJa": "来年中には少なくとも一度はボランティアを試してみることを皆さんに強くお勧めします。",
-          "id": "intermediate-2026-12-30-s10",
-          "startMs": 42973,
-          "endMs": 47427,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s10.m4a"
+          "text": "Always remember that your availability and kindness are deeply valued by those you love.",
+          "translationJa": "あなたの優しさと時間が、愛する人たちから深く感謝されていることを忘れないでください。",
+          "id": "intermediate-2026-12-31-s10",
+          "startMs": 43053,
+          "endMs": 47467,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Let us work together to keep our shared spaces clean and beautiful for everyone else.",
-          "translationJa": "みんなのために、共有スペースを清潔で美しく保つために協力しましょう。",
-          "id": "intermediate-2026-12-30-s11",
-          "startMs": 47827,
-          "endMs": 52313,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate-s11.m4a"
+          "text": "Good communication creates a safe space where friends can be their true selves together.",
+          "translationJa": "良いコミュニケーションは、友人がありのままの自分でいられる安全な空間を作ります。",
+          "id": "intermediate-2026-12-31-s11",
+          "startMs": 47867,
+          "endMs": 52341,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "participating",
-          "meaningJa": "参加すること",
-          "exampleEn": "Participating is fun.",
-          "exampleJa": "参加することは楽しいです。"
+          "word": "genuine",
+          "meaningJa": "心からの",
+          "exampleEn": "He showed genuine interest.",
+          "exampleJa": "彼は心からの関心を示しました。"
         },
         {
-          "word": "supplies",
-          "meaningJa": "備品",
-          "exampleEn": "We need more supplies.",
-          "exampleJa": "もっと備品が必要です。"
+          "word": "open-ended",
+          "meaningJa": "答えが限定されない",
+          "exampleEn": "Use open-ended questions.",
+          "exampleJa": "答えが限定されない質問を使いましょう。"
         },
         {
-          "word": "unity",
-          "meaningJa": "団結",
-          "exampleEn": "The team has great unity.",
-          "exampleJa": "チームには素晴らしい団結力があります。"
+          "word": "validating",
+          "meaningJa": "認めること",
+          "exampleEn": "Validating feelings is important.",
+          "exampleJa": "感情を認めることは大切です。"
         },
         {
-          "word": "responsibility",
-          "meaningJa": "責任",
-          "exampleEn": "Take responsibility for it.",
-          "exampleJa": "それに対して責任を持ちなさい。"
+          "word": "foundation",
+          "meaningJa": "基盤",
+          "exampleEn": "Trust is the foundation.",
+          "exampleJa": "信頼が基盤です。"
         },
         {
-          "word": "productive",
-          "meaningJa": "生産的な",
-          "exampleEn": "It was a productive meeting.",
-          "exampleJa": "生産的な会議でした。"
+          "word": "availability",
+          "meaningJa": "都合がつくこと",
+          "exampleEn": "I appreciate your availability.",
+          "exampleJa": "都合をつけてくれて感謝します。"
         }
       ],
-      "id": "intermediate-2026-12-30",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/intermediate.m4a",
+      "id": "intermediate-2026-12-31",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate.m4a",
       "durationSeconds": 50
     },
     {
       "levelGroup": "advanced",
-      "title": "The Value of Local Stewardship",
+      "title": "The Art of Checking In",
       "cefrLevel": "B2",
-      "summaryJa": "環境保護という観点から、地域コミュニティにおける清掃活動の重要性と社会的価値を考察する。",
+      "summaryJa": "友人や知人の近況を尋ね、誠実に関心を寄せるためのコミュニケーション術について。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/environment_society/community-cleanup"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/checking-on-a-friend"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Engaging in local cleanup initiatives provides significant benefits to both the environment and society.",
-          "translationJa": "地域の清掃活動に取り組むことは、環境と社会の両方に大きな利益をもたらします。",
-          "id": "advanced-2026-12-30-s01",
+          "text": "Checking in on a friend is a vital way to nurture your long-term relationships.",
+          "translationJa": "友人の近況を尋ねることは、長期的な人間関係を育むための重要な方法です。",
+          "id": "advanced-2026-12-31-s01",
           "startMs": 0,
-          "endMs": 5964,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s01.m4a"
+          "endMs": 4027,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Beyond the physical improvement of our streets, these efforts foster a deep sense of belonging.",
-          "translationJa": "通りの物理的な改善を超えて、これらの取り組みは深い帰属意識を育みます。",
-          "id": "advanced-2026-12-30-s02",
-          "startMs": 6364,
-          "endMs": 11384,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s02.m4a"
+          "text": "It shows that you genuinely care about their well-being even during your busy daily schedule.",
+          "translationJa": "たとえ忙しい毎日の中でも、相手の幸福を心から気にかけていることを示すことができます。",
+          "id": "advanced-2026-12-31-s02",
+          "startMs": 4427,
+          "endMs": 8917,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "When residents gather to maintain shared spaces, they naturally build stronger bonds with neighbors.",
-          "translationJa": "住民が共有スペースを維持するために集まるとき、彼らは自然と近所の人々との絆を強めます。",
-          "id": "advanced-2026-12-30-s03",
-          "startMs": 11784,
-          "endMs": 17359,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s03.m4a"
+          "text": "You do not always need a specific reason to reach out to someone you know.",
+          "translationJa": "知り合いに連絡を取るために、必ずしも特別な理由が必要なわけではありません。",
+          "id": "advanced-2026-12-31-s03",
+          "startMs": 9317,
+          "endMs": 13164,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "The collaborative nature of these events encourages a collective feeling of responsibility for our neighborhood.",
-          "translationJa": "これらのイベントの協力的な性質は、近所に対する共同の責任感を促します。",
-          "id": "advanced-2026-12-30-s04",
-          "startMs": 17759,
-          "endMs": 23216,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s04.m4a"
+          "text": "A simple message or a quick phone call can brighten their day in unexpected ways.",
+          "translationJa": "ちょっとしたメッセージや短い電話が、予期せぬ形で相手の一日を明るくすることができます。",
+          "id": "advanced-2026-12-31-s04",
+          "startMs": 13564,
+          "endMs": 17891,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "It demonstrates that even minor individual actions can lead to substantial improvements in public areas.",
-          "translationJa": "それは、小さな個人の行動でさえも公共エリアの大きな改善につながることを示しています。",
-          "id": "advanced-2026-12-30-s05",
-          "startMs": 23616,
-          "endMs": 29383,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s05.m4a"
+          "text": "When you start the conversation, try to ask open-ended questions about their recent personal experiences.",
+          "translationJa": "会話を始める際は、最近の個人的な経験についてオープンな質問を投げかけてみてください。",
+          "id": "advanced-2026-12-31-s05",
+          "startMs": 18291,
+          "endMs": 24493,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Regular maintenance prevents long-term degradation of local infrastructure and helps preserve natural beauty effectively.",
-          "translationJa": "定期的なメンテナンスは、地域のインフラの長期的な劣化を防ぎ、自然の美しさを効果的に守るのに役立ちます。",
-          "id": "advanced-2026-12-30-s06",
-          "startMs": 29783,
-          "endMs": 36396,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s06.m4a"
+          "text": "Active listening is perhaps the most important skill during these meaningful and deep emotional exchanges.",
+          "translationJa": "こうした有意義で深い感情の交流において、傾聴は最も重要なスキルと言えるでしょう。",
+          "id": "advanced-2026-12-31-s06",
+          "startMs": 24893,
+          "endMs": 30439,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Furthermore, these activities serve as a practical educational tool for younger generations in our community.",
-          "translationJa": "さらに、これらの活動はコミュニティの若い世代にとっての実践的な教育ツールとして機能します。",
-          "id": "advanced-2026-12-30-s07",
-          "startMs": 36796,
-          "endMs": 42835,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s07.m4a"
+          "text": "Give them your full attention without checking your smartphone or being distracted by other tasks.",
+          "translationJa": "スマートフォンを確認したり他の作業に気を取られたりせず、相手に十分な注意を向けましょう。",
+          "id": "advanced-2026-12-31-s07",
+          "startMs": 30839,
+          "endMs": 35823,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Volunteering is an excellent way to cultivate empathy and awareness regarding sustainable living practices daily.",
-          "translationJa": "ボランティア活動は、日々の持続可能な生活習慣に関する共感と意識を養うための優れた方法です。",
-          "id": "advanced-2026-12-30-s08",
-          "startMs": 43235,
-          "endMs": 49311,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s08.m4a"
+          "text": "Avoid jumping immediately into offering solutions unless your friend explicitly asks for your specific advice.",
+          "translationJa": "相手が明確に助言を求めてこない限り、すぐに解決策を提示しようとするのは避けましょう。",
+          "id": "advanced-2026-12-31-s08",
+          "startMs": 36223,
+          "endMs": 42292,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Establishing a routine of civic participation can create a lasting positive influence on our surroundings.",
-          "translationJa": "市民参加の習慣を確立することは、周囲に対して持続的な良い影響を生み出すことができます。",
-          "id": "advanced-2026-12-30-s09",
-          "startMs": 49711,
-          "endMs": 55513,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s09.m4a"
+          "text": "Sometimes people just need a safe space to share their thoughts and feel truly heard.",
+          "translationJa": "時として人は、自分の考えを共有し、本当に理解されていると感じられる安全な場所を必要とします。",
+          "id": "advanced-2026-12-31-s09",
+          "startMs": 42692,
+          "endMs": 47049,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "We should view these cleanup sessions as an investment in the health of our society.",
-          "translationJa": "私たちはこれらの清掃セッションを、社会の健全性への投資とみなすべきです。",
-          "id": "advanced-2026-12-30-s10",
-          "startMs": 55913,
-          "endMs": 60037,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s10.m4a"
+          "text": "Validating their emotions helps them feel more comfortable opening up about their current life struggles.",
+          "translationJa": "相手の感情を認めることは、彼らが現在の生活の悩みを打ち明けやすくする助けとなります。",
+          "id": "advanced-2026-12-31-s10",
+          "startMs": 47449,
+          "endMs": 52678,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Commitment to local stewardship is essential for maintaining a vibrant and welcoming environment for everyone.",
-          "translationJa": "地域を大切にする心は、誰にとっても活気があり親しみやすい環境を維持するために不可欠です。",
-          "id": "advanced-2026-12-30-s11",
-          "startMs": 60437,
-          "endMs": 66230,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced-s11.m4a"
+          "text": "Regular check-ins build a strong foundation of trust that sustains friendships through difficult life phases.",
+          "translationJa": "定期的な連絡は、人生の困難な時期を乗り越えるための強固な信頼の基盤を築きます。",
+          "id": "advanced-2026-12-31-s11",
+          "startMs": 53078,
+          "endMs": 58809,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Ultimately, being a supportive friend is about being present and showing consistent kindness over time.",
+          "translationJa": "結局のところ、支えとなる友人であるとは、共に寄り添い、一貫した優しさを示し続けることです。",
+          "id": "advanced-2026-12-31-s12",
+          "startMs": 59209,
+          "endMs": 64881,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s12.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "stewardship",
-          "meaningJa": "管理、世話",
-          "exampleEn": "They show good stewardship.",
-          "exampleJa": "彼らは良い管理を見せています。"
+          "word": "nurture",
+          "meaningJa": "育てる、大切に育む",
+          "exampleEn": "Nurture your friendships by staying in touch.",
+          "exampleJa": "連絡を取り合うことで友情を育みなさい。"
         },
         {
-          "word": "initiatives",
-          "meaningJa": "取り組み",
-          "exampleEn": "We support new initiatives.",
-          "exampleJa": "私たちは新しい取り組みを支持します。"
+          "word": "open-ended",
+          "meaningJa": "答えが一つではない、自由に答えられる",
+          "exampleEn": "Ask open-ended questions to encourage more talking.",
+          "exampleJa": "より多く話してもらうためにオープンな質問をしなさい。"
         },
         {
-          "word": "collaborative",
-          "meaningJa": "協力的な",
-          "exampleEn": "It was a collaborative effort.",
-          "exampleJa": "それは協力的な努力でした。"
+          "word": "active listening",
+          "meaningJa": "傾聴",
+          "exampleEn": "Active listening is essential for effective communication.",
+          "exampleJa": "効果的なコミュニケーションには傾聴が不可欠です。"
         },
         {
-          "word": "degradation",
-          "meaningJa": "劣化",
-          "exampleEn": "We must prevent degradation.",
-          "exampleJa": "私たちは劣化を防がなければなりません。"
+          "word": "validating",
+          "meaningJa": "（感情を）認める、尊重する",
+          "exampleEn": "Validating your friend's feelings makes them feel understood.",
+          "exampleJa": "友人の感情を認めることで、彼らは理解されていると感じます。"
         },
         {
-          "word": "vibrant",
-          "meaningJa": "活気のある",
-          "exampleEn": "The city is very vibrant.",
-          "exampleJa": "その街はとても活気があります。"
+          "word": "consistent",
+          "meaningJa": "一貫した、絶え間ない",
+          "exampleEn": "Consistent effort is the key to lasting success.",
+          "exampleJa": "継続的な努力が成功の鍵です。"
         }
       ],
-      "id": "advanced-2026-12-30",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-30/advanced.m4a",
-      "durationSeconds": 64
+      "id": "advanced-2026-12-31",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced.m4a",
+      "durationSeconds": 63
     }
   ],
-  "topicCategory": "environment_society"
+  "topicCategory": "communication_relationships"
 }

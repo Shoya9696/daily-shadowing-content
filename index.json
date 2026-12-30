@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-29T15:01:41Z",
-  "latestLessonDate": "2026-12-30",
+  "generatedAtUtc": "2026-12-30T15:02:24Z",
+  "latestLessonDate": "2026-12-31",
   "days": [
+    {
+      "lessonDate": "2026-12-31",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-31.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Checking on a Friend",
+          "durationSeconds": 32,
+          "summaryJa": "友人への思いやりある声のかけ方と、相手の話に耳を傾けることの大切さについて学びます。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Checking on a Friend",
+          "durationSeconds": 50,
+          "summaryJa": "友人との良好な関係を維持するために、相手を気遣い、適切なサポートを行う方法を学びます。"
+        },
+        {
+          "level": "advanced",
+          "title": "The Art of Checking In",
+          "durationSeconds": 63,
+          "summaryJa": "友人や知人の近況を尋ね、誠実に関心を寄せるためのコミュニケーション術について。"
+        }
+      ],
+      "topicCategory": "communication_relationships"
+    },
     {
       "lessonDate": "2026-12-30",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-30.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -782,32 +808,6 @@
         }
       ],
       "topicCategory": "health_wellness"
-    },
-    {
-      "lessonDate": "2026-11-30",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-11-30.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Splitting the Dinner Bill",
-          "durationSeconds": 31,
-          "summaryJa": "友人との食事で会計を公平に分けるための基本的なフレーズを学びます。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Managing Group Expenses",
-          "durationSeconds": 54,
-          "summaryJa": "グループでの支払いや経費精算をスムーズに行うための実用的な表現を学びます。"
-        },
-        {
-          "level": "advanced",
-          "title": "The Etiquette of Shared Expenses",
-          "durationSeconds": 68,
-          "summaryJa": "グループでの会計におけるマナーと、円滑な人間関係を維持するためのコミュニケーション術を学びます。"
-        }
-      ],
-      "topicCategory": "business_money"
     }
   ]
 }

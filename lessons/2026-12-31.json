@@ -1,0 +1,434 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2026-12-30T15:02:24Z",
+  "lessonDate": "2026-12-31",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Checking on a Friend",
+      "cefrLevel": "A2",
+      "summaryJa": "友人への思いやりある声のかけ方と、相手の話に耳を傾けることの大切さについて学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/checking-on-a-friend"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "It is important to reach out to friends when they seem quiet.",
+          "translationJa": "友人が静かなときは、連絡を取ることが大切です。",
+          "id": "beginner-2026-12-31-s01",
+          "startMs": 0,
+          "endMs": 2923,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "You can start by sending a simple and kind text message today.",
+          "translationJa": "まずは今日、シンプルで優しいメッセージを送ってみましょう。",
+          "id": "beginner-2026-12-31-s02",
+          "startMs": 3323,
+          "endMs": 6810,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Ask them how they are doing and if they need any help.",
+          "translationJa": "最近どうしているか、何か助けが必要か聞いてみてください。",
+          "id": "beginner-2026-12-31-s03",
+          "startMs": 7210,
+          "endMs": 9738,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Sometimes people just want someone to listen to their daily problems.",
+          "translationJa": "時には、ただ誰かに日々の悩みを聞いてほしいだけのこともあります。",
+          "id": "beginner-2026-12-31-s04",
+          "startMs": 10138,
+          "endMs": 13914,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "You do not need to solve every single problem for your friend.",
+          "translationJa": "友人のすべての問題を解決してあげる必要はありません。",
+          "id": "beginner-2026-12-31-s05",
+          "startMs": 14314,
+          "endMs": 17453,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Just being there for them makes a very big difference in life.",
+          "translationJa": "ただそばにいてあげるだけで、人生において大きな違いが生まれます。",
+          "id": "beginner-2026-12-31-s06",
+          "startMs": 17853,
+          "endMs": 20784,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Active listening shows that you really care about their personal feelings.",
+          "translationJa": "しっかり話を聞くことは、あなたが相手の気持ちを大切にしている証拠です。",
+          "id": "beginner-2026-12-31-s07",
+          "startMs": 21184,
+          "endMs": 24884,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Try to keep the conversation light and very comfortable for both sides.",
+          "translationJa": "会話を軽やかで、お互いにとって心地よいものに保ちましょう。",
+          "id": "beginner-2026-12-31-s08",
+          "startMs": 25284,
+          "endMs": 29220,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Building strong friendships requires patience and a little bit of effort.",
+          "translationJa": "強い友情を築くには、忍耐と少しの努力が必要です。",
+          "id": "beginner-2026-12-31-s09",
+          "startMs": 29620,
+          "endMs": 33281,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s09.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "reach out",
+          "meaningJa": "連絡を取る",
+          "exampleEn": "I reached out to him yesterday.",
+          "exampleJa": "昨日彼に連絡を取りました。"
+        },
+        {
+          "word": "active listening",
+          "meaningJa": "傾聴",
+          "exampleEn": "Active listening is a great skill.",
+          "exampleJa": "傾聴は素晴らしいスキルです。"
+        },
+        {
+          "word": "difference",
+          "meaningJa": "違い",
+          "exampleEn": "It makes a big difference.",
+          "exampleJa": "それは大きな違いを生みます。"
+        },
+        {
+          "word": "patience",
+          "meaningJa": "忍耐",
+          "exampleEn": "You need patience to learn.",
+          "exampleJa": "学ぶには忍耐が必要です。"
+        },
+        {
+          "word": "comfortable",
+          "meaningJa": "心地よい",
+          "exampleEn": "I feel comfortable here.",
+          "exampleJa": "ここにいると心地よいです。"
+        }
+      ],
+      "id": "beginner-2026-12-31",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner.m4a",
+      "durationSeconds": 32
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "Checking on a Friend",
+      "cefrLevel": "B1",
+      "summaryJa": "友人との良好な関係を維持するために、相手を気遣い、適切なサポートを行う方法を学びます。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/checking-on-a-friend"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Maintaining deep connections with our friends requires regular check-ins and genuine care.",
+          "translationJa": "友人との深い絆を維持するには、定期的な連絡と心からの気遣いが必要です。",
+          "id": "intermediate-2026-12-31-s01",
+          "startMs": 0,
+          "endMs": 4648,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "If you notice a friend acting differently, it is a good time to reach out.",
+          "translationJa": "友人の様子がいつもと違うことに気づいたら、連絡を取る良い機会です。",
+          "id": "intermediate-2026-12-31-s02",
+          "startMs": 5048,
+          "endMs": 8923,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Start by asking open-ended questions to allow them to share their thoughts freely.",
+          "translationJa": "相手が自由に考えを共有できるよう、答えが限定されない質問から始めましょう。",
+          "id": "intermediate-2026-12-31-s03",
+          "startMs": 9323,
+          "endMs": 13516,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Listen carefully without immediately jumping to give your own advice or personal opinions.",
+          "translationJa": "すぐに自分の助言や個人的な意見を押し付けず、注意深く話を聞いてください。",
+          "id": "intermediate-2026-12-31-s04",
+          "startMs": 13916,
+          "endMs": 18669,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Sometimes the most supportive thing you can do is just offer your quiet presence.",
+          "translationJa": "時には、ただ静かにそばにいてあげることが、最も助けになることもあります。",
+          "id": "intermediate-2026-12-31-s05",
+          "startMs": 19069,
+          "endMs": 23321,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Validating their feelings helps them feel understood and much less alone in their struggles.",
+          "translationJa": "相手の感情を認めることで、理解されていると感じ、悩みが軽減されます。",
+          "id": "intermediate-2026-12-31-s06",
+          "startMs": 23721,
+          "endMs": 28091,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "You do not need to have all the answers to be a supportive friend.",
+          "translationJa": "支えとなる友人でいるために、すべての答えを持っている必要はありません。",
+          "id": "intermediate-2026-12-31-s07",
+          "startMs": 28491,
+          "endMs": 31711,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Small gestures like sending a friendly text can brighten someone's entire day significantly.",
+          "translationJa": "親切なメッセージを送るような小さな行動が、誰かの一日を大きく明るくします。",
+          "id": "intermediate-2026-12-31-s08",
+          "startMs": 32111,
+          "endMs": 37338,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Mutual support is the foundation of any healthy and long-lasting relationship between people.",
+          "translationJa": "相互の支え合いこそが、健全で長続きする人間関係の基盤となります。",
+          "id": "intermediate-2026-12-31-s09",
+          "startMs": 37738,
+          "endMs": 42653,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Always remember that your availability and kindness are deeply valued by those you love.",
+          "translationJa": "あなたの優しさと時間が、愛する人たちから深く感謝されていることを忘れないでください。",
+          "id": "intermediate-2026-12-31-s10",
+          "startMs": 43053,
+          "endMs": 47467,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Good communication creates a safe space where friends can be their true selves together.",
+          "translationJa": "良いコミュニケーションは、友人がありのままの自分でいられる安全な空間を作ります。",
+          "id": "intermediate-2026-12-31-s11",
+          "startMs": 47867,
+          "endMs": 52341,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "genuine",
+          "meaningJa": "心からの",
+          "exampleEn": "He showed genuine interest.",
+          "exampleJa": "彼は心からの関心を示しました。"
+        },
+        {
+          "word": "open-ended",
+          "meaningJa": "答えが限定されない",
+          "exampleEn": "Use open-ended questions.",
+          "exampleJa": "答えが限定されない質問を使いましょう。"
+        },
+        {
+          "word": "validating",
+          "meaningJa": "認めること",
+          "exampleEn": "Validating feelings is important.",
+          "exampleJa": "感情を認めることは大切です。"
+        },
+        {
+          "word": "foundation",
+          "meaningJa": "基盤",
+          "exampleEn": "Trust is the foundation.",
+          "exampleJa": "信頼が基盤です。"
+        },
+        {
+          "word": "availability",
+          "meaningJa": "都合がつくこと",
+          "exampleEn": "I appreciate your availability.",
+          "exampleJa": "都合をつけてくれて感謝します。"
+        }
+      ],
+      "id": "intermediate-2026-12-31",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate.m4a",
+      "durationSeconds": 50
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "The Art of Checking In",
+      "cefrLevel": "B2",
+      "summaryJa": "友人や知人の近況を尋ね、誠実に関心を寄せるためのコミュニケーション術について。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/checking-on-a-friend"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Checking in on a friend is a vital way to nurture your long-term relationships.",
+          "translationJa": "友人の近況を尋ねることは、長期的な人間関係を育むための重要な方法です。",
+          "id": "advanced-2026-12-31-s01",
+          "startMs": 0,
+          "endMs": 4027,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "It shows that you genuinely care about their well-being even during your busy daily schedule.",
+          "translationJa": "たとえ忙しい毎日の中でも、相手の幸福を心から気にかけていることを示すことができます。",
+          "id": "advanced-2026-12-31-s02",
+          "startMs": 4427,
+          "endMs": 8917,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "You do not always need a specific reason to reach out to someone you know.",
+          "translationJa": "知り合いに連絡を取るために、必ずしも特別な理由が必要なわけではありません。",
+          "id": "advanced-2026-12-31-s03",
+          "startMs": 9317,
+          "endMs": 13164,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "A simple message or a quick phone call can brighten their day in unexpected ways.",
+          "translationJa": "ちょっとしたメッセージや短い電話が、予期せぬ形で相手の一日を明るくすることができます。",
+          "id": "advanced-2026-12-31-s04",
+          "startMs": 13564,
+          "endMs": 17891,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "When you start the conversation, try to ask open-ended questions about their recent personal experiences.",
+          "translationJa": "会話を始める際は、最近の個人的な経験についてオープンな質問を投げかけてみてください。",
+          "id": "advanced-2026-12-31-s05",
+          "startMs": 18291,
+          "endMs": 24493,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Active listening is perhaps the most important skill during these meaningful and deep emotional exchanges.",
+          "translationJa": "こうした有意義で深い感情の交流において、傾聴は最も重要なスキルと言えるでしょう。",
+          "id": "advanced-2026-12-31-s06",
+          "startMs": 24893,
+          "endMs": 30439,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Give them your full attention without checking your smartphone or being distracted by other tasks.",
+          "translationJa": "スマートフォンを確認したり他の作業に気を取られたりせず、相手に十分な注意を向けましょう。",
+          "id": "advanced-2026-12-31-s07",
+          "startMs": 30839,
+          "endMs": 35823,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Avoid jumping immediately into offering solutions unless your friend explicitly asks for your specific advice.",
+          "translationJa": "相手が明確に助言を求めてこない限り、すぐに解決策を提示しようとするのは避けましょう。",
+          "id": "advanced-2026-12-31-s08",
+          "startMs": 36223,
+          "endMs": 42292,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Sometimes people just need a safe space to share their thoughts and feel truly heard.",
+          "translationJa": "時として人は、自分の考えを共有し、本当に理解されていると感じられる安全な場所を必要とします。",
+          "id": "advanced-2026-12-31-s09",
+          "startMs": 42692,
+          "endMs": 47049,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Validating their emotions helps them feel more comfortable opening up about their current life struggles.",
+          "translationJa": "相手の感情を認めることは、彼らが現在の生活の悩みを打ち明けやすくする助けとなります。",
+          "id": "advanced-2026-12-31-s10",
+          "startMs": 47449,
+          "endMs": 52678,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Regular check-ins build a strong foundation of trust that sustains friendships through difficult life phases.",
+          "translationJa": "定期的な連絡は、人生の困難な時期を乗り越えるための強固な信頼の基盤を築きます。",
+          "id": "advanced-2026-12-31-s11",
+          "startMs": 53078,
+          "endMs": 58809,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Ultimately, being a supportive friend is about being present and showing consistent kindness over time.",
+          "translationJa": "結局のところ、支えとなる友人であるとは、共に寄り添い、一貫した優しさを示し続けることです。",
+          "id": "advanced-2026-12-31-s12",
+          "startMs": 59209,
+          "endMs": 64881,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s12.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "nurture",
+          "meaningJa": "育てる、大切に育む",
+          "exampleEn": "Nurture your friendships by staying in touch.",
+          "exampleJa": "連絡を取り合うことで友情を育みなさい。"
+        },
+        {
+          "word": "open-ended",
+          "meaningJa": "答えが一つではない、自由に答えられる",
+          "exampleEn": "Ask open-ended questions to encourage more talking.",
+          "exampleJa": "より多く話してもらうためにオープンな質問をしなさい。"
+        },
+        {
+          "word": "active listening",
+          "meaningJa": "傾聴",
+          "exampleEn": "Active listening is essential for effective communication.",
+          "exampleJa": "効果的なコミュニケーションには傾聴が不可欠です。"
+        },
+        {
+          "word": "validating",
+          "meaningJa": "（感情を）認める、尊重する",
+          "exampleEn": "Validating your friend's feelings makes them feel understood.",
+          "exampleJa": "友人の感情を認めることで、彼らは理解されていると感じます。"
+        },
+        {
+          "word": "consistent",
+          "meaningJa": "一貫した、絶え間ない",
+          "exampleEn": "Consistent effort is the key to lasting success.",
+          "exampleJa": "継続的な努力が成功の鍵です。"
+        }
+      ],
+      "id": "advanced-2026-12-31",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced.m4a",
+      "durationSeconds": 63
+    }
+  ],
+  "topicCategory": "communication_relationships"
+}
