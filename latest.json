@@ -1,434 +1,429 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-30T15:02:24Z",
-  "lessonDate": "2026-12-31",
+  "generatedAtUtc": "2026-12-31T15:01:28Z",
+  "lessonDate": "2027-01-01",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Checking on a Friend",
+      "title": "Getting Started with Smart Homes",
       "cefrLevel": "A2",
-      "summaryJa": "友人への思いやりある声のかけ方と、相手の話に耳を傾けることの大切さについて学びます。",
+      "summaryJa": "スマートホームの基本操作や音声アシスタントの使い方について学びます。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/checking-on-a-friend"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/smart-home-basics"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "It is important to reach out to friends when they seem quiet.",
-          "translationJa": "友人が静かなときは、連絡を取ることが大切です。",
-          "id": "beginner-2026-12-31-s01",
+          "text": "I recently decided to try using a smart home speaker.",
+          "translationJa": "最近、スマートホームスピーカーを使ってみることにしました。",
+          "id": "beginner-2027-01-01-s01",
           "startMs": 0,
-          "endMs": 2923,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s01.m4a"
+          "endMs": 3177,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "You can start by sending a simple and kind text message today.",
-          "translationJa": "まずは今日、シンプルで優しいメッセージを送ってみましょう。",
-          "id": "beginner-2026-12-31-s02",
-          "startMs": 3323,
-          "endMs": 6810,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s02.m4a"
+          "text": "It is very easy to set up in my small living room.",
+          "translationJa": "小さなリビングルームに設置するのはとても簡単です。",
+          "id": "beginner-2027-01-01-s02",
+          "startMs": 3577,
+          "endMs": 6395,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Ask them how they are doing and if they need any help.",
-          "translationJa": "最近どうしているか、何か助けが必要か聞いてみてください。",
-          "id": "beginner-2026-12-31-s03",
-          "startMs": 7210,
-          "endMs": 9738,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s03.m4a"
+          "text": "I can ask the device to play my favorite jazz music.",
+          "translationJa": "デバイスにお気に入りのジャズ音楽をかけるように頼むことができます。",
+          "id": "beginner-2027-01-01-s03",
+          "startMs": 6795,
+          "endMs": 9821,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Sometimes people just want someone to listen to their daily problems.",
-          "translationJa": "時には、ただ誰かに日々の悩みを聞いてほしいだけのこともあります。",
-          "id": "beginner-2026-12-31-s04",
-          "startMs": 10138,
-          "endMs": 13914,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s04.m4a"
+          "text": "Setting a timer for cooking is also very helpful for me.",
+          "translationJa": "料理のタイマーをセットするのも私にとってとても便利です。",
+          "id": "beginner-2027-01-01-s04",
+          "startMs": 10221,
+          "endMs": 13405,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "You do not need to solve every single problem for your friend.",
-          "translationJa": "友人のすべての問題を解決してあげる必要はありません。",
-          "id": "beginner-2026-12-31-s05",
-          "startMs": 14314,
-          "endMs": 17453,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s05.m4a"
+          "text": "The voice assistant understands my requests almost every single time.",
+          "translationJa": "音声アシスタントは私のリクエストをほぼ毎回理解してくれます。",
+          "id": "beginner-2027-01-01-s05",
+          "startMs": 13805,
+          "endMs": 17683,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Just being there for them makes a very big difference in life.",
-          "translationJa": "ただそばにいてあげるだけで、人生において大きな違いが生まれます。",
-          "id": "beginner-2026-12-31-s06",
-          "startMs": 17853,
-          "endMs": 20784,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s06.m4a"
+          "text": "I also use it to check the weather before I leave.",
+          "translationJa": "出かける前に天気を確認するのにも使っています。",
+          "id": "beginner-2027-01-01-s06",
+          "startMs": 18083,
+          "endMs": 20761,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Active listening shows that you really care about their personal feelings.",
-          "translationJa": "しっかり話を聞くことは、あなたが相手の気持ちを大切にしている証拠です。",
-          "id": "beginner-2026-12-31-s07",
-          "startMs": 21184,
-          "endMs": 24884,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s07.m4a"
+          "text": "My morning routine feels much faster with this helpful smart device.",
+          "translationJa": "この便利なスマートデバイスのおかげで、朝のルーチンがずっと速く感じます。",
+          "id": "beginner-2027-01-01-s07",
+          "startMs": 21161,
+          "endMs": 25043,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Try to keep the conversation light and very comfortable for both sides.",
-          "translationJa": "会話を軽やかで、お互いにとって心地よいものに保ちましょう。",
-          "id": "beginner-2026-12-31-s08",
-          "startMs": 25284,
-          "endMs": 29220,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s08.m4a"
+          "text": "I want to add more smart lights to my home soon.",
+          "translationJa": "近いうちにスマートライトを家にもっと増やしたいです。",
+          "id": "beginner-2027-01-01-s08",
+          "startMs": 25443,
+          "endMs": 28144,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Building strong friendships requires patience and a little bit of effort.",
-          "translationJa": "強い友情を築くには、忍耐と少しの努力が必要です。",
-          "id": "beginner-2026-12-31-s09",
-          "startMs": 29620,
-          "endMs": 33281,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner-s09.m4a"
+          "text": "Technology makes my daily life feel much more comfortable and fun.",
+          "translationJa": "テクノロジーのおかげで、日常生活がより快適で楽しく感じられます。",
+          "id": "beginner-2027-01-01-s09",
+          "startMs": 28544,
+          "endMs": 32375,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "reach out",
-          "meaningJa": "連絡を取る",
-          "exampleEn": "I reached out to him yesterday.",
-          "exampleJa": "昨日彼に連絡を取りました。"
+          "word": "device",
+          "meaningJa": "装置、デバイス",
+          "exampleEn": "This device is very useful.",
+          "exampleJa": "このデバイスはとても便利です。"
         },
         {
-          "word": "active listening",
-          "meaningJa": "傾聴",
-          "exampleEn": "Active listening is a great skill.",
-          "exampleJa": "傾聴は素晴らしいスキルです。"
+          "index": 1,
+          "word": "set up",
+          "meaningJa": "設定する、準備する",
+          "exampleEn": "I need to set up my new phone.",
+          "exampleJa": "新しい電話を設定する必要があります。"
         },
         {
-          "word": "difference",
-          "meaningJa": "違い",
-          "exampleEn": "It makes a big difference.",
-          "exampleJa": "それは大きな違いを生みます。"
+          "index": 2,
+          "word": "assistant",
+          "meaningJa": "アシスタント、助手",
+          "exampleEn": "She is a great assistant.",
+          "exampleJa": "彼女は素晴らしいアシスタントです。"
         },
         {
-          "word": "patience",
-          "meaningJa": "忍耐",
-          "exampleEn": "You need patience to learn.",
-          "exampleJa": "学ぶには忍耐が必要です。"
+          "index": 3,
+          "word": "routine",
+          "meaningJa": "日課、ルーチン",
+          "exampleEn": "My morning routine is simple.",
+          "exampleJa": "私の朝の日課はシンプルです。"
         },
         {
+          "index": 4,
           "word": "comfortable",
-          "meaningJa": "心地よい",
-          "exampleEn": "I feel comfortable here.",
-          "exampleJa": "ここにいると心地よいです。"
+          "meaningJa": "快適な",
+          "exampleEn": "This chair is very comfortable.",
+          "exampleJa": "この椅子はとても快適です。"
         }
       ],
-      "id": "beginner-2026-12-31",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/beginner.m4a",
-      "durationSeconds": 32
+      "id": "beginner-2027-01-01",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner.m4a",
+      "durationSeconds": 31
     },
     {
       "levelGroup": "intermediate",
-      "title": "Checking on a Friend",
+      "title": "Simplifying Life with Smart Technology",
       "cefrLevel": "B1",
-      "summaryJa": "友人との良好な関係を維持するために、相手を気遣い、適切なサポートを行う方法を学びます。",
+      "summaryJa": "音声アシスタントを活用して生活を効率化し、快適にする方法を紹介します。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/checking-on-a-friend"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/smart-home-basics"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Maintaining deep connections with our friends requires regular check-ins and genuine care.",
-          "translationJa": "友人との深い絆を維持するには、定期的な連絡と心からの気遣いが必要です。",
-          "id": "intermediate-2026-12-31-s01",
+          "text": "Many people are now using smart technology to improve their daily home life.",
+          "translationJa": "多くの人が今、日常生活を向上させるためにスマートテクノロジーを利用しています。",
+          "id": "intermediate-2027-01-01-s01",
           "startMs": 0,
-          "endMs": 4648,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s01.m4a"
+          "endMs": 4288,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "If you notice a friend acting differently, it is a good time to reach out.",
-          "translationJa": "友人の様子がいつもと違うことに気づいたら、連絡を取る良い機会です。",
-          "id": "intermediate-2026-12-31-s02",
-          "startMs": 5048,
-          "endMs": 8923,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s02.m4a"
+          "text": "Voice assistants are becoming a standard feature in many modern households around the world.",
+          "translationJa": "音声アシスタントは、世界中の多くの現代の家庭で標準的な機能になりつつあります。",
+          "id": "intermediate-2027-01-01-s02",
+          "startMs": 4688,
+          "endMs": 9325,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "Start by asking open-ended questions to allow them to share their thoughts freely.",
-          "translationJa": "相手が自由に考えを共有できるよう、答えが限定されない質問から始めましょう。",
-          "id": "intermediate-2026-12-31-s03",
-          "startMs": 9323,
-          "endMs": 13516,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s03.m4a"
+          "text": "You can easily control lights or adjust the room temperature with simple voice commands.",
+          "translationJa": "簡単な音声コマンドで、照明を制御したり室温を調整したりできます。",
+          "id": "intermediate-2027-01-01-s03",
+          "startMs": 9725,
+          "endMs": 14211,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Listen carefully without immediately jumping to give your own advice or personal opinions.",
-          "translationJa": "すぐに自分の助言や個人的な意見を押し付けず、注意深く話を聞いてください。",
-          "id": "intermediate-2026-12-31-s04",
-          "startMs": 13916,
-          "endMs": 18669,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s04.m4a"
+          "text": "One of the best features is the ability to set reminders for important tasks.",
+          "translationJa": "最も優れた機能の一つは、重要なタスクのリマインダーを設定できることです。",
+          "id": "intermediate-2027-01-01-s04",
+          "startMs": 14611,
+          "endMs": 18909,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "Sometimes the most supportive thing you can do is just offer your quiet presence.",
-          "translationJa": "時には、ただ静かにそばにいてあげることが、最も助けになることもあります。",
-          "id": "intermediate-2026-12-31-s05",
-          "startMs": 19069,
-          "endMs": 23321,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s05.m4a"
+          "text": "It helps me stay organized throughout the busy working week without any extra effort.",
+          "translationJa": "これのおかげで、余計な手間をかけずに忙しい平日を計画的に過ごせます。",
+          "id": "intermediate-2027-01-01-s05",
+          "startMs": 19309,
+          "endMs": 23648,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Validating their feelings helps them feel understood and much less alone in their struggles.",
-          "translationJa": "相手の感情を認めることで、理解されていると感じ、悩みが軽減されます。",
-          "id": "intermediate-2026-12-31-s06",
-          "startMs": 23721,
-          "endMs": 28091,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s06.m4a"
+          "text": "Many users also enjoy listening to podcasts while preparing their morning coffee or breakfast.",
+          "translationJa": "多くのユーザーは、朝のコーヒーや朝食の準備をしながらポッドキャストを楽しむことも好んでいます。",
+          "id": "intermediate-2027-01-01-s06",
+          "startMs": 24048,
+          "endMs": 29277,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "You do not need to have all the answers to be a supportive friend.",
-          "translationJa": "支えとなる友人でいるために、すべての答えを持っている必要はありません。",
-          "id": "intermediate-2026-12-31-s07",
-          "startMs": 28491,
-          "endMs": 31711,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s07.m4a"
+          "text": "Connecting your devices to a central hub makes the whole system run very smoothly.",
+          "translationJa": "デバイスを中央ハブに接続すると、システム全体が非常にスムーズに動作します。",
+          "id": "intermediate-2027-01-01-s07",
+          "startMs": 29677,
+          "endMs": 34030,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Small gestures like sending a friendly text can brighten someone's entire day significantly.",
-          "translationJa": "親切なメッセージを送るような小さな行動が、誰かの一日を大きく明るくします。",
-          "id": "intermediate-2026-12-31-s08",
-          "startMs": 32111,
-          "endMs": 37338,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s08.m4a"
+          "text": "However, it is important to remember to keep your software updated for better security.",
+          "translationJa": "ただし、セキュリティ向上のためにソフトウェアを最新の状態に保つことを忘れないでください。",
+          "id": "intermediate-2027-01-01-s08",
+          "startMs": 34430,
+          "endMs": 39315,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Mutual support is the foundation of any healthy and long-lasting relationship between people.",
-          "translationJa": "相互の支え合いこそが、健全で長続きする人間関係の基盤となります。",
-          "id": "intermediate-2026-12-31-s09",
-          "startMs": 37738,
-          "endMs": 42653,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s09.m4a"
+          "text": "As the technology continues to evolve, our homes will likely become even more efficient.",
+          "translationJa": "テクノロジーが進化し続けるにつれて、私たちの家はさらに効率的になるでしょう。",
+          "id": "intermediate-2027-01-01-s09",
+          "startMs": 39715,
+          "endMs": 44563,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Always remember that your availability and kindness are deeply valued by those you love.",
-          "translationJa": "あなたの優しさと時間が、愛する人たちから深く感謝されていることを忘れないでください。",
-          "id": "intermediate-2026-12-31-s10",
-          "startMs": 43053,
-          "endMs": 47467,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s10.m4a"
+          "text": "Starting with just one smart speaker is a great way to explore these benefits.",
+          "translationJa": "まずはスマートスピーカーを一台導入することが、これらの利点を試す素晴らしい方法です。",
+          "id": "intermediate-2027-01-01-s10",
+          "startMs": 44963,
+          "endMs": 49296,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Good communication creates a safe space where friends can be their true selves together.",
-          "translationJa": "良いコミュニケーションは、友人がありのままの自分でいられる安全な空間を作ります。",
-          "id": "intermediate-2026-12-31-s11",
-          "startMs": 47867,
-          "endMs": 52341,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate-s11.m4a"
+          "text": "You might be surprised by how much time you can save every single day.",
+          "translationJa": "毎日どれだけの時間を節約できるか、驚くかもしれません。",
+          "id": "intermediate-2027-01-01-s11",
+          "startMs": 49696,
+          "endMs": 53404,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "genuine",
-          "meaningJa": "心からの",
-          "exampleEn": "He showed genuine interest.",
-          "exampleJa": "彼は心からの関心を示しました。"
+          "word": "household",
+          "meaningJa": "家庭",
+          "exampleEn": "It is a common appliance in every household.",
+          "exampleJa": "それはどの家庭にもある一般的な家電です。"
         },
         {
-          "word": "open-ended",
-          "meaningJa": "答えが限定されない",
-          "exampleEn": "Use open-ended questions.",
-          "exampleJa": "答えが限定されない質問を使いましょう。"
+          "word": "command",
+          "meaningJa": "命令、指令",
+          "exampleEn": "The device responds to voice commands.",
+          "exampleJa": "そのデバイスは音声コマンドに反応します。"
         },
         {
-          "word": "validating",
-          "meaningJa": "認めること",
-          "exampleEn": "Validating feelings is important.",
-          "exampleJa": "感情を認めることは大切です。"
+          "word": "reminder",
+          "meaningJa": "備忘録、リマインダー",
+          "exampleEn": "I set a reminder for the meeting.",
+          "exampleJa": "会議のリマインダーを設定しました。"
         },
         {
-          "word": "foundation",
-          "meaningJa": "基盤",
-          "exampleEn": "Trust is the foundation.",
-          "exampleJa": "信頼が基盤です。"
+          "word": "evolve",
+          "meaningJa": "進化する",
+          "exampleEn": "Technology continues to evolve rapidly.",
+          "exampleJa": "テクノロジーは急速に進化し続けています。"
         },
         {
-          "word": "availability",
-          "meaningJa": "都合がつくこと",
-          "exampleEn": "I appreciate your availability.",
-          "exampleJa": "都合をつけてくれて感謝します。"
+          "word": "efficient",
+          "meaningJa": "効率的な",
+          "exampleEn": "This new system is very efficient.",
+          "exampleJa": "この新しいシステムはとても効率的です。"
         }
       ],
-      "id": "intermediate-2026-12-31",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/intermediate.m4a",
-      "durationSeconds": 50
+      "id": "intermediate-2027-01-01",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate.m4a",
+      "durationSeconds": 51
     },
     {
       "levelGroup": "advanced",
-      "title": "The Art of Checking In",
+      "title": "The Impact of Smart Home Automation",
       "cefrLevel": "B2",
-      "summaryJa": "友人や知人の近況を尋ね、誠実に関心を寄せるためのコミュニケーション術について。",
+      "summaryJa": "スマートホーム技術が日常生活の利便性をどのように高め、将来どのような可能性を秘めているかを考察します。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/communication_relationships/checking-on-a-friend"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/smart-home-basics"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Checking in on a friend is a vital way to nurture your long-term relationships.",
-          "translationJa": "友人の近況を尋ねることは、長期的な人間関係を育むための重要な方法です。",
-          "id": "advanced-2026-12-31-s01",
+          "text": "Smart home automation has transformed from a luxury into a practical tool for efficiency.",
+          "translationJa": "スマートホームの自動化は、贅沢品から効率化のための実用的なツールへと変化しました。",
+          "id": "advanced-2027-01-01-s01",
           "startMs": 0,
-          "endMs": 4027,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s01.m4a"
+          "endMs": 5006,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "It shows that you genuinely care about their well-being even during your busy daily schedule.",
-          "translationJa": "たとえ忙しい毎日の中でも、相手の幸福を心から気にかけていることを示すことができます。",
-          "id": "advanced-2026-12-31-s02",
-          "startMs": 4427,
-          "endMs": 8917,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s02.m4a"
+          "text": "By integrating voice assistants, users can manage their environments with simple spoken instructions.",
+          "translationJa": "音声アシスタントを統合することで、ユーザーは簡単な指示で環境を管理できます。",
+          "id": "advanced-2027-01-01-s02",
+          "startMs": 5406,
+          "endMs": 11157,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "You do not always need a specific reason to reach out to someone you know.",
-          "translationJa": "知り合いに連絡を取るために、必ずしも特別な理由が必要なわけではありません。",
-          "id": "advanced-2026-12-31-s03",
-          "startMs": 9317,
-          "endMs": 13164,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s03.m4a"
+          "text": "This technology allows for seamless control over lighting, heating, and various other electronic appliances.",
+          "translationJa": "この技術により、照明、暖房、その他の様々な電子機器をシームレスに操作できます。",
+          "id": "advanced-2027-01-01-s03",
+          "startMs": 11557,
+          "endMs": 17941,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "A simple message or a quick phone call can brighten their day in unexpected ways.",
-          "translationJa": "ちょっとしたメッセージや短い電話が、予期せぬ形で相手の一日を明るくすることができます。",
-          "id": "advanced-2026-12-31-s04",
-          "startMs": 13564,
-          "endMs": 17891,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s04.m4a"
+          "text": "Many people use these systems to automate repetitive chores that consume valuable time daily.",
+          "translationJa": "多くの人は、貴重な時間を奪う反復的な家事を自動化するためにこれらのシステムを使っています。",
+          "id": "advanced-2027-01-01-s04",
+          "startMs": 18341,
+          "endMs": 23407,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "When you start the conversation, try to ask open-ended questions about their recent personal experiences.",
-          "translationJa": "会話を始める際は、最近の個人的な経験についてオープンな質問を投げかけてみてください。",
-          "id": "advanced-2026-12-31-s05",
-          "startMs": 18291,
-          "endMs": 24493,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s05.m4a"
+          "text": "For example, scheduling lights to turn off helps conserve energy throughout the entire house.",
+          "translationJa": "例えば、照明が消えるようにスケジュールを設定することで、家全体のエネルギーを節約できます。",
+          "id": "advanced-2027-01-01-s05",
+          "startMs": 23807,
+          "endMs": 29126,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Active listening is perhaps the most important skill during these meaningful and deep emotional exchanges.",
-          "translationJa": "こうした有意義で深い感情の交流において、傾聴は最も重要なスキルと言えるでしょう。",
-          "id": "advanced-2026-12-31-s06",
-          "startMs": 24893,
-          "endMs": 30439,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s06.m4a"
+          "text": "Voice-enabled devices also provide instant access to information like weather updates or news briefings.",
+          "translationJa": "音声対応デバイスは、天気予報やニュースなどの情報へ即座にアクセスする手段も提供します。",
+          "id": "advanced-2027-01-01-s06",
+          "startMs": 29526,
+          "endMs": 35417,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Give them your full attention without checking your smartphone or being distracted by other tasks.",
-          "translationJa": "スマートフォンを確認したり他の作業に気を取られたりせず、相手に十分な注意を向けましょう。",
-          "id": "advanced-2026-12-31-s07",
-          "startMs": 30839,
-          "endMs": 35823,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s07.m4a"
+          "text": "The convenience of hands-free interaction is particularly beneficial for those who are busy multitasking.",
+          "translationJa": "ハンズフリー操作の利便性は、マルチタスクで忙しい人々にとって特に有益です。",
+          "id": "advanced-2027-01-01-s07",
+          "startMs": 35817,
+          "endMs": 41263,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "Avoid jumping immediately into offering solutions unless your friend explicitly asks for your specific advice.",
-          "translationJa": "相手が明確に助言を求めてこない限り、すぐに解決策を提示しようとするのは避けましょう。",
-          "id": "advanced-2026-12-31-s08",
-          "startMs": 36223,
-          "endMs": 42292,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s08.m4a"
+          "text": "While security concerns exist, regular updates help mitigate risks associated with connected home devices.",
+          "translationJa": "セキュリティ上の懸念は存在しますが、定期的な更新が接続されたデバイスに伴うリスクを軽減します。",
+          "id": "advanced-2027-01-01-s08",
+          "startMs": 41663,
+          "endMs": 48248,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Sometimes people just need a safe space to share their thoughts and feel truly heard.",
-          "translationJa": "時として人は、自分の考えを共有し、本当に理解されていると感じられる安全な場所を必要とします。",
-          "id": "advanced-2026-12-31-s09",
-          "startMs": 42692,
-          "endMs": 47049,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s09.m4a"
+          "text": "As compatibility between different brands improves, building a smart home becomes increasingly accessible today.",
+          "translationJa": "異なるブランド間の互換性が向上するにつれ、スマートホームの構築は今日ますます身近になっています。",
+          "id": "advanced-2027-01-01-s09",
+          "startMs": 48648,
+          "endMs": 54937,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Validating their emotions helps them feel more comfortable opening up about their current life struggles.",
-          "translationJa": "相手の感情を認めることは、彼らが現在の生活の悩みを打ち明けやすくする助けとなります。",
-          "id": "advanced-2026-12-31-s10",
-          "startMs": 47449,
-          "endMs": 52678,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s10.m4a"
+          "text": "The future of domestic living lies in systems that anticipate our needs before we ask.",
+          "translationJa": "家庭生活の未来は、私たちが頼む前にニーズを予測するシステムにあります。",
+          "id": "advanced-2027-01-01-s10",
+          "startMs": 55337,
+          "endMs": 60086,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Regular check-ins build a strong foundation of trust that sustains friendships through difficult life phases.",
-          "translationJa": "定期的な連絡は、人生の困難な時期を乗り越えるための強固な信頼の基盤を築きます。",
-          "id": "advanced-2026-12-31-s11",
-          "startMs": 53078,
-          "endMs": 58809,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s11.m4a"
-        },
-        {
-          "index": 11,
-          "text": "Ultimately, being a supportive friend is about being present and showing consistent kindness over time.",
-          "translationJa": "結局のところ、支えとなる友人であるとは、共に寄り添い、一貫した優しさを示し続けることです。",
-          "id": "advanced-2026-12-31-s12",
-          "startMs": 59209,
-          "endMs": 64881,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced-s12.m4a"
+          "text": "Investing in basic smart home technology is a logical step toward a more modern lifestyle.",
+          "translationJa": "基本的なスマートホーム技術への投資は、より現代的なライフスタイルへの論理的な一歩です。",
+          "id": "advanced-2027-01-01-s11",
+          "startMs": 60486,
+          "endMs": 65661,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "nurture",
-          "meaningJa": "育てる、大切に育む",
-          "exampleEn": "Nurture your friendships by staying in touch.",
-          "exampleJa": "連絡を取り合うことで友情を育みなさい。"
+          "word": "integrate",
+          "meaningJa": "統合する",
+          "exampleEn": "We should integrate these systems.",
+          "exampleJa": "これらのシステムを統合すべきです。"
         },
         {
-          "word": "open-ended",
-          "meaningJa": "答えが一つではない、自由に答えられる",
-          "exampleEn": "Ask open-ended questions to encourage more talking.",
-          "exampleJa": "より多く話してもらうためにオープンな質問をしなさい。"
+          "word": "appliance",
+          "meaningJa": "家電製品",
+          "exampleEn": "Modern appliances save a lot of time.",
+          "exampleJa": "現代の家電は多くの時間を節約します。"
         },
         {
-          "word": "active listening",
-          "meaningJa": "傾聴",
-          "exampleEn": "Active listening is essential for effective communication.",
-          "exampleJa": "効果的なコミュニケーションには傾聴が不可欠です。"
+          "word": "conserve",
+          "meaningJa": "節約する、保護する",
+          "exampleEn": "We must conserve energy.",
+          "exampleJa": "私たちはエネルギーを節約しなければなりません。"
         },
         {
-          "word": "validating",
-          "meaningJa": "（感情を）認める、尊重する",
-          "exampleEn": "Validating your friend's feelings makes them feel understood.",
-          "exampleJa": "友人の感情を認めることで、彼らは理解されていると感じます。"
+          "word": "mitigate",
+          "meaningJa": "軽減する",
+          "exampleEn": "This policy helps mitigate the risk.",
+          "exampleJa": "この方針はリスクを軽減するのに役立ちます。"
         },
         {
-          "word": "consistent",
-          "meaningJa": "一貫した、絶え間ない",
-          "exampleEn": "Consistent effort is the key to lasting success.",
-          "exampleJa": "継続的な努力が成功の鍵です。"
+          "word": "compatibility",
+          "meaningJa": "互換性",
+          "exampleEn": "Check the compatibility before buying.",
+          "exampleJa": "購入前に互換性を確認してください。"
         }
       ],
-      "id": "advanced-2026-12-31",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2026-12-31/advanced.m4a",
-      "durationSeconds": 63
+      "id": "advanced-2027-01-01",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced.m4a",
+      "durationSeconds": 64
     }
   ],
-  "topicCategory": "communication_relationships"
+  "topicCategory": "science_technology"
 }

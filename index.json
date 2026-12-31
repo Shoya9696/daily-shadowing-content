@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-30T15:02:24Z",
-  "latestLessonDate": "2026-12-31",
+  "generatedAtUtc": "2026-12-31T15:01:28Z",
+  "latestLessonDate": "2027-01-01",
   "days": [
+    {
+      "lessonDate": "2027-01-01",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2027-01-01.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Getting Started with Smart Homes",
+          "durationSeconds": 31,
+          "summaryJa": "スマートホームの基本操作や音声アシスタントの使い方について学びます。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Simplifying Life with Smart Technology",
+          "durationSeconds": 51,
+          "summaryJa": "音声アシスタントを活用して生活を効率化し、快適にする方法を紹介します。"
+        },
+        {
+          "level": "advanced",
+          "title": "The Impact of Smart Home Automation",
+          "durationSeconds": 64,
+          "summaryJa": "スマートホーム技術が日常生活の利便性をどのように高め、将来どのような可能性を秘めているかを考察します。"
+        }
+      ],
+      "topicCategory": "science_technology"
+    },
     {
       "lessonDate": "2026-12-31",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-31.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -782,32 +808,6 @@
         }
       ],
       "topicCategory": "business_money"
-    },
-    {
-      "lessonDate": "2026-12-01",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-01.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Simple Desk Stretches for You",
-          "durationSeconds": 33,
-          "summaryJa": "デスクワーク中にできる簡単なストレッチの方法と、その重要性について学びます。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Maintaining Wellness Through Desk Stretches",
-          "durationSeconds": 53,
-          "summaryJa": "デスクワーク中の姿勢を改善し、定期的なストレッチで体の健康を維持する方法を解説します。"
-        },
-        {
-          "level": "advanced",
-          "title": "Optimizing Your Desk Ergonomics and Movement",
-          "durationSeconds": 63,
-          "summaryJa": "デスク環境の最適化と、日々のルーチンに取り入れるべき効果的なストレッチの重要性を解説します。"
-        }
-      ],
-      "topicCategory": "health_wellness"
     }
   ]
 }
