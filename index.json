@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-31T15:01:28Z",
-  "latestLessonDate": "2027-01-01",
+  "generatedAtUtc": "2027-01-01T15:01:16Z",
+  "latestLessonDate": "2027-01-02",
   "days": [
+    {
+      "lessonDate": "2027-01-02",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2027-01-02.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Staying Hydrated During Work",
+          "durationSeconds": 28,
+          "summaryJa": "仕事中に水分補給を維持し、疲れを防ぐための実用的な習慣について。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Staying Hydrated During Work",
+          "durationSeconds": 53,
+          "summaryJa": "仕事中に水分補給を維持し、疲れを防ぐための実用的な習慣について。"
+        },
+        {
+          "level": "advanced",
+          "title": "Staying Hydrated During Work",
+          "durationSeconds": 63,
+          "summaryJa": "仕事中に水分補給を維持し、疲れを防ぐための実用的な習慣について。"
+        }
+      ],
+      "topicCategory": "health_wellness"
+    },
     {
       "lessonDate": "2027-01-01",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2027-01-01.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -782,32 +808,6 @@
         }
       ],
       "topicCategory": "environment_society"
-    },
-    {
-      "lessonDate": "2026-12-02",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-02.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Creating Your First Monthly Budget",
-          "durationSeconds": 29,
-          "summaryJa": "毎月の予算を立てるためのシンプルで実践的なアドバイス。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Practical Tips for Better Budgeting",
-          "durationSeconds": 44,
-          "summaryJa": "支出を把握し、無理なく貯蓄を増やすための実践的なステップ。"
-        },
-        {
-          "level": "advanced",
-          "title": "Mastering Your Monthly Personal Budget",
-          "durationSeconds": 62,
-          "summaryJa": "月々の予算管理を効率的に行い、貯蓄を増やすための実践的なアドバイス。"
-        }
-      ],
-      "topicCategory": "business_money"
     }
   ]
 }

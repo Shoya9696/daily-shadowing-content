@@ -1,429 +1,425 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-31T15:01:28Z",
-  "lessonDate": "2027-01-01",
+  "generatedAtUtc": "2027-01-01T15:01:16Z",
+  "lessonDate": "2027-01-02",
   "lessons": [
     {
       "levelGroup": "beginner",
-      "title": "Getting Started with Smart Homes",
+      "title": "Staying Hydrated During Work",
       "cefrLevel": "A2",
-      "summaryJa": "スマートホームの基本操作や音声アシスタントの使い方について学びます。",
+      "summaryJa": "仕事中に水分補給を維持し、疲れを防ぐための実用的な習慣について。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/smart-home-basics"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/hydration-at-work"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "I recently decided to try using a smart home speaker.",
-          "translationJa": "最近、スマートホームスピーカーを使ってみることにしました。",
-          "id": "beginner-2027-01-01-s01",
+          "text": "Drinking enough water is very important for your health at work.",
+          "translationJa": "仕事中に十分な水を飲むことは健康にとって非常に大切です。",
+          "id": "beginner-2027-01-02-s01",
           "startMs": 0,
-          "endMs": 3177,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s01.m4a"
+          "endMs": 3150,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s01.m4a"
         },
         {
           "index": 1,
-          "text": "It is very easy to set up in my small living room.",
-          "translationJa": "小さなリビングルームに設置するのはとても簡単です。",
-          "id": "beginner-2027-01-01-s02",
-          "startMs": 3577,
-          "endMs": 6395,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s02.m4a"
+          "text": "Many people forget to drink water when they are very busy.",
+          "translationJa": "多くの人はとても忙しい時に水を飲むことを忘れてしまいます。",
+          "id": "beginner-2027-01-02-s02",
+          "startMs": 3550,
+          "endMs": 6445,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s02.m4a"
         },
         {
           "index": 2,
-          "text": "I can ask the device to play my favorite jazz music.",
-          "translationJa": "デバイスにお気に入りのジャズ音楽をかけるように頼むことができます。",
-          "id": "beginner-2027-01-01-s03",
-          "startMs": 6795,
-          "endMs": 9821,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s03.m4a"
+          "text": "You should keep a water bottle on your desk every day.",
+          "translationJa": "毎日デスクの上に水筒を置いておくべきです。",
+          "id": "beginner-2027-01-02-s03",
+          "startMs": 6845,
+          "endMs": 9485,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Setting a timer for cooking is also very helpful for me.",
-          "translationJa": "料理のタイマーをセットするのも私にとってとても便利です。",
-          "id": "beginner-2027-01-01-s04",
-          "startMs": 10221,
-          "endMs": 13405,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s04.m4a"
+          "text": "Taking small sips of water helps you stay awake and focused.",
+          "translationJa": "少しずつ水を飲むことは、目が覚めて集中する助けになります。",
+          "id": "beginner-2027-01-02-s04",
+          "startMs": 9885,
+          "endMs": 13287,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s04.m4a"
         },
         {
           "index": 4,
-          "text": "The voice assistant understands my requests almost every single time.",
-          "translationJa": "音声アシスタントは私のリクエストをほぼ毎回理解してくれます。",
-          "id": "beginner-2027-01-01-s05",
-          "startMs": 13805,
-          "endMs": 17683,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s05.m4a"
+          "text": "Do not wait until you feel thirsty to drink some water.",
+          "translationJa": "喉が渇いたと感じるまで水を飲むのを待たないでください。",
+          "id": "beginner-2027-01-02-s05",
+          "startMs": 13687,
+          "endMs": 16523,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s05.m4a"
         },
         {
           "index": 5,
-          "text": "I also use it to check the weather before I leave.",
-          "translationJa": "出かける前に天気を確認するのにも使っています。",
-          "id": "beginner-2027-01-01-s06",
-          "startMs": 18083,
-          "endMs": 20761,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s06.m4a"
+          "text": "Thirst is often a sign that your body needs more water.",
+          "translationJa": "喉の渇きは、体がもっと水分を必要としているサインであることが多いです。",
+          "id": "beginner-2027-01-02-s06",
+          "startMs": 16923,
+          "endMs": 19699,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s06.m4a"
         },
         {
           "index": 6,
-          "text": "My morning routine feels much faster with this helpful smart device.",
-          "translationJa": "この便利なスマートデバイスのおかげで、朝のルーチンがずっと速く感じます。",
-          "id": "beginner-2027-01-01-s07",
-          "startMs": 21161,
-          "endMs": 25043,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s07.m4a"
+          "text": "Try to take a short break to move your body around.",
+          "translationJa": "体を動かすために短い休憩を取るようにしてみましょう。",
+          "id": "beginner-2027-01-02-s07",
+          "startMs": 20099,
+          "endMs": 22828,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s07.m4a"
         },
         {
           "index": 7,
-          "text": "I want to add more smart lights to my home soon.",
-          "translationJa": "近いうちにスマートライトを家にもっと増やしたいです。",
-          "id": "beginner-2027-01-01-s08",
-          "startMs": 25443,
-          "endMs": 28144,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s08.m4a"
+          "text": "Good habits make your workday feel much better and more productive.",
+          "translationJa": "良い習慣は、仕事の日をずっと快適で生産的なものにします。",
+          "id": "beginner-2027-01-02-s08",
+          "startMs": 23228,
+          "endMs": 26506,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s08.m4a"
         },
         {
           "index": 8,
-          "text": "Technology makes my daily life feel much more comfortable and fun.",
-          "translationJa": "テクノロジーのおかげで、日常生活がより快適で楽しく感じられます。",
-          "id": "beginner-2027-01-01-s09",
-          "startMs": 28544,
-          "endMs": 32375,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner-s09.m4a"
+          "text": "Start your day with a glass of water for better energy.",
+          "translationJa": "より良いエネルギーのために、一日をコップ一杯の水で始めましょう。",
+          "id": "beginner-2027-01-02-s09",
+          "startMs": 26906,
+          "endMs": 29660,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s09.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "device",
-          "meaningJa": "装置、デバイス",
-          "exampleEn": "This device is very useful.",
-          "exampleJa": "このデバイスはとても便利です。"
+          "word": "Hydrated",
+          "meaningJa": "水分を補給した",
+          "exampleEn": "Staying hydrated is key to health.",
+          "exampleJa": "水分を補給し続けることは健康の鍵です。"
         },
         {
-          "index": 1,
-          "word": "set up",
-          "meaningJa": "設定する、準備する",
-          "exampleEn": "I need to set up my new phone.",
-          "exampleJa": "新しい電話を設定する必要があります。"
+          "word": "Sips",
+          "meaningJa": "一口ずつ飲むこと",
+          "exampleEn": "Take small sips of water.",
+          "exampleJa": "水を一口ずつ飲みましょう。"
         },
         {
-          "index": 2,
-          "word": "assistant",
-          "meaningJa": "アシスタント、助手",
-          "exampleEn": "She is a great assistant.",
-          "exampleJa": "彼女は素晴らしいアシスタントです。"
+          "word": "Thirsty",
+          "meaningJa": "喉が渇いた",
+          "exampleEn": "I am very thirsty after exercise.",
+          "exampleJa": "運動の後はとても喉が渇きます。"
         },
         {
-          "index": 3,
-          "word": "routine",
-          "meaningJa": "日課、ルーチン",
-          "exampleEn": "My morning routine is simple.",
-          "exampleJa": "私の朝の日課はシンプルです。"
+          "word": "Productive",
+          "meaningJa": "生産的な",
+          "exampleEn": "It was a very productive day.",
+          "exampleJa": "とても生産的な一日でした。"
         },
         {
-          "index": 4,
-          "word": "comfortable",
-          "meaningJa": "快適な",
-          "exampleEn": "This chair is very comfortable.",
-          "exampleJa": "この椅子はとても快適です。"
+          "word": "Energy",
+          "meaningJa": "エネルギー",
+          "exampleEn": "I need more energy for work.",
+          "exampleJa": "仕事のためにもっとエネルギーが必要です。"
         }
       ],
-      "id": "beginner-2027-01-01",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/beginner.m4a",
-      "durationSeconds": 31
+      "id": "beginner-2027-01-02",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner.m4a",
+      "durationSeconds": 28
     },
     {
       "levelGroup": "intermediate",
-      "title": "Simplifying Life with Smart Technology",
+      "title": "Staying Hydrated During Work",
       "cefrLevel": "B1",
-      "summaryJa": "音声アシスタントを活用して生活を効率化し、快適にする方法を紹介します。",
+      "summaryJa": "仕事中に水分補給を維持し、疲れを防ぐための実用的な習慣について。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/smart-home-basics"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/hydration-at-work"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Many people are now using smart technology to improve their daily home life.",
-          "translationJa": "多くの人が今、日常生活を向上させるためにスマートテクノロジーを利用しています。",
-          "id": "intermediate-2027-01-01-s01",
+          "text": "Maintaining proper hydration throughout the workday is essential for your long-term physical health.",
+          "translationJa": "仕事中に適切な水分補給を維持することは、長期的な身体の健康に不可欠です。",
+          "id": "intermediate-2027-01-02-s01",
           "startMs": 0,
-          "endMs": 4288,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s01.m4a"
+          "endMs": 4973,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s01.m4a"
         },
         {
           "index": 1,
-          "text": "Voice assistants are becoming a standard feature in many modern households around the world.",
-          "translationJa": "音声アシスタントは、世界中の多くの現代の家庭で標準的な機能になりつつあります。",
-          "id": "intermediate-2027-01-01-s02",
-          "startMs": 4688,
-          "endMs": 9325,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s02.m4a"
+          "text": "It is surprisingly common to neglect your fluid intake when you are feeling busy.",
+          "translationJa": "忙しく感じている時に水分摂取を疎かにしてしまうことは、驚くほどよくあることです。",
+          "id": "intermediate-2027-01-02-s02",
+          "startMs": 5373,
+          "endMs": 9492,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s02.m4a"
         },
         {
           "index": 2,
-          "text": "You can easily control lights or adjust the room temperature with simple voice commands.",
-          "translationJa": "簡単な音声コマンドで、照明を制御したり室温を調整したりできます。",
-          "id": "intermediate-2027-01-01-s03",
-          "startMs": 9725,
-          "endMs": 14211,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s03.m4a"
+          "text": "To prevent fatigue, you should keep a reusable water bottle directly on your desk.",
+          "translationJa": "疲れを防ぐために、再利用可能な水筒をデスクの上に置いておくべきです。",
+          "id": "intermediate-2027-01-02-s03",
+          "startMs": 9892,
+          "endMs": 14385,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s03.m4a"
         },
         {
           "index": 3,
-          "text": "One of the best features is the ability to set reminders for important tasks.",
-          "translationJa": "最も優れた機能の一つは、重要なタスクのリマインダーを設定できることです。",
-          "id": "intermediate-2027-01-01-s04",
-          "startMs": 14611,
-          "endMs": 18909,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s04.m4a"
+          "text": "Drinking small amounts of water consistently is more effective than drinking large amounts occasionally.",
+          "translationJa": "少量の水を継続的に飲むことは、時々大量に飲むことよりも効果的です。",
+          "id": "intermediate-2027-01-02-s04",
+          "startMs": 14785,
+          "endMs": 20164,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s04.m4a"
         },
         {
           "index": 4,
-          "text": "It helps me stay organized throughout the busy working week without any extra effort.",
-          "translationJa": "これのおかげで、余計な手間をかけずに忙しい平日を計画的に過ごせます。",
-          "id": "intermediate-2027-01-01-s05",
-          "startMs": 19309,
-          "endMs": 23648,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s05.m4a"
+          "text": "If you wait until you feel thirsty, your body is likely already becoming dehydrated.",
+          "translationJa": "喉の渇きを感じるまで待ってしまうと、体はすでに脱水状態になり始めている可能性が高いです。",
+          "id": "intermediate-2027-01-02-s05",
+          "startMs": 20564,
+          "endMs": 25402,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Many users also enjoy listening to podcasts while preparing their morning coffee or breakfast.",
-          "translationJa": "多くのユーザーは、朝のコーヒーや朝食の準備をしながらポッドキャストを楽しむことも好んでいます。",
-          "id": "intermediate-2027-01-01-s06",
-          "startMs": 24048,
-          "endMs": 29277,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s06.m4a"
+          "text": "Dehydration can cause headaches and make it difficult to maintain your focus on tasks.",
+          "translationJa": "脱水症状は頭痛を引き起こし、仕事への集中力を維持するのを難しくさせます。",
+          "id": "intermediate-2027-01-02-s06",
+          "startMs": 25802,
+          "endMs": 30614,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s06.m4a"
         },
         {
           "index": 6,
-          "text": "Connecting your devices to a central hub makes the whole system run very smoothly.",
-          "translationJa": "デバイスを中央ハブに接続すると、システム全体が非常にスムーズに動作します。",
-          "id": "intermediate-2027-01-01-s07",
-          "startMs": 29677,
-          "endMs": 34030,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s07.m4a"
+          "text": "Setting a simple reminder on your computer can help you remember to take breaks.",
+          "translationJa": "コンピュータに簡単なリマインダーを設定することは、休憩を取ることを思い出す助けになります。",
+          "id": "intermediate-2027-01-02-s07",
+          "startMs": 31014,
+          "endMs": 35231,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s07.m4a"
         },
         {
           "index": 7,
-          "text": "However, it is important to remember to keep your software updated for better security.",
-          "translationJa": "ただし、セキュリティ向上のためにソフトウェアを最新の状態に保つことを忘れないでください。",
-          "id": "intermediate-2027-01-01-s08",
-          "startMs": 34430,
-          "endMs": 39315,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s08.m4a"
+          "text": "These short breaks also provide a nice opportunity to stretch your tired muscles properly.",
+          "translationJa": "こうした短い休憩は、疲れた筋肉をしっかり伸ばす良い機会にもなります。",
+          "id": "intermediate-2027-01-02-s08",
+          "startMs": 35631,
+          "endMs": 40563,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s08.m4a"
         },
         {
           "index": 8,
-          "text": "As the technology continues to evolve, our homes will likely become even more efficient.",
-          "translationJa": "テクノロジーが進化し続けるにつれて、私たちの家はさらに効率的になるでしょう。",
-          "id": "intermediate-2027-01-01-s09",
-          "startMs": 39715,
-          "endMs": 44563,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s09.m4a"
+          "text": "Prioritizing your health will inevitably lead to better performance and improved mood at work.",
+          "translationJa": "健康を優先することは、必然的に仕事でのパフォーマンス向上と気分の改善につながります。",
+          "id": "intermediate-2027-01-02-s09",
+          "startMs": 40963,
+          "endMs": 45651,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s09.m4a"
         },
         {
           "index": 9,
-          "text": "Starting with just one smart speaker is a great way to explore these benefits.",
-          "translationJa": "まずはスマートスピーカーを一台導入することが、これらの利点を試す素晴らしい方法です。",
-          "id": "intermediate-2027-01-01-s10",
-          "startMs": 44963,
-          "endMs": 49296,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s10.m4a"
+          "text": "Small changes to your daily routine can make a significant difference in your wellbeing.",
+          "translationJa": "日々のルーチンへの小さな変更が、あなたの幸福感に大きな違いをもたらします。",
+          "id": "intermediate-2027-01-02-s10",
+          "startMs": 46051,
+          "endMs": 50534,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s10.m4a"
         },
         {
           "index": 10,
-          "text": "You might be surprised by how much time you can save every single day.",
-          "translationJa": "毎日どれだけの時間を節約できるか、驚くかもしれません。",
-          "id": "intermediate-2027-01-01-s11",
-          "startMs": 49696,
-          "endMs": 53404,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate-s11.m4a"
+          "text": "Make hydration a part of your daily professional habit starting from this very morning.",
+          "translationJa": "今朝から、水分補給を日々の仕事の習慣の一部にしましょう。",
+          "id": "intermediate-2027-01-02-s11",
+          "startMs": 50934,
+          "endMs": 55362,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "household",
-          "meaningJa": "家庭",
-          "exampleEn": "It is a common appliance in every household.",
-          "exampleJa": "それはどの家庭にもある一般的な家電です。"
+          "word": "Essential",
+          "meaningJa": "不可欠な",
+          "exampleEn": "Water is essential for life.",
+          "exampleJa": "水は生命に不可欠です。"
         },
         {
-          "word": "command",
-          "meaningJa": "命令、指令",
-          "exampleEn": "The device responds to voice commands.",
-          "exampleJa": "そのデバイスは音声コマンドに反応します。"
+          "word": "Neglect",
+          "meaningJa": "疎かにする",
+          "exampleEn": "Do not neglect your health.",
+          "exampleJa": "健康を疎かにしてはいけません。"
         },
         {
-          "word": "reminder",
-          "meaningJa": "備忘録、リマインダー",
-          "exampleEn": "I set a reminder for the meeting.",
-          "exampleJa": "会議のリマインダーを設定しました。"
+          "word": "Consistently",
+          "meaningJa": "一貫して、継続的に",
+          "exampleEn": "She performs consistently well.",
+          "exampleJa": "彼女は常に良いパフォーマンスを維持します。"
         },
         {
-          "word": "evolve",
-          "meaningJa": "進化する",
-          "exampleEn": "Technology continues to evolve rapidly.",
-          "exampleJa": "テクノロジーは急速に進化し続けています。"
+          "word": "Dehydrated",
+          "meaningJa": "脱水状態の",
+          "exampleEn": "You feel dizzy when dehydrated.",
+          "exampleJa": "脱水状態になるとめまいがします。"
         },
         {
-          "word": "efficient",
-          "meaningJa": "効率的な",
-          "exampleEn": "This new system is very efficient.",
-          "exampleJa": "この新しいシステムはとても効率的です。"
+          "word": "Prioritizing",
+          "meaningJa": "優先順位をつける",
+          "exampleEn": "Prioritizing tasks is important.",
+          "exampleJa": "タスクに優先順位をつけることが重要です。"
         }
       ],
-      "id": "intermediate-2027-01-01",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/intermediate.m4a",
-      "durationSeconds": 51
+      "id": "intermediate-2027-01-02",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate.m4a",
+      "durationSeconds": 53
     },
     {
       "levelGroup": "advanced",
-      "title": "The Impact of Smart Home Automation",
+      "title": "Staying Hydrated During Work",
       "cefrLevel": "B2",
-      "summaryJa": "スマートホーム技術が日常生活の利便性をどのように高め、将来どのような可能性を秘めているかを考察します。",
+      "summaryJa": "仕事中に水分補給を維持し、疲れを防ぐための実用的な習慣について。",
       "sourceUrls": [
-        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/science_technology/smart-home-basics"
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/hydration-at-work"
       ],
       "sentences": [
         {
           "index": 0,
-          "text": "Smart home automation has transformed from a luxury into a practical tool for efficiency.",
-          "translationJa": "スマートホームの自動化は、贅沢品から効率化のための実用的なツールへと変化しました。",
-          "id": "advanced-2027-01-01-s01",
+          "text": "Maintaining optimal hydration levels is a fundamental pillar of sustaining productivity throughout the day.",
+          "translationJa": "最適な水分補給レベルを維持することは、一日を通して生産性を維持するための基本的な柱です。",
+          "id": "advanced-2027-01-02-s01",
           "startMs": 0,
-          "endMs": 5006,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s01.m4a"
+          "endMs": 5565,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s01.m4a"
         },
         {
           "index": 1,
-          "text": "By integrating voice assistants, users can manage their environments with simple spoken instructions.",
-          "translationJa": "音声アシスタントを統合することで、ユーザーは簡単な指示で環境を管理できます。",
-          "id": "advanced-2027-01-01-s02",
-          "startMs": 5406,
-          "endMs": 11157,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s02.m4a"
+          "text": "Many professionals inadvertently overlook their fluid intake while focusing intensely on complex work projects.",
+          "translationJa": "多くの専門家は、複雑な仕事のプロジェクトに集中するあまり、無意識に水分摂取を軽視しています。",
+          "id": "advanced-2027-01-02-s02",
+          "startMs": 5965,
+          "endMs": 12273,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s02.m4a"
         },
         {
           "index": 2,
-          "text": "This technology allows for seamless control over lighting, heating, and various other electronic appliances.",
-          "translationJa": "この技術により、照明、暖房、その他の様々な電子機器をシームレスに操作できます。",
-          "id": "advanced-2027-01-01-s03",
-          "startMs": 11557,
-          "endMs": 17941,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s03.m4a"
+          "text": "Keeping a water bottle within reach acts as a visual cue to drink regularly.",
+          "translationJa": "水筒を手の届くところに置いておくことは、定期的に飲むための視覚的な合図となります。",
+          "id": "advanced-2027-01-02-s03",
+          "startMs": 12673,
+          "endMs": 16688,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s03.m4a"
         },
         {
           "index": 3,
-          "text": "Many people use these systems to automate repetitive chores that consume valuable time daily.",
-          "translationJa": "多くの人は、貴重な時間を奪う反復的な家事を自動化するためにこれらのシステムを使っています。",
-          "id": "advanced-2027-01-01-s04",
-          "startMs": 18341,
-          "endMs": 23407,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s04.m4a"
+          "text": "Rather than waiting for the sensation of thirst, proactive drinking helps prevent early fatigue.",
+          "translationJa": "喉の渇きを感じるのを待つよりも、先を見越して飲むことが初期の疲労を防ぐ助けになります。",
+          "id": "advanced-2027-01-02-s04",
+          "startMs": 17088,
+          "endMs": 22354,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s04.m4a"
         },
         {
           "index": 4,
-          "text": "For example, scheduling lights to turn off helps conserve energy throughout the entire house.",
-          "translationJa": "例えば、照明が消えるようにスケジュールを設定することで、家全体のエネルギーを節約できます。",
-          "id": "advanced-2027-01-01-s05",
-          "startMs": 23807,
-          "endMs": 29126,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s05.m4a"
+          "text": "Mild dehydration often manifests as brain fog, irritability, or an inability to concentrate effectively.",
+          "translationJa": "軽度の脱水症状は、脳の霧、イライラ、あるいは効果的に集中できないこととして現れます。",
+          "id": "advanced-2027-01-02-s05",
+          "startMs": 22754,
+          "endMs": 29294,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s05.m4a"
         },
         {
           "index": 5,
-          "text": "Voice-enabled devices also provide instant access to information like weather updates or news briefings.",
-          "translationJa": "音声対応デバイスは、天気予報やニュースなどの情報へ即座にアクセスする手段も提供します。",
-          "id": "advanced-2027-01-01-s06",
-          "startMs": 29526,
-          "endMs": 35417,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s06.m4a"
+          "text": "Integrating short, scheduled breaks into your workflow can significantly boost your overall mental clarity.",
+          "translationJa": "スケジュールされた短い休憩をワークフローに組み込むことで、全体的な精神の明瞭さを大きく高められます。",
+          "id": "advanced-2027-01-02-s06",
+          "startMs": 29694,
+          "endMs": 35844,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s06.m4a"
         },
         {
           "index": 6,
-          "text": "The convenience of hands-free interaction is particularly beneficial for those who are busy multitasking.",
-          "translationJa": "ハンズフリー操作の利便性は、マルチタスクで忙しい人々にとって特に有益です。",
-          "id": "advanced-2027-01-01-s07",
-          "startMs": 35817,
-          "endMs": 41263,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s07.m4a"
+          "text": "During these intervals, standing up to stretch helps improve blood circulation and muscle tension.",
+          "translationJa": "これらの合間に立ち上がってストレッチをすることは、血行を改善し筋肉の緊張をほぐすのに役立ちます。",
+          "id": "advanced-2027-01-02-s07",
+          "startMs": 36244,
+          "endMs": 41487,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s07.m4a"
         },
         {
           "index": 7,
-          "text": "While security concerns exist, regular updates help mitigate risks associated with connected home devices.",
-          "translationJa": "セキュリティ上の懸念は存在しますが、定期的な更新が接続されたデバイスに伴うリスクを軽減します。",
-          "id": "advanced-2027-01-01-s08",
-          "startMs": 41663,
-          "endMs": 48248,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s08.m4a"
+          "text": "Establishing these healthy habits requires conscious effort until they become a natural, automated routine.",
+          "translationJa": "こうした健康習慣を確立するには、自然で自動的なルーチンになるまで意識的な努力が必要です。",
+          "id": "advanced-2027-01-02-s08",
+          "startMs": 41887,
+          "endMs": 47967,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s08.m4a"
         },
         {
           "index": 8,
-          "text": "As compatibility between different brands improves, building a smart home becomes increasingly accessible today.",
-          "translationJa": "異なるブランド間の互換性が向上するにつれ、スマートホームの構築は今日ますます身近になっています。",
-          "id": "advanced-2027-01-01-s09",
-          "startMs": 48648,
-          "endMs": 54937,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s09.m4a"
+          "text": "By managing your physical needs better, you create a sustainable foundation for long-term success.",
+          "translationJa": "身体的なニーズをより適切に管理することで、長期的な成功のための持続可能な基盤が作られます。",
+          "id": "advanced-2027-01-02-s09",
+          "startMs": 48367,
+          "endMs": 53828,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s09.m4a"
         },
         {
           "index": 9,
-          "text": "The future of domestic living lies in systems that anticipate our needs before we ask.",
-          "translationJa": "家庭生活の未来は、私たちが頼む前にニーズを予測するシステムにあります。",
-          "id": "advanced-2027-01-01-s10",
-          "startMs": 55337,
-          "endMs": 60086,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s10.m4a"
+          "text": "Small, incremental changes in your daily behavior often yield the most impressive health results.",
+          "translationJa": "日々の行動における小さく段階的な変化が、多くの場合、最も素晴らしい健康上の結果をもたらします。",
+          "id": "advanced-2027-01-02-s10",
+          "startMs": 54228,
+          "endMs": 59687,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s10.m4a"
         },
         {
           "index": 10,
-          "text": "Investing in basic smart home technology is a logical step toward a more modern lifestyle.",
-          "translationJa": "基本的なスマートホーム技術への投資は、より現代的なライフスタイルへの論理的な一歩です。",
-          "id": "advanced-2027-01-01-s11",
-          "startMs": 60486,
-          "endMs": 65661,
-          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced-s11.m4a"
+          "text": "Commit to your wellbeing today by prioritizing hydration as a non-negotiable part of work.",
+          "translationJa": "水分補給を仕事の譲れない一部として優先し、今日から自分の幸福のために取り組みましょう。",
+          "id": "advanced-2027-01-02-s11",
+          "startMs": 60087,
+          "endMs": 65056,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s11.m4a"
         }
       ],
       "vocabulary": [
         {
-          "word": "integrate",
-          "meaningJa": "統合する",
-          "exampleEn": "We should integrate these systems.",
-          "exampleJa": "これらのシステムを統合すべきです。"
+          "word": "Optimal",
+          "meaningJa": "最適な",
+          "exampleEn": "Seek the optimal solution.",
+          "exampleJa": "最適な解決策を探しましょう。"
         },
         {
-          "word": "appliance",
-          "meaningJa": "家電製品",
-          "exampleEn": "Modern appliances save a lot of time.",
-          "exampleJa": "現代の家電は多くの時間を節約します。"
+          "word": "Inadvertently",
+          "meaningJa": "うっかり、無意識に",
+          "exampleEn": "I inadvertently deleted the file.",
+          "exampleJa": "うっかりファイルを削除してしまいました。"
         },
         {
-          "word": "conserve",
-          "meaningJa": "節約する、保護する",
-          "exampleEn": "We must conserve energy.",
-          "exampleJa": "私たちはエネルギーを節約しなければなりません。"
+          "word": "Manifest",
+          "meaningJa": "現れる、明らかになる",
+          "exampleEn": "Stress can manifest as pain.",
+          "exampleJa": "ストレスは痛みとして現れることがあります。"
         },
         {
-          "word": "mitigate",
-          "meaningJa": "軽減する",
-          "exampleEn": "This policy helps mitigate the risk.",
-          "exampleJa": "この方針はリスクを軽減するのに役立ちます。"
+          "word": "Intervals",
+          "meaningJa": "間隔",
+          "exampleEn": "Take breaks at regular intervals.",
+          "exampleJa": "定期的な間隔で休憩を取りましょう。"
         },
         {
-          "word": "compatibility",
-          "meaningJa": "互換性",
-          "exampleEn": "Check the compatibility before buying.",
-          "exampleJa": "購入前に互換性を確認してください。"
+          "word": "Incremental",
+          "meaningJa": "増加の、段階的な",
+          "exampleEn": "Make incremental progress daily.",
+          "exampleJa": "毎日段階的に進歩しましょう。"
         }
       ],
-      "id": "advanced-2027-01-01",
-      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-01/advanced.m4a",
-      "durationSeconds": 64
+      "id": "advanced-2027-01-02",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced.m4a",
+      "durationSeconds": 63
     }
   ],
-  "topicCategory": "science_technology"
+  "topicCategory": "health_wellness"
 }

@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2027-01-01T15:01:16Z",
+  "lessonDate": "2027-01-02",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Staying Hydrated During Work",
+      "cefrLevel": "A2",
+      "summaryJa": "仕事中に水分補給を維持し、疲れを防ぐための実用的な習慣について。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/hydration-at-work"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Drinking enough water is very important for your health at work.",
+          "translationJa": "仕事中に十分な水を飲むことは健康にとって非常に大切です。",
+          "id": "beginner-2027-01-02-s01",
+          "startMs": 0,
+          "endMs": 3150,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Many people forget to drink water when they are very busy.",
+          "translationJa": "多くの人はとても忙しい時に水を飲むことを忘れてしまいます。",
+          "id": "beginner-2027-01-02-s02",
+          "startMs": 3550,
+          "endMs": 6445,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "You should keep a water bottle on your desk every day.",
+          "translationJa": "毎日デスクの上に水筒を置いておくべきです。",
+          "id": "beginner-2027-01-02-s03",
+          "startMs": 6845,
+          "endMs": 9485,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Taking small sips of water helps you stay awake and focused.",
+          "translationJa": "少しずつ水を飲むことは、目が覚めて集中する助けになります。",
+          "id": "beginner-2027-01-02-s04",
+          "startMs": 9885,
+          "endMs": 13287,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Do not wait until you feel thirsty to drink some water.",
+          "translationJa": "喉が渇いたと感じるまで水を飲むのを待たないでください。",
+          "id": "beginner-2027-01-02-s05",
+          "startMs": 13687,
+          "endMs": 16523,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Thirst is often a sign that your body needs more water.",
+          "translationJa": "喉の渇きは、体がもっと水分を必要としているサインであることが多いです。",
+          "id": "beginner-2027-01-02-s06",
+          "startMs": 16923,
+          "endMs": 19699,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Try to take a short break to move your body around.",
+          "translationJa": "体を動かすために短い休憩を取るようにしてみましょう。",
+          "id": "beginner-2027-01-02-s07",
+          "startMs": 20099,
+          "endMs": 22828,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Good habits make your workday feel much better and more productive.",
+          "translationJa": "良い習慣は、仕事の日をずっと快適で生産的なものにします。",
+          "id": "beginner-2027-01-02-s08",
+          "startMs": 23228,
+          "endMs": 26506,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Start your day with a glass of water for better energy.",
+          "translationJa": "より良いエネルギーのために、一日をコップ一杯の水で始めましょう。",
+          "id": "beginner-2027-01-02-s09",
+          "startMs": 26906,
+          "endMs": 29660,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner-s09.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "Hydrated",
+          "meaningJa": "水分を補給した",
+          "exampleEn": "Staying hydrated is key to health.",
+          "exampleJa": "水分を補給し続けることは健康の鍵です。"
+        },
+        {
+          "word": "Sips",
+          "meaningJa": "一口ずつ飲むこと",
+          "exampleEn": "Take small sips of water.",
+          "exampleJa": "水を一口ずつ飲みましょう。"
+        },
+        {
+          "word": "Thirsty",
+          "meaningJa": "喉が渇いた",
+          "exampleEn": "I am very thirsty after exercise.",
+          "exampleJa": "運動の後はとても喉が渇きます。"
+        },
+        {
+          "word": "Productive",
+          "meaningJa": "生産的な",
+          "exampleEn": "It was a very productive day.",
+          "exampleJa": "とても生産的な一日でした。"
+        },
+        {
+          "word": "Energy",
+          "meaningJa": "エネルギー",
+          "exampleEn": "I need more energy for work.",
+          "exampleJa": "仕事のためにもっとエネルギーが必要です。"
+        }
+      ],
+      "id": "beginner-2027-01-02",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/beginner.m4a",
+      "durationSeconds": 28
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "Staying Hydrated During Work",
+      "cefrLevel": "B1",
+      "summaryJa": "仕事中に水分補給を維持し、疲れを防ぐための実用的な習慣について。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/hydration-at-work"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Maintaining proper hydration throughout the workday is essential for your long-term physical health.",
+          "translationJa": "仕事中に適切な水分補給を維持することは、長期的な身体の健康に不可欠です。",
+          "id": "intermediate-2027-01-02-s01",
+          "startMs": 0,
+          "endMs": 4973,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "It is surprisingly common to neglect your fluid intake when you are feeling busy.",
+          "translationJa": "忙しく感じている時に水分摂取を疎かにしてしまうことは、驚くほどよくあることです。",
+          "id": "intermediate-2027-01-02-s02",
+          "startMs": 5373,
+          "endMs": 9492,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "To prevent fatigue, you should keep a reusable water bottle directly on your desk.",
+          "translationJa": "疲れを防ぐために、再利用可能な水筒をデスクの上に置いておくべきです。",
+          "id": "intermediate-2027-01-02-s03",
+          "startMs": 9892,
+          "endMs": 14385,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Drinking small amounts of water consistently is more effective than drinking large amounts occasionally.",
+          "translationJa": "少量の水を継続的に飲むことは、時々大量に飲むことよりも効果的です。",
+          "id": "intermediate-2027-01-02-s04",
+          "startMs": 14785,
+          "endMs": 20164,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "If you wait until you feel thirsty, your body is likely already becoming dehydrated.",
+          "translationJa": "喉の渇きを感じるまで待ってしまうと、体はすでに脱水状態になり始めている可能性が高いです。",
+          "id": "intermediate-2027-01-02-s05",
+          "startMs": 20564,
+          "endMs": 25402,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Dehydration can cause headaches and make it difficult to maintain your focus on tasks.",
+          "translationJa": "脱水症状は頭痛を引き起こし、仕事への集中力を維持するのを難しくさせます。",
+          "id": "intermediate-2027-01-02-s06",
+          "startMs": 25802,
+          "endMs": 30614,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Setting a simple reminder on your computer can help you remember to take breaks.",
+          "translationJa": "コンピュータに簡単なリマインダーを設定することは、休憩を取ることを思い出す助けになります。",
+          "id": "intermediate-2027-01-02-s07",
+          "startMs": 31014,
+          "endMs": 35231,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "These short breaks also provide a nice opportunity to stretch your tired muscles properly.",
+          "translationJa": "こうした短い休憩は、疲れた筋肉をしっかり伸ばす良い機会にもなります。",
+          "id": "intermediate-2027-01-02-s08",
+          "startMs": 35631,
+          "endMs": 40563,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Prioritizing your health will inevitably lead to better performance and improved mood at work.",
+          "translationJa": "健康を優先することは、必然的に仕事でのパフォーマンス向上と気分の改善につながります。",
+          "id": "intermediate-2027-01-02-s09",
+          "startMs": 40963,
+          "endMs": 45651,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Small changes to your daily routine can make a significant difference in your wellbeing.",
+          "translationJa": "日々のルーチンへの小さな変更が、あなたの幸福感に大きな違いをもたらします。",
+          "id": "intermediate-2027-01-02-s10",
+          "startMs": 46051,
+          "endMs": 50534,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Make hydration a part of your daily professional habit starting from this very morning.",
+          "translationJa": "今朝から、水分補給を日々の仕事の習慣の一部にしましょう。",
+          "id": "intermediate-2027-01-02-s11",
+          "startMs": 50934,
+          "endMs": 55362,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "Essential",
+          "meaningJa": "不可欠な",
+          "exampleEn": "Water is essential for life.",
+          "exampleJa": "水は生命に不可欠です。"
+        },
+        {
+          "word": "Neglect",
+          "meaningJa": "疎かにする",
+          "exampleEn": "Do not neglect your health.",
+          "exampleJa": "健康を疎かにしてはいけません。"
+        },
+        {
+          "word": "Consistently",
+          "meaningJa": "一貫して、継続的に",
+          "exampleEn": "She performs consistently well.",
+          "exampleJa": "彼女は常に良いパフォーマンスを維持します。"
+        },
+        {
+          "word": "Dehydrated",
+          "meaningJa": "脱水状態の",
+          "exampleEn": "You feel dizzy when dehydrated.",
+          "exampleJa": "脱水状態になるとめまいがします。"
+        },
+        {
+          "word": "Prioritizing",
+          "meaningJa": "優先順位をつける",
+          "exampleEn": "Prioritizing tasks is important.",
+          "exampleJa": "タスクに優先順位をつけることが重要です。"
+        }
+      ],
+      "id": "intermediate-2027-01-02",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/intermediate.m4a",
+      "durationSeconds": 53
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Staying Hydrated During Work",
+      "cefrLevel": "B2",
+      "summaryJa": "仕事中に水分補給を維持し、疲れを防ぐための実用的な習慣について。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/health_wellness/hydration-at-work"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Maintaining optimal hydration levels is a fundamental pillar of sustaining productivity throughout the day.",
+          "translationJa": "最適な水分補給レベルを維持することは、一日を通して生産性を維持するための基本的な柱です。",
+          "id": "advanced-2027-01-02-s01",
+          "startMs": 0,
+          "endMs": 5565,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Many professionals inadvertently overlook their fluid intake while focusing intensely on complex work projects.",
+          "translationJa": "多くの専門家は、複雑な仕事のプロジェクトに集中するあまり、無意識に水分摂取を軽視しています。",
+          "id": "advanced-2027-01-02-s02",
+          "startMs": 5965,
+          "endMs": 12273,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Keeping a water bottle within reach acts as a visual cue to drink regularly.",
+          "translationJa": "水筒を手の届くところに置いておくことは、定期的に飲むための視覚的な合図となります。",
+          "id": "advanced-2027-01-02-s03",
+          "startMs": 12673,
+          "endMs": 16688,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Rather than waiting for the sensation of thirst, proactive drinking helps prevent early fatigue.",
+          "translationJa": "喉の渇きを感じるのを待つよりも、先を見越して飲むことが初期の疲労を防ぐ助けになります。",
+          "id": "advanced-2027-01-02-s04",
+          "startMs": 17088,
+          "endMs": 22354,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Mild dehydration often manifests as brain fog, irritability, or an inability to concentrate effectively.",
+          "translationJa": "軽度の脱水症状は、脳の霧、イライラ、あるいは効果的に集中できないこととして現れます。",
+          "id": "advanced-2027-01-02-s05",
+          "startMs": 22754,
+          "endMs": 29294,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Integrating short, scheduled breaks into your workflow can significantly boost your overall mental clarity.",
+          "translationJa": "スケジュールされた短い休憩をワークフローに組み込むことで、全体的な精神の明瞭さを大きく高められます。",
+          "id": "advanced-2027-01-02-s06",
+          "startMs": 29694,
+          "endMs": 35844,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "During these intervals, standing up to stretch helps improve blood circulation and muscle tension.",
+          "translationJa": "これらの合間に立ち上がってストレッチをすることは、血行を改善し筋肉の緊張をほぐすのに役立ちます。",
+          "id": "advanced-2027-01-02-s07",
+          "startMs": 36244,
+          "endMs": 41487,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Establishing these healthy habits requires conscious effort until they become a natural, automated routine.",
+          "translationJa": "こうした健康習慣を確立するには、自然で自動的なルーチンになるまで意識的な努力が必要です。",
+          "id": "advanced-2027-01-02-s08",
+          "startMs": 41887,
+          "endMs": 47967,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "By managing your physical needs better, you create a sustainable foundation for long-term success.",
+          "translationJa": "身体的なニーズをより適切に管理することで、長期的な成功のための持続可能な基盤が作られます。",
+          "id": "advanced-2027-01-02-s09",
+          "startMs": 48367,
+          "endMs": 53828,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Small, incremental changes in your daily behavior often yield the most impressive health results.",
+          "translationJa": "日々の行動における小さく段階的な変化が、多くの場合、最も素晴らしい健康上の結果をもたらします。",
+          "id": "advanced-2027-01-02-s10",
+          "startMs": 54228,
+          "endMs": 59687,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Commit to your wellbeing today by prioritizing hydration as a non-negotiable part of work.",
+          "translationJa": "水分補給を仕事の譲れない一部として優先し、今日から自分の幸福のために取り組みましょう。",
+          "id": "advanced-2027-01-02-s11",
+          "startMs": 60087,
+          "endMs": 65056,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "Optimal",
+          "meaningJa": "最適な",
+          "exampleEn": "Seek the optimal solution.",
+          "exampleJa": "最適な解決策を探しましょう。"
+        },
+        {
+          "word": "Inadvertently",
+          "meaningJa": "うっかり、無意識に",
+          "exampleEn": "I inadvertently deleted the file.",
+          "exampleJa": "うっかりファイルを削除してしまいました。"
+        },
+        {
+          "word": "Manifest",
+          "meaningJa": "現れる、明らかになる",
+          "exampleEn": "Stress can manifest as pain.",
+          "exampleJa": "ストレスは痛みとして現れることがあります。"
+        },
+        {
+          "word": "Intervals",
+          "meaningJa": "間隔",
+          "exampleEn": "Take breaks at regular intervals.",
+          "exampleJa": "定期的な間隔で休憩を取りましょう。"
+        },
+        {
+          "word": "Incremental",
+          "meaningJa": "増加の、段階的な",
+          "exampleEn": "Make incremental progress daily.",
+          "exampleJa": "毎日段階的に進歩しましょう。"
+        }
+      ],
+      "id": "advanced-2027-01-02",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-02/advanced.m4a",
+      "durationSeconds": 63
+    }
+  ],
+  "topicCategory": "health_wellness"
+}
