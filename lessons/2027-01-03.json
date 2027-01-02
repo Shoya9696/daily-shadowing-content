@@ -1,0 +1,434 @@
+{
+  "version": 1,
+  "generatedAtUtc": "2027-01-02T15:01:22Z",
+  "lessonDate": "2027-01-03",
+  "lessons": [
+    {
+      "levelGroup": "beginner",
+      "title": "Planning a Simple Monthly Budget",
+      "cefrLevel": "A2",
+      "summaryJa": "月々の予算を立て、支出を管理し、少しずつ貯金するための実用的なアドバイス。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/monthly-budget"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Managing your money is a very important skill for every single person.",
+          "translationJa": "お金の管理はすべての人にとって非常に重要なスキルです。",
+          "id": "beginner-2027-01-03-s01",
+          "startMs": 0,
+          "endMs": 3627,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/beginner-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "First, you should write down all your monthly income in a notebook.",
+          "translationJa": "まず、月々の収入をすべてノートに書き出すべきです。",
+          "id": "beginner-2027-01-03-s02",
+          "startMs": 4027,
+          "endMs": 7569,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/beginner-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Next, make a list of your regular expenses like rent and food.",
+          "translationJa": "次に、家賃や食費などの定期的な支出のリストを作りましょう。",
+          "id": "beginner-2027-01-03-s03",
+          "startMs": 7969,
+          "endMs": 11889,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/beginner-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "It is helpful to check your bank account at the end of weeks.",
+          "translationJa": "週の終わりに銀行口座を確認することは役に立ちます。",
+          "id": "beginner-2027-01-03-s04",
+          "startMs": 12289,
+          "endMs": 15386,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/beginner-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Try to identify things you can buy less often during the month.",
+          "translationJa": "月の中で買う頻度を減らせるものを見つけてみてください。",
+          "id": "beginner-2027-01-03-s05",
+          "startMs": 15786,
+          "endMs": 19234,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/beginner-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Setting a limit for your daily spending will help you save more.",
+          "translationJa": "毎日の支出に制限を設けることは、より多く貯金する助けになります。",
+          "id": "beginner-2027-01-03-s06",
+          "startMs": 19634,
+          "endMs": 22679,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/beginner-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Even a small amount of savings makes a big difference over time.",
+          "translationJa": "少額の貯金でも、時間をかければ大きな違いが生まれます。",
+          "id": "beginner-2027-01-03-s07",
+          "startMs": 23079,
+          "endMs": 26582,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/beginner-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "You will feel much better when you have extra money for emergencies.",
+          "translationJa": "緊急時のための予備費があると、とても安心できます。",
+          "id": "beginner-2027-01-03-s08",
+          "startMs": 26982,
+          "endMs": 30399,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/beginner-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Start your simple budget today and keep track of your progress carefully.",
+          "translationJa": "今日からシンプルな予算計画を始めて、進捗を注意深く記録しましょう。",
+          "id": "beginner-2027-01-03-s09",
+          "startMs": 30799,
+          "endMs": 34586,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/beginner-s09.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "income",
+          "meaningJa": "収入",
+          "exampleEn": "My monthly income is enough for my living costs.",
+          "exampleJa": "私の月収は生活費には十分です。"
+        },
+        {
+          "word": "expenses",
+          "meaningJa": "支出",
+          "exampleEn": "Try to cut down on unnecessary expenses.",
+          "exampleJa": "不要な支出を減らすように努めてください。"
+        },
+        {
+          "word": "limit",
+          "meaningJa": "制限",
+          "exampleEn": "I set a spending limit for my shopping.",
+          "exampleJa": "買い物の支出制限を決めました。"
+        },
+        {
+          "word": "savings",
+          "meaningJa": "貯金",
+          "exampleEn": "I put my savings into a bank account.",
+          "exampleJa": "貯金を銀行口座に入れています。"
+        },
+        {
+          "word": "emergency",
+          "meaningJa": "緊急事態",
+          "exampleEn": "Always keep money for an emergency.",
+          "exampleJa": "緊急時のためにお金を常に持っておきましょう。"
+        }
+      ],
+      "id": "beginner-2027-01-03",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/beginner.m4a",
+      "durationSeconds": 33
+    },
+    {
+      "levelGroup": "intermediate",
+      "title": "Planning a Simple Monthly Budget",
+      "cefrLevel": "B1",
+      "summaryJa": "月々の予算を立て、支出を管理し、少しずつ貯金するための実用的なアドバイス。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/monthly-budget"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Creating a monthly budget is the best way to gain control over your personal finances.",
+          "translationJa": "月々の予算を作成することは、個人の財務を管理するための最善の方法です。",
+          "id": "intermediate-2027-01-03-s01",
+          "startMs": 0,
+          "endMs": 4723,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/intermediate-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "Many people find it difficult to start, but the process is actually quite straightforward and simple.",
+          "translationJa": "多くの人が始めるのを難しく感じますが、そのプロセスは実際には非常に単純で分かりやすいものです。",
+          "id": "intermediate-2027-01-03-s02",
+          "startMs": 5123,
+          "endMs": 10886,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/intermediate-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Begin by tracking every single purchase you make for at least one full month of time.",
+          "translationJa": "少なくとも1ヶ月間、自分が行うすべての買い物を記録することから始めましょう。",
+          "id": "intermediate-2027-01-03-s03",
+          "startMs": 11286,
+          "endMs": 15725,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/intermediate-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Categorize your spending into needs like rent and utilities, and wants like dining out or hobbies.",
+          "translationJa": "支出を家賃や光熱費などの「必要なもの」と、外食や趣味などの「欲しいもの」に分類します。",
+          "id": "intermediate-2027-01-03-s04",
+          "startMs": 16125,
+          "endMs": 21396,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/intermediate-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Once you see where your money goes, you can identify areas to reduce your monthly spending.",
+          "translationJa": "お金がどこに消えているかが分かれば、月々の支出を減らせる分野を見つけることができます。",
+          "id": "intermediate-2027-01-03-s05",
+          "startMs": 21796,
+          "endMs": 26825,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/intermediate-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "It is wise to set a specific savings goal, even if the amount is quite small initially.",
+          "translationJa": "たとえ最初は少額であっても、具体的な貯金目標を設定するのは賢明なことです。",
+          "id": "intermediate-2027-01-03-s06",
+          "startMs": 27225,
+          "endMs": 32040,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/intermediate-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "Automating your savings can be an effective strategy to ensure you do not spend that money.",
+          "translationJa": "貯金を自動化することは、そのお金を使い込まないようにするための効果的な戦略になり得ます。",
+          "id": "intermediate-2027-01-03-s07",
+          "startMs": 32440,
+          "endMs": 37156,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/intermediate-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Review your budget regularly to see if you are staying on track with your financial plans.",
+          "translationJa": "自分の予算を定期的に見直して、財務計画通りに進んでいるかを確認しましょう。",
+          "id": "intermediate-2027-01-03-s08",
+          "startMs": 37556,
+          "endMs": 42254,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/intermediate-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Adjusting your habits might feel challenging at first, but the long-term benefits are definitely worth it.",
+          "translationJa": "習慣を変えるのは最初は大変かもしれませんが、長期的なメリットは間違いなく価値があります。",
+          "id": "intermediate-2027-01-03-s09",
+          "startMs": 42654,
+          "endMs": 48212,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/intermediate-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Maintaining a healthy budget provides peace of mind and greater freedom in your daily life choices.",
+          "translationJa": "健全な予算を維持することは、心の平穏と、日々の選択におけるより大きな自由をもたらします。",
+          "id": "intermediate-2027-01-03-s10",
+          "startMs": 48612,
+          "endMs": 53643,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/intermediate-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "Stay consistent with your tracking, and you will eventually reach your desired level of financial stability.",
+          "translationJa": "記録を継続すれば、最終的には望むレベルの経済的安定に到達できるでしょう。",
+          "id": "intermediate-2027-01-03-s11",
+          "startMs": 54043,
+          "endMs": 59757,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/intermediate-s11.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "finances",
+          "meaningJa": "財務、金銭管理",
+          "exampleEn": "She is very good at managing her personal finances.",
+          "exampleJa": "彼女は個人の金銭管理がとても上手です。"
+        },
+        {
+          "word": "straightforward",
+          "meaningJa": "分かりやすい、単純な",
+          "exampleEn": "The instructions were clear and straightforward.",
+          "exampleJa": "説明は明確で分かりやすかったです。"
+        },
+        {
+          "word": "categorize",
+          "meaningJa": "分類する",
+          "exampleEn": "We should categorize these items by price.",
+          "exampleJa": "これらの品物を価格で分類すべきです。"
+        },
+        {
+          "word": "strategize",
+          "meaningJa": "戦略を立てる",
+          "exampleEn": "We need to strategize before we start the project.",
+          "exampleJa": "プロジェクトを始める前に戦略を立てる必要があります。"
+        },
+        {
+          "word": "consistent",
+          "meaningJa": "一貫性のある、継続的な",
+          "exampleEn": "Consistent practice is the key to success.",
+          "exampleJa": "継続的な練習が成功の鍵です。"
+        }
+      ],
+      "id": "intermediate-2027-01-03",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/intermediate.m4a",
+      "durationSeconds": 58
+    },
+    {
+      "levelGroup": "advanced",
+      "title": "Planning a Simple Monthly Budget",
+      "cefrLevel": "B2",
+      "summaryJa": "月々の予算を立て、支出を管理し、少しずつ貯金するための実用的なアドバイス。",
+      "sourceUrls": [
+        "https://shoya9696.github.io/daily-shadowing-content/topics/evergreen/business_money/monthly-budget"
+      ],
+      "sentences": [
+        {
+          "index": 0,
+          "text": "Establishing a robust monthly budget is essential for achieving long-term financial health and personal stability.",
+          "translationJa": "強固な月次予算を確立することは、長期的な経済的健全性と個人の安定を実現するために不可欠です。",
+          "id": "advanced-2027-01-03-s01",
+          "startMs": 0,
+          "endMs": 6057,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/advanced-s01.m4a"
+        },
+        {
+          "index": 1,
+          "text": "The foundation of effective budgeting lies in maintaining an accurate record of all your monthly income.",
+          "translationJa": "効果的な予算管理の基礎は、すべての月収を正確に記録し続けることにあります。",
+          "id": "advanced-2027-01-03-s02",
+          "startMs": 6457,
+          "endMs": 11763,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/advanced-s02.m4a"
+        },
+        {
+          "index": 2,
+          "text": "Once income is accounted for, you must meticulously analyze your recurring fixed and variable monthly expenses.",
+          "translationJa": "収入を把握したら、定期的な固定費と変動費の支出を細かく分析しなければなりません。",
+          "id": "advanced-2027-01-03-s03",
+          "startMs": 12163,
+          "endMs": 18818,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/advanced-s03.m4a"
+        },
+        {
+          "index": 3,
+          "text": "Distinguishing between essential needs and discretionary spending allows you to allocate resources more effectively each month.",
+          "translationJa": "必要なものと裁量的な支出を区別することで、毎月より効果的にリソースを割り当てることができます。",
+          "id": "advanced-2027-01-03-s04",
+          "startMs": 19218,
+          "endMs": 25934,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/advanced-s04.m4a"
+        },
+        {
+          "index": 4,
+          "text": "Many people find that small, recurring expenses often accumulate into significant amounts over a longer period.",
+          "translationJa": "多くの人は、少額の繰り返しの支出が、長期間で見るとかなりの金額に蓄積することに気づきます。",
+          "id": "advanced-2027-01-03-s05",
+          "startMs": 26334,
+          "endMs": 32909,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/advanced-s05.m4a"
+        },
+        {
+          "index": 5,
+          "text": "Implementing a strict spending cap can prevent impulsive purchases and help you prioritize your financial goals.",
+          "translationJa": "厳しい支出上限を導入することで、衝動買いを防ぎ、経済的な目標を優先する助けになります。",
+          "id": "advanced-2027-01-03-s06",
+          "startMs": 33309,
+          "endMs": 39355,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/advanced-s06.m4a"
+        },
+        {
+          "index": 6,
+          "text": "It is also vital to build an emergency fund to cover unexpected costs without disrupting your budget.",
+          "translationJa": "予算を崩すことなく予期せぬ費用を賄うために、緊急予備資金を作っておくことも重要です。",
+          "id": "advanced-2027-01-03-s07",
+          "startMs": 39755,
+          "endMs": 45243,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/advanced-s07.m4a"
+        },
+        {
+          "index": 7,
+          "text": "Technology offers numerous apps that simplify the process of tracking transactions and monitoring your spending habits.",
+          "translationJa": "テクノロジーは、取引の記録や消費習慣の監視を簡素化する多くのアプリを提供しています。",
+          "id": "advanced-2027-01-03-s08",
+          "startMs": 45643,
+          "endMs": 52156,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/advanced-s08.m4a"
+        },
+        {
+          "index": 8,
+          "text": "Reviewing your financial progress every month helps you identify patterns and adjust your strategy as needed.",
+          "translationJa": "毎月経済的な進捗を見直すことは、パターンを特定し、必要に応じて戦略を調整するのに役立ちます。",
+          "id": "advanced-2027-01-03-s09",
+          "startMs": 52556,
+          "endMs": 58194,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/advanced-s09.m4a"
+        },
+        {
+          "index": 9,
+          "text": "Discipline is the most important factor when you are attempting to improve your overall financial situation.",
+          "translationJa": "全体的な経済状況を改善しようとする際、規律が最も重要な要素となります。",
+          "id": "advanced-2027-01-03-s10",
+          "startMs": 58594,
+          "endMs": 64277,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/advanced-s10.m4a"
+        },
+        {
+          "index": 10,
+          "text": "With patience and consistent effort, you can transform your relationship with money and secure your future.",
+          "translationJa": "忍耐と一貫した努力があれば、お金との関係を変え、将来を確保することができます。",
+          "id": "advanced-2027-01-03-s11",
+          "startMs": 64677,
+          "endMs": 70345,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/advanced-s11.m4a"
+        },
+        {
+          "index": 11,
+          "text": "Taking control of your finances today is the first step toward a more comfortable and secure life.",
+          "translationJa": "今日、自分の財務を管理することは、より快適で安全な生活への第一歩です。",
+          "id": "advanced-2027-01-03-s12",
+          "startMs": 70745,
+          "endMs": 76062,
+          "sentenceAudioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/advanced-s12.m4a"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "robust",
+          "meaningJa": "強固な、しっかりした",
+          "exampleEn": "They have a robust system for tracking expenses.",
+          "exampleJa": "彼らは支出を追跡するための強固なシステムを持っています。"
+        },
+        {
+          "word": "meticulously",
+          "meaningJa": "細心の注意を払って",
+          "exampleEn": "She meticulously checked all the figures.",
+          "exampleJa": "彼女はすべての数字を細心の注意を払って確認しました。"
+        },
+        {
+          "word": "discretionary",
+          "meaningJa": "裁量的な、任意の",
+          "exampleEn": "Discretionary spending is the first thing to cut.",
+          "exampleJa": "裁量的な支出は最初に削るべきものです。"
+        },
+        {
+          "word": "impulsive",
+          "meaningJa": "衝動的な",
+          "exampleEn": "Try to avoid making impulsive decisions.",
+          "exampleJa": "衝動的な決断をしないようにしましょう。"
+        },
+        {
+          "word": "disrupt",
+          "meaningJa": "混乱させる、妨げる",
+          "exampleEn": "Do not let small costs disrupt your plans.",
+          "exampleJa": "少額のコストで計画を妨げられないようにしてください。"
+        }
+      ],
+      "id": "advanced-2027-01-03",
+      "audioUrl": "https://shoya9696.github.io/daily-shadowing-content/audio/2027-01-03/advanced.m4a",
+      "durationSeconds": 74
+    }
+  ],
+  "topicCategory": "business_money"
+}

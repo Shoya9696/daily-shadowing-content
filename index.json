@@ -1,12 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2027-01-01T15:01:16Z",
-  "latestLessonDate": "2027-01-02",
+  "generatedAtUtc": "2027-01-02T15:01:22Z",
+  "latestLessonDate": "2027-01-03",
   "days": [
+    {
+      "lessonDate": "2027-01-03",
+      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2027-01-03.json",
+      "isLatest": true,
+      "lessons": [
+        {
+          "level": "beginner",
+          "title": "Planning a Simple Monthly Budget",
+          "durationSeconds": 33,
+          "summaryJa": "月々の予算を立て、支出を管理し、少しずつ貯金するための実用的なアドバイス。"
+        },
+        {
+          "level": "intermediate",
+          "title": "Planning a Simple Monthly Budget",
+          "durationSeconds": 58,
+          "summaryJa": "月々の予算を立て、支出を管理し、少しずつ貯金するための実用的なアドバイス。"
+        },
+        {
+          "level": "advanced",
+          "title": "Planning a Simple Monthly Budget",
+          "durationSeconds": 74,
+          "summaryJa": "月々の予算を立て、支出を管理し、少しずつ貯金するための実用的なアドバイス。"
+        }
+      ],
+      "topicCategory": "business_money"
+    },
     {
       "lessonDate": "2027-01-02",
       "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2027-01-02.json",
-      "isLatest": true,
+      "isLatest": false,
       "lessons": [
         {
           "level": "beginner",
@@ -782,32 +808,6 @@
         }
       ],
       "topicCategory": "communication_relationships"
-    },
-    {
-      "lessonDate": "2026-12-03",
-      "manifestUrl": "https://shoya9696.github.io/daily-shadowing-content/lessons/2026-12-03.json",
-      "isLatest": false,
-      "lessons": [
-        {
-          "level": "beginner",
-          "title": "Sorting Your Daily Trash",
-          "durationSeconds": 33,
-          "summaryJa": "ゴミの分別方法と、環境に優しい生活を送るためのヒントについて学びます。"
-        },
-        {
-          "level": "intermediate",
-          "title": "Developing Sustainable Habits at Home",
-          "durationSeconds": 52,
-          "summaryJa": "ゴミを減らし、持続可能な生活を送るための家庭での実践的な習慣について解説します。"
-        },
-        {
-          "level": "advanced",
-          "title": "Refining Your Approach to Waste Management",
-          "durationSeconds": 70,
-          "summaryJa": "現代社会における効率的なゴミ管理と、環境負荷を最小限に抑える意識的な消費行動について考えます。"
-        }
-      ],
-      "topicCategory": "environment_society"
     }
   ]
 }
